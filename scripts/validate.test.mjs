@@ -100,6 +100,11 @@ test("a hosted Anarlog model needs an OpenRouter ZDR route in every region it re
   assert.deepEqual(checkRules(hosted(false)), [
     "model ~z-ai/glm-latest: hosted Anarlog model without an OpenRouter ZDR route (resolves to z-ai/glm-5.3)",
   ]);
+  const retiredEu = hosted(true);
+  retiredEu.models[2].retired = { since: "2026-12-08" };
+  assert.deepEqual(checkRules(retiredEu), [
+    "model ~z-ai/glm-latest: hosted Anarlog model without an OpenRouter ZDR route (resolves to z-ai/glm-5.3)",
+  ]);
 });
 
 test("a default must be a model of its slot's kind, offered in its mode", () => {
