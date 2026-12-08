@@ -29,3 +29,9 @@ test("a Gateway model with zero data retention on only some providers still has 
   assert.equal(vercelModel(gateway({ zdr: "some" }), "llm").zdr.vercel, true);
   assert.equal(vercelModel(gateway({ zdr: "none" }), "llm").zdr.vercel, false);
 });
+
+test("Gateway reasoning options become the route's efforts, an empty list for a toggle only", () => {
+  const efforts = { type: "effort", values: ["max", "low", "high"] };
+  assert.deepEqual(vercelModel(gateway({ reasoning_options: [efforts] }), "llm").route_efforts, { vercel: ["low", "high", "max"] });
+  assert.deepEqual(vercelModel(gateway({ reasoning_options: [{ type: "toggle" }] }), "llm").route_efforts, { vercel: [] });
+});

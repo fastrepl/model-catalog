@@ -31,6 +31,15 @@ const OUTPUT = new URL("../catalog/synced.json", import.meta.url);
 
 const PREVIEW = /(preview|alpha|beta|experimental)/i;
 
+const EFFORT_ORDER = ["none", "minimal", "low", "medium", "high", "xhigh", "max"];
+const effortRank = (e) => (EFFORT_ORDER.includes(e) ? EFFORT_ORDER.indexOf(e) : EFFORT_ORDER.length);
+const sortEfforts = (efforts) => [...efforts].sort((a, b) => effortRank(a) - effortRank(b));
+
+// Vercel lists reasoning as a `toggle` and/or an `effort` option with its values.
+function vercelEfforts(v) {
+  return sortEfforts(v.reasoning_options?.find((o) => o.type === "effort")?.values ?? []);
+}
+
 async function getJson(url) {
   const res = await fetch(url, {
     headers: { accept: "application/json" },
@@ -78,6 +87,7 @@ function openrouterLlm(m, zdr) {
     label: stripVendor(m.name),
     route_ids: { openrouter: m.id, vercel: null },
     zdr: { openrouter: zdr.has(zdrId), vercel: false },
+    route_efforts: { openrouter: sortEfforts(m.reasoning?.supported_efforts ?? []) },
     status: status(m.id, m.name),
     tier: null,
     capabilities,
@@ -121,6 +131,7 @@ function openrouterStt(m, zdr) {
     label: stripVendor(m.name),
     route_ids: { openrouter: m.id, vercel: null },
     zdr: { openrouter: zdr.has(m.id), vercel: false },
+    route_efforts: {},
     status: status(m.id, m.name),
     tier: null,
     capabilities: [],
@@ -169,6 +180,7 @@ export function vercelModel(v, kind) {
     route_ids: { openrouter: null, vercel: v.id },
     // "some" still has a ZDR route: the Gateway picks it when a request asks for zero data retention.
     zdr: { openrouter: false, vercel: v.zdr === "all" || v.zdr === "some" },
+    route_efforts: kind === "llm" ? { vercel: vercelEfforts(v) } : {},
     status: status(v.id, v.name),
     tier: null,
     capabilities,
@@ -192,6 +204,7 @@ function addVercel(models, vercel, kind) {
     if (match) {
       match.route_ids.vercel = v.id;
       match.zdr.vercel = candidate.zdr.vercel;
+      if (kind === "llm") match.route_efforts.vercel = candidate.route_efforts.vercel;
       if (!match.price) match.price = candidate.price;
     } else {
       models.push(candidate);

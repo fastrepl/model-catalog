@@ -41,6 +41,9 @@ export function checkRules(manifest) {
     for (const route of Object.keys(m.zdr)) {
       if (!(route in m.route_ids)) fail(`model ${m.id}: zdr for missing route ${route}`);
     }
+    for (const route of Object.keys(m.route_efforts)) {
+      if (!m.route_ids[route]) fail(`model ${m.id}: route_efforts for a route that does not serve it: ${route}`);
+    }
     if (m.kind === "llm" && !("openrouter" in m.route_ids)) fail(`model ${m.id}: LLM models carry route_ids.openrouter`);
     if (m.kind === "llm" && m.stt) fail(`model ${m.id}: LLM model with stt fields`);
     for (const route of Object.keys(m.stt?.mode_ids ?? {})) {

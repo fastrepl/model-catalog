@@ -7,6 +7,7 @@ const readJson = async (name) => JSON.parse(await readFile(new URL(name, catalog
 
 const EMPTY_MODEL = {
   zdr: {},
+  route_efforts: {},
   status: "ga",
   tier: null,
   capabilities: [],
@@ -38,6 +39,7 @@ function applyOverlay(models, entry, file) {
     ...entry,
     route_ids: { ...current.route_ids, ...entry.route_ids },
     zdr: { ...current.zdr, ...entry.zdr },
+    route_efforts: { ...current.route_efforts, ...entry.route_efforts },
   });
 }
 
