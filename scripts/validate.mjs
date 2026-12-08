@@ -62,7 +62,7 @@ export function checkRules(manifest) {
       fail(`model ${m.id}: listed for char without an OpenRouter ZDR route`);
     }
     if (m.kind === "llm" && m.listed.anarlog && m.route_ids.anarlog) {
-      const served = (target) => target?.route_ids.openrouter && target.zdr.openrouter;
+      const served = (target) => target && !target.retired && target.route_ids.openrouter && target.zdr.openrouter;
       const regions = [m.route_ids.openrouter ? m : models.get(m.resolves?.global)];
       for (const [region, id] of Object.entries(m.resolves ?? {})) {
         if (region !== "global" && id) regions.push(models.get(id));

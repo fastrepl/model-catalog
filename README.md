@@ -35,7 +35,7 @@ Both apps read one manifest and keep a bundled copy for offline use. Schema majo
   - the manifest stays under 1 MB.
 
   `--online` also checks that each listed model is still served on its OpenRouter and Vercel routes, and that every id already published at the Pages URL is still present.
-- The sync owns the `openrouter` and `vercel` routes of synced models: an overlay can't bring back a route the sync dropped. A model OpenRouter drops keeps its id while the Gateway still serves it.
+- The sync owns the `openrouter` and `vercel` routes of synced models: an overlay can't bring back a route the sync dropped. A model keeps its published id when a route that spells it differently is added or dropped.
 - The manifest never decides where a key is sent: apps take base URLs and hosts for providers they already know from their own code.
 
 ## Daily sync
