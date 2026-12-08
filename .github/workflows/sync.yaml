@@ -49,26 +49,42 @@ jobs:
           fi
           echo "changed=true" >> "$GITHUB_OUTPUT"
           node scripts/sync-report.mjs "$RUNNER_TEMP/synced.before.json" catalog/synced.json "$RUNNER_TEMP/body.md" >> "$GITHUB_OUTPUT"
-      - name: Open or update the sync PR
-        if: steps.sync.outputs.changed == 'true'
+      - name: Open, update or close the sync PR
         env:
           GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          CHANGED: ${{ steps.sync.outputs.changed }}
           NEEDS_HUMAN: ${{ steps.sync.outputs.needs_human }}
           BRANCH: chore/sync-upstream-catalog
+          BOT_EMAIL: model-catalog-sync@users.noreply.github.com
+          LABEL: needs human merge
         run: |
+          open="$(gh pr list --head "$BRANCH" --state open --json number -q '.[0].number')"
+          head="$(gh api "repos/${GITHUB_REPOSITORY}/git/ref/heads/${BRANCH}" -q .object.sha 2>/dev/null || true)"
+          # Never overwrite a maintainer's commit on the open sync PR, such as unlisting a retired model.
+          if [ -n "$open" ] && gh api "repos/${GITHUB_REPOSITORY}/compare/main...${head}" -q '.commits[].commit.author.email' | grep -qvx "$BOT_EMAIL"; then
+            if [ "$CHANGED" = true ]; then
+              gh pr comment "$open" --body "Upstream changed again, but this branch has maintainer commits, so the sync left it as it is. Merge or close this PR and the next run starts fresh."
+            fi
+            exit 0
+          fi
+          if [ "$CHANGED" != true ]; then
+            if [ -n "$open" ]; then
+              gh pr close "$open" --comment "Upstream matches main again, so this sync is no longer needed."
+            fi
+            exit 0
+          fi
           git config user.name "model-catalog sync"
-          git config user.email "model-catalog-sync@users.noreply.github.com"
+          git config user.email "$BOT_EMAIL"
           git switch -C "$BRANCH"
           git add catalog/synced.json
           git commit -m "chore: sync models from OpenRouter and Vercel"
-          git push --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "HEAD:refs/heads/$BRANCH"
-          label=()
-          if [ "$NEEDS_HUMAN" = "true" ]; then
-            gh label create "needs human merge" --color B60205 --force
-            label=(--label "needs human merge")
-          fi
-          if gh pr view "$BRANCH" --json state -q .state | grep -q OPEN; then
-            gh pr edit "$BRANCH" --body-file "$RUNNER_TEMP/body.md" "${label[@]}"
+          git push --force-with-lease="refs/heads/${BRANCH}:${head}" "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "HEAD:refs/heads/$BRANCH"
+          gh label create "$LABEL" --color B60205 --force
+          if [ -n "$open" ]; then
+            if [ "$NEEDS_HUMAN" = true ]; then flags=(--add-label "$LABEL"); else flags=(--remove-label "$LABEL"); fi
+            gh pr edit "$open" --body-file "$RUNNER_TEMP/body.md" "${flags[@]}"
           else
-            gh pr create --head "$BRANCH" --base main --title "chore: sync models from OpenRouter and Vercel" --body-file "$RUNNER_TEMP/body.md" "${label[@]}"
+            flags=()
+            if [ "$NEEDS_HUMAN" = true ]; then flags=(--label "$LABEL"); fi
+            gh pr create --head "$BRANCH" --base main --title "chore: sync models from OpenRouter and Vercel" --body-file "$RUNNER_TEMP/body.md" "${flags[@]}"
           fi
