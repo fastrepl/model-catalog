@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { carryForward, vercelModel } from "./sync.mjs";
+import { addVercel, carryForward, vercelModel } from "./sync.mjs";
 
 test("models that leave every upstream source stay, marked retired", () => {
   const previous = [
@@ -34,4 +34,16 @@ test("Gateway reasoning options become the route's efforts, an empty list for a 
   const efforts = { type: "effort", values: ["max", "low", "high"] };
   assert.deepEqual(vercelModel(gateway({ reasoning_options: [efforts] }), "llm").route_efforts, { vercel: ["low", "high", "max"] });
   assert.deepEqual(vercelModel(gateway({ reasoning_options: [{ type: "toggle" }] }), "llm").route_efforts, { vercel: [] });
+});
+
+test("a model OpenRouter drops keeps its published id while the Gateway serves it", () => {
+  const previous = [
+    { id: "mistralai/mistral-medium-3-5", kind: "llm", route_ids: { openrouter: "mistralai/mistral-medium-3-5", vercel: "mistral/mistral-medium-3.5" } },
+  ];
+  const models = [];
+  addVercel(models, [gateway({ id: "mistral/mistral-medium-3.5", name: "Mistral Medium 3.5" })], "llm", previous);
+  assert.deepEqual(
+    models.map((m) => [m.id, m.vendor, m.route_ids]),
+    [["mistralai/mistral-medium-3-5", "mistralai", { openrouter: null, vercel: "mistral/mistral-medium-3.5" }]],
+  );
 });
