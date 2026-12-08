@@ -28,6 +28,17 @@ Both apps read one manifest and keep a bundled copy for offline use. Schema majo
 - `npm run validate` checks the schema and the rules it can't express: every model listed for Char, and every hosted Anarlog LLM, has an OpenRouter route with zero data retention; defaults name models the catalog still serves on that provider; retired models are listed for no app; the manifest stays under 1 MB. `--online` also checks that each listed model is still served on its OpenRouter and Vercel routes.
 - The manifest never decides where a key is sent: apps take base URLs and hosts for providers they already know from their own code.
 
+## Publishing
+
+Every merge to `main` runs `.github/workflows/publish.yaml`, which deploys GitHub Pages:
+
+- `v1/manifest.json`: the current manifest. Pages serves it with an ETag and `Access-Control-Allow-Origin: *`, and sets no cookies.
+- `v1/manifest-<generated_at>.json`: an immutable copy of each version, so a client can pin around a bad publish. `generated_at` is the merge commit's time.
+- `v1/index.json`: every version with its SHA-256.
+- `schema/manifest.v1.schema.json`: the schema at its `$id`.
+
+The workflow copies earlier versions back from the live site before each deploy, and refuses to publish an invalid manifest. A merge that doesn't change the manifest republishes the same version. One-time setup: in the repository's Pages settings, set the source to GitHub Actions.
+
 ## Commands
 
 ```sh
