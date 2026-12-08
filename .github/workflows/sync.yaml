@@ -21,7 +21,6 @@ jobs:
       contents: write
       pull-requests: write
       issues: write
-      actions: write
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -86,5 +85,3 @@ jobs:
             if [ "$NEEDS_HUMAN" = true ]; then flags=(--label "$LABEL"); fi
             gh pr create --head "$BRANCH" --base main --title "chore: sync models from OpenRouter and Vercel" --body-file "$RUNNER_TEMP/body.md" "${flags[@]}"
           fi
-          # Pushes and PRs made with GITHUB_TOKEN start no workflows, so run CI on the new head here.
-          gh workflow run ci.yaml --ref "$BRANCH"

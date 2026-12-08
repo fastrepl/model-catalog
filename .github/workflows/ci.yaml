@@ -4,8 +4,6 @@ on:
   pull_request:
   push:
     branches: [main]
-  # The sync workflow dispatches this for its own PR, which GITHUB_TOKEN events don't trigger.
-  workflow_dispatch:
 
 permissions:
   contents: read
