@@ -196,11 +196,24 @@ export function vercelModel(v, kind) {
   };
 }
 
-function addVercel(models, vercel, kind) {
-  const byKey = new Map(models.filter((m) => m.kind === kind).map((m) => [slugKey(m.id), m]));
+// Merges the Gateway's models into OpenRouter's. A model the Gateway still
+// serves keeps its published id when OpenRouter drops it, instead of
+// reappearing under the Gateway's spelling.
+export function addVercel(models, vercel, kind, previous = []) {
+  const ofKind = models.filter((m) => m.kind === kind);
+  const byKey = new Map(ofKind.map((m) => [slugKey(m.id), m]));
+  const byId = new Map(ofKind.map((m) => [m.id, m]));
+  const publishedId = new Map(
+    previous.filter((m) => m.kind === kind && m.route_ids.vercel).map((m) => [m.route_ids.vercel, m.id]),
+  );
   for (const v of vercel) {
     const candidate = vercelModel(v, kind);
-    const match = byKey.get(slugKey(candidate.id));
+    const known = publishedId.get(v.id);
+    const match = byKey.get(slugKey(candidate.id)) ?? byId.get(known);
+    if (!match && known) {
+      candidate.id = known;
+      candidate.vendor = known.replace(/^~/, "").split("/")[0];
+    }
     if (match) {
       match.route_ids.vercel = v.id;
       match.zdr.vercel = candidate.zdr.vercel;
@@ -209,6 +222,7 @@ function addVercel(models, vercel, kind) {
     } else {
       models.push(candidate);
       byKey.set(slugKey(candidate.id), candidate);
+      byId.set(candidate.id, candidate);
     }
   }
 }
@@ -240,9 +254,9 @@ async function main() {
       .map((m) => openrouterLlm(m, zdr)),
     ...orStt.data.filter((m) => !isVariant(m.id)).map((m) => openrouterStt(m, zdr)),
   ];
-  addVercel(models, vercel.data.filter((v) => v.type === "language"), "llm");
-  addVercel(models, vercel.data.filter((v) => v.type === "transcription"), "stt");
   const previous = JSON.parse(await readFile(OUTPUT, "utf8").catch(() => '{"models":[]}')).models;
+  addVercel(models, vercel.data.filter((v) => v.type === "language"), "llm", previous);
+  addVercel(models, vercel.data.filter((v) => v.type === "transcription"), "stt", previous);
   const synced = carryForward(previous, models, fetchedAt.slice(0, 10));
 
   const sources = [

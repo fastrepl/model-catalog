@@ -22,7 +22,9 @@ const EMPTY_MODEL = {
   retired: null,
 };
 
-function applyOverlay(models, entry, file) {
+const SYNCED_ROUTES = ["openrouter", "vercel"];
+
+export function applyOverlay(models, entry, file) {
   const current = models.get(entry.id);
   if (!current) {
     for (const field of ["kind", "vendor", "label"]) {
@@ -34,10 +36,20 @@ function applyOverlay(models, entry, file) {
   if (entry.kind && entry.kind !== current.kind) {
     throw new Error(`${file}: ${entry.id} is ${current.kind} upstream, not ${entry.kind}`);
   }
+  // The sync decides whether OpenRouter and the Gateway still serve a synced
+  // model, so an overlay can't bring back a route it dropped.
+  const route_ids = { ...current.route_ids, ...entry.route_ids };
+  const dropped = SYNCED_ROUTES.filter((route) => route in current.route_ids && !current.route_ids[route]);
+  for (const route of dropped) route_ids[route] = null;
+  const stt = entry.stt && {
+    ...entry.stt,
+    mode_ids: Object.fromEntries(Object.entries(entry.stt.mode_ids ?? {}).filter(([route]) => !dropped.includes(route))),
+  };
   models.set(entry.id, {
     ...current,
     ...entry,
-    route_ids: { ...current.route_ids, ...entry.route_ids },
+    ...(stt && { stt }),
+    route_ids,
     zdr: { ...current.zdr, ...entry.zdr },
     route_efforts: { ...current.route_efforts, ...entry.route_efforts },
   });

@@ -50,7 +50,9 @@
     "docs_url": null,
     "key_url": null,
     "hosts": [
-      "api.anthropic.com"
+      "api.anthropic.com",
+      "claude.ai",
+      "platform.claude.com"
     ],
     "llm": {
       "protocol": "anthropic_messages",
@@ -77,7 +79,8 @@
     "docs_url": null,
     "key_url": null,
     "hosts": [
-      "chatgpt.com"
+      "chatgpt.com",
+      "auth.openai.com"
     ],
     "llm": {
       "protocol": "openai_responses",
@@ -104,7 +107,8 @@
     "docs_url": null,
     "key_url": null,
     "hosts": [
-      "api.x.ai"
+      "api.x.ai",
+      "auth.x.ai"
     ],
     "llm": {
       "protocol": "openai_chat",
@@ -131,7 +135,9 @@
     "docs_url": null,
     "key_url": null,
     "hosts": [
-      "api.githubcopilot.com"
+      "api.githubcopilot.com",
+      "github.com",
+      "api.github.com"
     ],
     "llm": {
       "protocol": "openai_chat",
