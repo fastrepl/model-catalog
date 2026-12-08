@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { addVercel, carryForward, vercelModel } from "./sync.mjs";
+import { carryForward, keepPublishedIds, vercelModel } from "./sync.mjs";
 
 test("models that leave every upstream source stay, marked retired", () => {
   const previous = [
@@ -36,14 +36,13 @@ test("Gateway reasoning options become the route's efforts, an empty list for a 
   assert.deepEqual(vercelModel(gateway({ reasoning_options: [{ type: "toggle" }] }), "llm").route_efforts, { vercel: [] });
 });
 
-test("a model OpenRouter drops keeps its published id while the Gateway serves it", () => {
-  const previous = [
-    { id: "mistralai/mistral-medium-3-5", kind: "llm", route_ids: { openrouter: "mistralai/mistral-medium-3-5", vercel: "mistral/mistral-medium-3.5" } },
-  ];
-  const models = [];
-  addVercel(models, [gateway({ id: "mistral/mistral-medium-3.5", name: "Mistral Medium 3.5" })], "llm", previous);
-  assert.deepEqual(
-    models.map((m) => [m.id, m.vendor, m.route_ids]),
-    [["mistralai/mistral-medium-3-5", "mistralai", { openrouter: null, vercel: "mistral/mistral-medium-3.5" }]],
-  );
+test("a model keeps its published id when a route with another spelling is dropped or added", () => {
+  const gatewayOnly = (id) => ({ id, kind: "llm", vendor: "mistralai", route_ids: { openrouter: null, vercel: "mistral/mistral-medium-3.5" } });
+  const both = (id) => ({ ...gatewayOnly(id), route_ids: { openrouter: "mistralai/mistral-medium-3-5", vercel: "mistral/mistral-medium-3.5" } });
+
+  const dropped = keepPublishedIds([gatewayOnly("mistralai/mistral-medium-3.5")], [both("mistralai/mistral-medium-3-5")]);
+  assert.deepEqual(dropped.map((m) => m.id), ["mistralai/mistral-medium-3-5"]);
+
+  const added = keepPublishedIds([both("mistralai/mistral-medium-3-5")], [gatewayOnly("mistralai/mistral-medium-3.5")]);
+  assert.deepEqual(added.map((m) => [m.id, m.route_ids.openrouter]), [["mistralai/mistral-medium-3.5", "mistralai/mistral-medium-3-5"]]);
 });
