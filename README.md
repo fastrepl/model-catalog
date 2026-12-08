@@ -49,7 +49,7 @@ Both apps read one manifest and keep a bundled copy for offline use. Schema majo
 
 A change to any app's defaults only comes from a hand-edited `catalog/apps.json`, so it never arrives through the sync.
 
-Each run rebuilds the PR from `main`. It leaves an open sync PR alone once a maintainer has pushed to it, and closes it when upstream matches `main` again. It runs only from `main`, including manual dispatch.
+Each run rebuilds the PR from `main`. It leaves an open sync PR alone once a maintainer has pushed to it, and stops if it can't tell. When upstream matches `main` again, it closes the PR and keeps the branch. It runs only from `main`, including manual dispatch, and only touches this repository's own PR into `main`.
 
 One-time setup, in this order:
 

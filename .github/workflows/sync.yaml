@@ -58,20 +58,23 @@ jobs:
           BOT_EMAIL: model-catalog-sync@users.noreply.github.com
           LABEL: needs human merge
         run: |
-          open="$(gh pr list --head "$BRANCH" --state open --json number -q '.[0].number')"
+          # This repository's own open PR from the sync branch into main, never a fork's.
+          open="$(gh pr list --head "$BRANCH" --base main --state open --json number,isCrossRepository -q 'map(select(.isCrossRepository | not)) | .[0].number // empty')"
           head="$(gh api "repos/${GITHUB_REPOSITORY}/git/ref/heads/${BRANCH}" -q .object.sha 2>/dev/null || true)"
-          # Never overwrite a maintainer's commit on the open sync PR, such as unlisting a retired model.
-          if [ -n "$open" ] && gh api "repos/${GITHUB_REPOSITORY}/compare/main...${head}" -q '.commits[].commit.author.email' | grep -qvx "$BOT_EMAIL"; then
-            if [ "$CHANGED" = true ]; then
-              gh pr comment "$open" --body "Upstream changed again, but this branch has maintainer commits, so the sync left it as it is. Merge or close this PR and the next run starts fresh."
+          if [ "$CHANGED" != true ]; then
+            if [ -n "$open" ]; then
+              gh pr close "$open" --comment "Upstream matches main again, so this sync is no longer needed. The branch is kept."
             fi
             exit 0
           fi
-          if [ "$CHANGED" != true ]; then
-            if [ -n "$open" ]; then
-              gh pr close "$open" --comment "Upstream matches main again, so this sync is no longer needed."
+          # Never overwrite a maintainer's commit on the open sync PR, such as unlisting a retired model.
+          # A failed lookup stops the run here (bash -e) rather than pushing.
+          if [ -n "$open" ]; then
+            authors="$(gh api "repos/${GITHUB_REPOSITORY}/compare/main...${head}" -q '.commits[].commit.author.email')"
+            if [ -n "$authors" ] && grep -qvx "$BOT_EMAIL" <<<"$authors"; then
+              gh pr comment "$open" --body "Upstream changed again, but this branch has maintainer commits, so the sync left it as it is. Merge or close this PR and the next run starts fresh."
+              exit 0
             fi
-            exit 0
           fi
           git config user.name "model-catalog sync"
           git config user.email "$BOT_EMAIL"
