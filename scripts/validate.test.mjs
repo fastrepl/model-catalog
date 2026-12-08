@@ -1,0 +1,73 @@
+import assert from "node:assert/strict";
+import { test } from "node:test";
+import { checkRules } from "./validate.mjs";
+
+const provider = (id, kinds) => ({
+  id,
+  label: id,
+  kinds,
+  credential: "api_key",
+  subscription: false,
+  built_in: false,
+  local: null,
+  hosts: [],
+  ...Object.fromEntries(
+    kinds.map((k) => [k, { protocol: "native", base_url: null, base_url_required: false, models_endpoint: null, model_source: "catalog" }]),
+  ),
+});
+
+const model = (overrides) => ({
+  id: "anthropic/claude-x",
+  kind: "llm",
+  vendor: "anthropic",
+  label: "Claude X",
+  route_ids: { openrouter: "anthropic/claude-x" },
+  zdr: { openrouter: true },
+  status: "ga",
+  listed: { anarlog: false, char: false },
+  deprecated: null,
+  stt: null,
+  ...overrides,
+});
+
+const manifest = (models, defaults = {}) => ({
+  schema_version: 1,
+  providers: [provider("openrouter", ["llm", "stt"]), provider("groq", ["stt"])],
+  models,
+  defaults: {
+    anarlog: { llm: null, stt_live: null, stt_recorded: null, providers: {} },
+    char: { llm: null, stt_live: null, stt_recorded: null, providers: {} },
+    ...defaults,
+  },
+});
+
+test("a model listed for Char needs an OpenRouter route with zero data retention", () => {
+  const listed = { anarlog: false, char: true };
+  assert.deepEqual(checkRules(manifest([model({ listed })])), []);
+  assert.deepEqual(checkRules(manifest([model({ listed, zdr: { openrouter: false } })])), [
+    "model anthropic/claude-x: listed for char without an OpenRouter ZDR route",
+  ]);
+});
+
+test("defaults must name a model the catalog serves on that provider", () => {
+  const stt = model({ id: "openai/whisper-large-v3", kind: "stt", vendor: "openai", route_ids: { groq: "whisper-large-v3" }, zdr: {} });
+  const defaults = (id) => ({
+    anarlog: { llm: null, stt_live: null, stt_recorded: { provider: "groq", model: id }, providers: { groq: { stt: id } } },
+  });
+  assert.deepEqual(checkRules(manifest([stt], defaults("whisper-large-v3"))), []);
+  assert.deepEqual(checkRules(manifest([stt], defaults("whisper-2"))), [
+    "defaults.anarlog.stt_recorded: groq serves no model whisper-2",
+    "defaults.anarlog.providers.groq.stt: whisper-2 is not served in the catalog",
+  ]);
+});
+
+test("a retired model is listed for no app and is no app's default", () => {
+  const retired = { since: "2026-12-08" };
+  assert.deepEqual(checkRules(manifest([model({ retired, listed: { anarlog: true, char: false } })])), [
+    "model anthropic/claude-x: retired since 2026-12-08 but listed for anarlog",
+  ]);
+  const defaults = { anarlog: { llm: { provider: "openrouter", model: "anthropic/claude-x" }, stt_live: null, stt_recorded: null, providers: {} } };
+  assert.deepEqual(checkRules(manifest([model({ retired })], defaults)), [
+    "defaults.anarlog.llm: openrouter serves no model anthropic/claude-x",
+  ]);
+});
