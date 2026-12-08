@@ -27,7 +27,15 @@ Both apps read one manifest and keep a bundled copy for offline use. Schema majo
 - `route_efforts.<route>` lists the reasoning efforts the route accepts, in order from `none` to `max`; an empty list means it accepts none. A route without an entry falls back to `efforts`. The sync fills it for OpenRouter and the Vercel AI Gateway.
 - New models arrive unlisted for every app. Listing and defaults are per app, in `catalog/apps.json`.
 - A PR that changes Char's listing or defaults asks a Char maintainer to review it.
-- `npm run validate` checks the schema and the rules it can't express: every model listed for Char, and every hosted Anarlog LLM, has an OpenRouter route with zero data retention; defaults name models the catalog still serves on that provider; retired models are listed for no app; `route_efforts` names only routes that serve the model; the manifest stays under 1 MB. `--online` also checks that each listed model is still served on its OpenRouter and Vercel routes.
+- `npm run validate` checks the schema and the rules it can't express:
+  - every LLM listed for Char, and every hosted Anarlog LLM in each region it resolves to, has an OpenRouter route with zero data retention;
+  - defaults name a model the catalog still serves on that provider, of the slot's kind and in its live or recorded mode, and never a retired one;
+  - retired models are listed for no app;
+  - `route_efforts` names only routes that serve the model;
+  - the manifest stays under 1 MB.
+
+  `--online` also checks that each listed model is still served on its OpenRouter and Vercel routes, and that every id already published at the Pages URL is still present.
+- The sync owns the `openrouter` and `vercel` routes of synced models: an overlay can't bring back a route the sync dropped. A model OpenRouter drops keeps its id while the Gateway still serves it.
 - The manifest never decides where a key is sent: apps take base URLs and hosts for providers they already know from their own code.
 
 ## Commands
