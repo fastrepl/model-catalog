@@ -5,7 +5,22 @@ import { readFile, writeFile } from "node:fs/promises";
 export const PRICE_MOVE = 0.25;
 export const RETIRED_SHARE = 0.1;
 
-const priceValue = (p) => (p == null ? null : p.unit === "usd_per_mtok" ? p.input + p.output : p.amount);
+const priceParts = (p) =>
+  p.unit === "usd_per_mtok"
+    ? { input: p.input, output: p.output, audio_input: p.audio_input, cache_read: p.cache_read }
+    : { amount: p.amount };
+
+// Each price component counts on its own, and a free one that becomes paid always counts.
+export function priceMoved(before, after) {
+  if (!before || !after) return false;
+  if (before.unit !== after.unit) return true;
+  const was = priceParts(before);
+  return Object.entries(priceParts(after)).some(([part, now]) => {
+    const then = was[part];
+    if (then == null || now == null) return false;
+    return then === 0 ? now > 0 : Math.abs(now - then) / then > PRICE_MOVE;
+  });
+}
 
 export function compare(before, after, apps) {
   const old = new Map(before.models.map((m) => [m.id, m]));
@@ -28,12 +43,7 @@ export function compare(before, after, apps) {
   if (servedBefore && retired.length / servedBefore > RETIRED_SHARE) {
     reasons.push(`${retired.length} of ${servedBefore} served ids retired (over ${RETIRED_SHARE * 100}%)`);
   }
-  const priceMoves = changed.filter((id) => {
-    if (!listed.has(id)) return false;
-    const a = priceValue(old.get(id).price);
-    const b = priceValue(now.get(id).price);
-    return a && b != null && Math.abs(b - a) / a > PRICE_MOVE;
-  });
+  const priceMoves = changed.filter((id) => listed.has(id) && priceMoved(old.get(id).price, now.get(id).price));
   if (priceMoves.length) reasons.push(`Listed models whose price moved more than ${PRICE_MOVE * 100}%: ${priceMoves.join(", ")}`);
   const zdrLost = changed.filter((id) => listed.has(id) && old.get(id).zdr.openrouter && !now.get(id).zdr.openrouter);
   if (zdrLost.length) reasons.push(`Listed models that lost their OpenRouter zero-data-retention endpoint: ${zdrLost.join(", ")}`);

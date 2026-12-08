@@ -34,3 +34,11 @@ test("a retired model served again is reported, not counted as retired", () => {
   assert.deepEqual(result.retired, []);
   assert.deepEqual(result.reasons, []);
 });
+
+test("any part of a listed model's price moving asks for a human merge", () => {
+  const priced = (price) => ({ ...m("a/listed"), price: { unit: "usd_per_mtok", route: "openrouter", output: 10, audio_input: null, cache_read: null, ...price } });
+  const reasons = (before, after) => compare({ models: [priced(before)] }, { models: [priced(after)] }, apps).reasons;
+  assert.match(reasons({ input: 1 }, { input: 2 })[0], /price moved/);
+  assert.match(reasons({ input: 0 }, { input: 0.5 })[0], /price moved/);
+  assert.deepEqual(reasons({ input: 1 }, { input: 1.1 }), []);
+});

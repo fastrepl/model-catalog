@@ -44,7 +44,7 @@ Both apps read one manifest and keep a bundled copy for offline use. Schema majo
 
 - a listed model is no longer served upstream (it is marked retired, and must be unlisted before the PR validates);
 - more than 10% of the served ids are retired;
-- a listed model's price moves more than 25%;
+- any part of a listed model's price (input, output, audio input, cached input, or per hour) moves more than 25%, or goes from free to paid;
 - a listed model loses its OpenRouter zero-data-retention endpoint.
 
 A change to any app's defaults only comes from a hand-edited `catalog/apps.json`, so it never arrives through the sync.
