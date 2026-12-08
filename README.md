@@ -1,2 +1,49 @@
 # model-catalog
+
 Open-source catalog of LLM and speech-to-text providers and models, used by Char and Anarlog for bring-your-own-key setups.
+
+Both apps read one manifest and keep a bundled copy for offline use. Schema major 1 is published at `https://fastrepl.github.io/model-catalog/v1/manifest.json`.
+
+## Layout
+
+| Path | What it holds | Edited by |
+| --- | --- | --- |
+| `schema/manifest.v1.schema.json` | JSON Schema for the published manifest | hand |
+| `types/manifest.v1.d.ts` | TypeScript types generated from the schema (`npm run types`) | generated |
+| `catalog/providers.json` | Providers: credential, protocol, base URL, live model listing, regions, hosts | hand |
+| `catalog/synced.json` | Models from the OpenRouter and Vercel AI Gateway catalogs (`npm run sync`) | generated |
+| `catalog/llm-overlay.json` | LLM facts the upstream catalogs lack: direct-provider ids, hosted aliases | hand |
+| `catalog/stt-overlay.json` | Speech-to-text models and their per-provider ids and modes | hand |
+| `catalog/apps.json` | Per app: which models are listed, and the defaults | hand |
+
+`npm run build` merges these into `dist/v1/manifest.json`. An overlay entry adds to or overrides the synced record with the same id; `route_ids`, `zdr` and `route_efforts` merge key by key.
+
+## Rules
+
+- Consumers ignore unknown fields. A breaking change publishes a new major path, and v1 keeps being served.
+- Model ids are stable. A rename is a new id plus `deprecated.replaced_by` on the old one, so a saved choice always resolves.
+- Ids are never deleted. A model that leaves every upstream source stays, with `retired: { since }`; it is listed for no app and is no app's default. `deprecated` is different: the model is still served and has a replacement.
+- `zdr.<route>` is true when the route can serve the model with zero data retention. On the Vercel AI Gateway that includes `"some"`: a request that asks for zero data retention goes only to those providers.
+- `route_efforts.<route>` lists the reasoning efforts the route accepts, in order from `none` to `max`; an empty list means it accepts none. A route without an entry falls back to `efforts`. The sync fills it for OpenRouter and the Vercel AI Gateway.
+- New models arrive unlisted for every app. Listing and defaults are per app, in `catalog/apps.json`.
+- A PR that changes Char's listing or defaults asks a Char maintainer to review it.
+- `npm run validate` checks the schema and the rules it can't express:
+  - every LLM listed for Char, and every hosted Anarlog LLM in each region it resolves to, has an OpenRouter route with zero data retention;
+  - defaults name a model the catalog still serves on that provider, of the slot's kind and in its live or recorded mode, and never a retired one;
+  - retired models are listed for no app;
+  - `route_efforts` names only routes that serve the model;
+  - the manifest stays under 1 MB.
+
+  `--online` also checks that each listed model is still served on its OpenRouter and Vercel routes, and that every id already published at the Pages URL is still present.
+- The sync owns the `openrouter` and `vercel` routes of synced models: an overlay can't bring back a route the sync dropped. A model keeps its published id when a route that spells it differently is added or dropped.
+- The manifest never decides where a key is sent: apps take base URLs and hosts for providers they already know from their own code.
+
+## Commands
+
+```sh
+npm ci
+npm run sync       # refresh catalog/synced.json from OpenRouter and Vercel
+npm run validate   # schema and catalog rules (add --online for upstream checks)
+npm run build      # write dist/v1/manifest.json
+npm test
+```

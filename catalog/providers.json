@@ -1,0 +1,1851 @@
+[
+  {
+    "id": "anarlog",
+    "label": "Anarlog",
+    "kinds": [
+      "llm",
+      "stt"
+    ],
+    "credential": "none",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": true,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [],
+    "llm": {
+      "protocol": "openai_chat",
+      "base_url": null,
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": "{base_url}/models",
+      "model_source": "live",
+      "regions": []
+    },
+    "stt": {
+      "protocol": "native",
+      "base_url": null,
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": null,
+      "model_source": "catalog",
+      "regions": [],
+      "recorded_limits": null
+    }
+  },
+  {
+    "id": "claude",
+    "label": "Claude",
+    "kinds": [
+      "llm"
+    ],
+    "credential": "oauth",
+    "oauth_flow": "pkce_paste",
+    "subscription": true,
+    "subscription_twin": "anthropic",
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [
+      "api.anthropic.com",
+      "claude.ai",
+      "platform.claude.com"
+    ],
+    "llm": {
+      "protocol": "anthropic_messages",
+      "base_url": "https://api.anthropic.com/v1",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": "{base_url}/models",
+      "model_source": "live",
+      "regions": []
+    }
+  },
+  {
+    "id": "chatgpt",
+    "label": "ChatGPT",
+    "kinds": [
+      "llm"
+    ],
+    "credential": "oauth",
+    "oauth_flow": "pkce_loopback",
+    "subscription": true,
+    "subscription_twin": "openai",
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [
+      "chatgpt.com",
+      "auth.openai.com"
+    ],
+    "llm": {
+      "protocol": "openai_responses",
+      "base_url": "https://chatgpt.com/backend-api/codex",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": "{base_url}/models",
+      "model_source": "live",
+      "regions": []
+    }
+  },
+  {
+    "id": "grok",
+    "label": "Grok",
+    "kinds": [
+      "llm"
+    ],
+    "credential": "oauth",
+    "oauth_flow": "device_code",
+    "subscription": true,
+    "subscription_twin": "xai",
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [
+      "api.x.ai",
+      "auth.x.ai"
+    ],
+    "llm": {
+      "protocol": "openai_chat",
+      "base_url": "https://api.x.ai/v1",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": "{base_url}/models",
+      "model_source": "live",
+      "regions": []
+    }
+  },
+  {
+    "id": "github_copilot",
+    "label": "GitHub Copilot",
+    "kinds": [
+      "llm"
+    ],
+    "credential": "oauth",
+    "oauth_flow": "device_code",
+    "subscription": true,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [
+      "api.githubcopilot.com",
+      "github.com",
+      "api.github.com"
+    ],
+    "llm": {
+      "protocol": "openai_chat",
+      "base_url": "https://api.githubcopilot.com",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": "{base_url}/models",
+      "model_source": "live",
+      "regions": []
+    }
+  },
+  {
+    "id": "kimi_code",
+    "label": "Kimi Code",
+    "kinds": [
+      "llm"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": true,
+    "subscription_twin": "moonshot",
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [
+      "api.kimi.com"
+    ],
+    "llm": {
+      "protocol": "openai_chat",
+      "base_url": "https://api.kimi.com/coding/v1",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": "{base_url}/models",
+      "model_source": "live",
+      "regions": []
+    }
+  },
+  {
+    "id": "openai",
+    "label": "OpenAI",
+    "kinds": [
+      "llm",
+      "stt"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": "chatgpt",
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [
+      "api.openai.com"
+    ],
+    "llm": {
+      "protocol": "openai_responses",
+      "base_url": "https://api.openai.com/v1",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": "{base_url}/models",
+      "model_source": "live",
+      "regions": []
+    },
+    "stt": {
+      "protocol": "openai_transcriptions",
+      "base_url": "https://api.openai.com/v1",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": "{base_url}/models",
+      "model_source": "catalog",
+      "regions": [],
+      "recorded_limits": null
+    }
+  },
+  {
+    "id": "anthropic",
+    "label": "Anthropic",
+    "kinds": [
+      "llm"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": "claude",
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [
+      "api.anthropic.com"
+    ],
+    "llm": {
+      "protocol": "anthropic_messages",
+      "base_url": "https://api.anthropic.com/v1",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": "{base_url}/models",
+      "model_source": "live",
+      "regions": []
+    }
+  },
+  {
+    "id": "google_generative_ai",
+    "label": "Google Gemini",
+    "kinds": [
+      "llm",
+      "stt"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [
+      "generativelanguage.googleapis.com"
+    ],
+    "llm": {
+      "protocol": "google_generate_content",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": "{base_url}/models",
+      "model_source": "live",
+      "regions": []
+    },
+    "stt": {
+      "protocol": "native",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": "{base_url}/models",
+      "model_source": "catalog",
+      "regions": [],
+      "recorded_limits": {
+        "max_bytes": 20971520,
+        "max_duration_s": 900
+      }
+    }
+  },
+  {
+    "id": "openrouter",
+    "label": "OpenRouter",
+    "kinds": [
+      "llm",
+      "stt"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [
+      "openrouter.ai"
+    ],
+    "llm": {
+      "protocol": "openai_chat",
+      "base_url": "https://openrouter.ai/api/v1",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": "{base_url}/models",
+      "model_source": "live",
+      "regions": []
+    },
+    "stt": {
+      "protocol": "openai_transcriptions",
+      "base_url": "https://openrouter.ai/api/v1",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": null,
+      "model_source": "catalog",
+      "regions": [],
+      "recorded_limits": {
+        "max_bytes": 26214400,
+        "max_duration_s": 600
+      }
+    }
+  },
+  {
+    "id": "venice",
+    "label": "Venice",
+    "kinds": [
+      "llm"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [
+      "api.venice.ai"
+    ],
+    "llm": {
+      "protocol": "openai_chat",
+      "base_url": "https://api.venice.ai/api/v1",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": "{base_url}/models?type=text",
+      "model_source": "live",
+      "regions": []
+    }
+  },
+  {
+    "id": "moonshot",
+    "label": "Moonshot AI",
+    "kinds": [
+      "llm"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": "kimi_code",
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [
+      "api.moonshot.ai"
+    ],
+    "llm": {
+      "protocol": "openai_chat",
+      "base_url": "https://api.moonshot.ai/v1",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": "{base_url}/models",
+      "model_source": "live",
+      "regions": []
+    }
+  },
+  {
+    "id": "zai",
+    "label": "Z.AI",
+    "kinds": [
+      "llm",
+      "stt"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [
+      "api.z.ai"
+    ],
+    "llm": {
+      "protocol": "openai_chat",
+      "base_url": "https://api.z.ai/api/paas/v4",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": "{base_url}/models",
+      "model_source": "live",
+      "regions": []
+    },
+    "stt": {
+      "protocol": "openai_transcriptions",
+      "base_url": "https://api.z.ai/api/paas/v4",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": null,
+      "model_source": "catalog",
+      "regions": [],
+      "recorded_limits": {
+        "max_bytes": 26214400,
+        "max_duration_s": 25
+      }
+    }
+  },
+  {
+    "id": "deepseek",
+    "label": "DeepSeek",
+    "kinds": [
+      "llm"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [
+      "api.deepseek.com"
+    ],
+    "llm": {
+      "protocol": "openai_chat",
+      "base_url": "https://api.deepseek.com",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": "{base_url}/models",
+      "model_source": "live",
+      "regions": []
+    }
+  },
+  {
+    "id": "alibaba_cloud",
+    "label": "Alibaba Cloud Model Studio",
+    "kinds": [
+      "llm"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [
+      "dashscope-intl.aliyuncs.com"
+    ],
+    "llm": {
+      "protocol": "openai_chat",
+      "base_url": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": "{base_url}/models",
+      "model_source": "live",
+      "regions": []
+    }
+  },
+  {
+    "id": "siliconflow",
+    "label": "SiliconFlow",
+    "kinds": [
+      "llm",
+      "stt"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [
+      "api.siliconflow.com"
+    ],
+    "llm": {
+      "protocol": "openai_chat",
+      "base_url": "https://api.siliconflow.com/v1",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": "{base_url}/models",
+      "model_source": "live",
+      "regions": []
+    },
+    "stt": {
+      "protocol": "openai_transcriptions",
+      "base_url": "https://api.siliconflow.com/v1",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": "{base_url}/models?sub_type=audio",
+      "model_source": "catalog",
+      "regions": [],
+      "recorded_limits": {
+        "max_bytes": 52428800,
+        "max_duration_s": 3000
+      }
+    }
+  },
+  {
+    "id": "amazon_bedrock",
+    "label": "Amazon Bedrock",
+    "kinds": [
+      "llm",
+      "stt"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [],
+    "llm": {
+      "protocol": "openai_chat",
+      "base_url": null,
+      "base_url_required": true,
+      "base_url_template": null,
+      "models_endpoint": null,
+      "model_source": "user",
+      "regions": []
+    },
+    "stt": {
+      "protocol": "openai_transcriptions",
+      "base_url": null,
+      "base_url_required": true,
+      "base_url_template": null,
+      "models_endpoint": null,
+      "model_source": "catalog",
+      "regions": [],
+      "recorded_limits": {
+        "max_bytes": 26214400,
+        "max_duration_s": 1500
+      }
+    }
+  },
+  {
+    "id": "azure_openai",
+    "label": "Azure OpenAI",
+    "kinds": [
+      "llm"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [],
+    "llm": {
+      "protocol": "openai_responses",
+      "base_url": null,
+      "base_url_required": true,
+      "base_url_template": "https://{resource}.openai.azure.com/openai/v1",
+      "models_endpoint": null,
+      "model_source": "user",
+      "regions": []
+    }
+  },
+  {
+    "id": "google_vertex_ai",
+    "label": "Google Vertex AI",
+    "kinds": [
+      "llm"
+    ],
+    "credential": "access_token",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [],
+    "llm": {
+      "protocol": "openai_chat",
+      "base_url": null,
+      "base_url_required": true,
+      "base_url_template": "https://{location}-aiplatform.googleapis.com/v1/projects/{project}/locations/{location}/endpoints/openapi",
+      "models_endpoint": "{base_url}/models",
+      "model_source": "live",
+      "regions": []
+    }
+  },
+  {
+    "id": "azure_ai",
+    "label": "Azure AI Foundry",
+    "kinds": [
+      "llm"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [],
+    "llm": {
+      "protocol": "openai_chat",
+      "base_url": null,
+      "base_url_required": true,
+      "base_url_template": null,
+      "models_endpoint": "{base_url}/models",
+      "model_source": "live",
+      "regions": []
+    }
+  },
+  {
+    "id": "groq",
+    "label": "Groq",
+    "kinds": [
+      "llm",
+      "stt"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [
+      "api.groq.com"
+    ],
+    "llm": {
+      "protocol": "openai_chat",
+      "base_url": "https://api.groq.com/openai/v1",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": "{base_url}/models",
+      "model_source": "live",
+      "regions": []
+    },
+    "stt": {
+      "protocol": "openai_transcriptions",
+      "base_url": "https://api.groq.com/openai/v1",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": "{base_url}/models",
+      "model_source": "catalog",
+      "regions": [],
+      "recorded_limits": {
+        "max_bytes": 26214400,
+        "max_duration_s": 1500
+      }
+    }
+  },
+  {
+    "id": "ollama",
+    "label": "Ollama",
+    "kinds": [
+      "llm"
+    ],
+    "credential": "api_key_optional",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": "loopback",
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [],
+    "llm": {
+      "protocol": "openai_chat",
+      "base_url": "http://127.0.0.1:11434/v1",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": "{base_url}/models",
+      "model_source": "live",
+      "regions": []
+    }
+  },
+  {
+    "id": "xai",
+    "label": "xAI",
+    "kinds": [
+      "llm",
+      "stt"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": "grok",
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [
+      "api.x.ai"
+    ],
+    "llm": {
+      "protocol": "openai_chat",
+      "base_url": "https://api.x.ai/v1",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": "{base_url}/models",
+      "model_source": "live",
+      "regions": []
+    },
+    "stt": {
+      "protocol": "native",
+      "base_url": "https://api.x.ai/v1",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": null,
+      "model_source": "catalog",
+      "regions": [],
+      "recorded_limits": {
+        "max_bytes": 26214400,
+        "max_duration_s": 1500
+      }
+    }
+  },
+  {
+    "id": "mistral",
+    "label": "Mistral",
+    "kinds": [
+      "llm",
+      "stt"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [
+      "api.mistral.ai"
+    ],
+    "llm": {
+      "protocol": "openai_chat",
+      "base_url": "https://api.mistral.ai/v1",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": "{base_url}/models",
+      "model_source": "live",
+      "regions": []
+    },
+    "stt": {
+      "protocol": "native",
+      "base_url": "https://api.mistral.ai/v1",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": "{base_url}/models",
+      "model_source": "catalog",
+      "regions": [],
+      "recorded_limits": null
+    }
+  },
+  {
+    "id": "meta",
+    "label": "Meta Muse",
+    "kinds": [
+      "llm",
+      "stt"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [
+      "api.meta.ai"
+    ],
+    "llm": {
+      "protocol": "openai_chat",
+      "base_url": "https://api.meta.ai/v1",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": "{base_url}/models",
+      "model_source": "live",
+      "regions": []
+    },
+    "stt": {
+      "protocol": "native",
+      "base_url": "https://api.meta.ai/v1",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": null,
+      "model_source": "catalog",
+      "regions": [],
+      "recorded_limits": {
+        "max_bytes": null,
+        "max_duration_s": 590
+      }
+    }
+  },
+  {
+    "id": "together",
+    "label": "Together AI",
+    "kinds": [
+      "llm",
+      "stt"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [
+      "api.together.xyz"
+    ],
+    "llm": {
+      "protocol": "openai_chat",
+      "base_url": "https://api.together.xyz/v1",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": "{base_url}/models",
+      "model_source": "live",
+      "regions": []
+    },
+    "stt": {
+      "protocol": "openai_transcriptions",
+      "base_url": "https://api.together.xyz/v1",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": "{base_url}/models",
+      "model_source": "catalog",
+      "regions": [],
+      "recorded_limits": {
+        "max_bytes": 26214400,
+        "max_duration_s": 1500
+      }
+    }
+  },
+  {
+    "id": "cohere",
+    "label": "Cohere",
+    "kinds": [
+      "llm",
+      "stt"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [
+      "api.cohere.ai",
+      "api.cohere.com"
+    ],
+    "llm": {
+      "protocol": "openai_chat",
+      "base_url": "https://api.cohere.ai/compatibility/v1",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": "{base_url}/models",
+      "model_source": "live",
+      "regions": []
+    },
+    "stt": {
+      "protocol": "native",
+      "base_url": "https://api.cohere.com/v2",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": null,
+      "model_source": "catalog",
+      "regions": [],
+      "recorded_limits": null
+    }
+  },
+  {
+    "id": "fireworks",
+    "label": "Fireworks AI",
+    "kinds": [
+      "llm"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [
+      "api.fireworks.ai"
+    ],
+    "llm": {
+      "protocol": "openai_chat",
+      "base_url": "https://api.fireworks.ai/inference/v1",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": "{base_url}/models",
+      "model_source": "live",
+      "regions": []
+    }
+  },
+  {
+    "id": "cloudflare_workers_ai",
+    "label": "Cloudflare Workers AI",
+    "kinds": [
+      "llm",
+      "stt"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [],
+    "llm": {
+      "protocol": "openai_chat",
+      "base_url": null,
+      "base_url_required": true,
+      "base_url_template": "https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/v1",
+      "models_endpoint": "{base_url}/models",
+      "model_source": "live",
+      "regions": []
+    },
+    "stt": {
+      "protocol": "deepgram",
+      "base_url": null,
+      "base_url_required": true,
+      "base_url_template": null,
+      "models_endpoint": "{base_url}/models",
+      "model_source": "catalog",
+      "regions": [],
+      "recorded_limits": null
+    }
+  },
+  {
+    "id": "cerebras",
+    "label": "Cerebras",
+    "kinds": [
+      "llm"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [
+      "api.cerebras.ai"
+    ],
+    "llm": {
+      "protocol": "openai_chat",
+      "base_url": "https://api.cerebras.ai/v1",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": "{base_url}/models",
+      "model_source": "live",
+      "regions": []
+    }
+  },
+  {
+    "id": "lmstudio",
+    "label": "LM Studio",
+    "kinds": [
+      "llm"
+    ],
+    "credential": "api_key_optional",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": "loopback",
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [],
+    "llm": {
+      "protocol": "openai_chat",
+      "base_url": "http://127.0.0.1:1234/v1",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": "{base_url}/models",
+      "model_source": "live",
+      "regions": []
+    }
+  },
+  {
+    "id": "unsloth",
+    "label": "Unsloth",
+    "kinds": [
+      "llm"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": "loopback",
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [],
+    "llm": {
+      "protocol": "openai_chat",
+      "base_url": "http://127.0.0.1:8888/v1",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": "{base_url}/models",
+      "model_source": "live",
+      "regions": []
+    }
+  },
+  {
+    "id": "apple_foundation",
+    "label": "Apple Intelligence",
+    "kinds": [
+      "llm"
+    ],
+    "credential": "none",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": true,
+    "local": "on_device",
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [],
+    "llm": {
+      "protocol": "on_device",
+      "base_url": null,
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": null,
+      "model_source": "catalog",
+      "regions": []
+    }
+  },
+  {
+    "id": "custom",
+    "label": "Custom",
+    "kinds": [
+      "llm",
+      "stt"
+    ],
+    "credential": "api_key_optional",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [],
+    "llm": {
+      "protocol": "openai_chat",
+      "base_url": null,
+      "base_url_required": true,
+      "base_url_template": null,
+      "models_endpoint": "{base_url}/models",
+      "model_source": "live",
+      "regions": []
+    },
+    "stt": {
+      "protocol": "deepgram",
+      "base_url": null,
+      "base_url_required": true,
+      "base_url_template": null,
+      "models_endpoint": null,
+      "model_source": "user",
+      "regions": [],
+      "recorded_limits": null
+    }
+  },
+  {
+    "id": "soniqo",
+    "label": "Soniqo",
+    "kinds": [
+      "stt"
+    ],
+    "credential": "none",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": true,
+    "local": "on_device",
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [],
+    "stt": {
+      "protocol": "on_device",
+      "base_url": null,
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": null,
+      "model_source": "catalog",
+      "regions": [],
+      "recorded_limits": null
+    }
+  },
+  {
+    "id": "apple_speech",
+    "label": "Apple Speech",
+    "kinds": [
+      "stt"
+    ],
+    "credential": "none",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": true,
+    "local": "on_device",
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [],
+    "stt": {
+      "protocol": "on_device",
+      "base_url": null,
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": null,
+      "model_source": "catalog",
+      "regions": [],
+      "recorded_limits": null
+    }
+  },
+  {
+    "id": "local_file",
+    "label": "BYO-model",
+    "kinds": [
+      "stt"
+    ],
+    "credential": "none",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": true,
+    "local": "on_device",
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [],
+    "stt": {
+      "protocol": "on_device",
+      "base_url": null,
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": null,
+      "model_source": "user",
+      "regions": [],
+      "recorded_limits": null
+    }
+  },
+  {
+    "id": "deepgram",
+    "label": "Deepgram",
+    "kinds": [
+      "stt"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [
+      "api.deepgram.com",
+      "api.eu.deepgram.com"
+    ],
+    "stt": {
+      "protocol": "deepgram",
+      "base_url": "https://api.deepgram.com/v1",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": "{base_url}/models",
+      "model_source": "catalog",
+      "regions": [
+        {
+          "id": "eu",
+          "residency": "EU",
+          "base_url": "https://api.eu.deepgram.com/v1"
+        }
+      ],
+      "recorded_limits": null
+    }
+  },
+  {
+    "id": "assemblyai",
+    "label": "AssemblyAI",
+    "kinds": [
+      "stt"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [
+      "api.assemblyai.com",
+      "streaming.assemblyai.com",
+      "api.eu.assemblyai.com",
+      "streaming.eu.assemblyai.com"
+    ],
+    "stt": {
+      "protocol": "native",
+      "base_url": "https://api.assemblyai.com",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": null,
+      "model_source": "catalog",
+      "regions": [
+        {
+          "id": "eu",
+          "residency": "EU",
+          "base_url": "https://api.eu.assemblyai.com"
+        }
+      ],
+      "recorded_limits": null
+    }
+  },
+  {
+    "id": "dashscope",
+    "label": "Alibaba Cloud Model Studio",
+    "kinds": [
+      "stt"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [
+      "dashscope-intl.aliyuncs.com"
+    ],
+    "stt": {
+      "protocol": "native",
+      "base_url": "https://dashscope-intl.aliyuncs.com",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": "{base_url}/compatible-mode/v1/models",
+      "model_source": "catalog",
+      "regions": [],
+      "recorded_limits": null
+    }
+  },
+  {
+    "id": "google_cloud",
+    "label": "Google Cloud Speech-to-Text",
+    "kinds": [
+      "stt"
+    ],
+    "credential": "access_token",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [
+      "speech.googleapis.com"
+    ],
+    "stt": {
+      "protocol": "native",
+      "base_url": "https://speech.googleapis.com/v1",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": null,
+      "model_source": "catalog",
+      "regions": [],
+      "recorded_limits": null
+    }
+  },
+  {
+    "id": "aws_transcribe",
+    "label": "Amazon Transcribe",
+    "kinds": [
+      "stt"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [],
+    "stt": {
+      "protocol": "openai_transcriptions",
+      "base_url": null,
+      "base_url_required": true,
+      "base_url_template": null,
+      "models_endpoint": null,
+      "model_source": "catalog",
+      "regions": [],
+      "recorded_limits": null
+    }
+  },
+  {
+    "id": "azure_speech",
+    "label": "Azure AI Speech",
+    "kinds": [
+      "stt"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [],
+    "stt": {
+      "protocol": "native",
+      "base_url": null,
+      "base_url_required": true,
+      "base_url_template": "https://{resource}.cognitiveservices.azure.com",
+      "models_endpoint": null,
+      "model_source": "catalog",
+      "regions": [],
+      "recorded_limits": null
+    }
+  },
+  {
+    "id": "elevenlabs",
+    "label": "ElevenLabs",
+    "kinds": [
+      "stt"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [
+      "api.elevenlabs.io"
+    ],
+    "stt": {
+      "protocol": "native",
+      "base_url": "https://api.elevenlabs.io",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": "{base_url}/v1/models",
+      "model_source": "catalog",
+      "regions": [],
+      "recorded_limits": null
+    }
+  },
+  {
+    "id": "soniox",
+    "label": "Soniox",
+    "kinds": [
+      "stt"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [
+      "api.soniox.com",
+      "stt-rt.soniox.com",
+      "api.eu.soniox.com",
+      "stt-rt.eu.soniox.com"
+    ],
+    "stt": {
+      "protocol": "native",
+      "base_url": "https://api.soniox.com",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": "{base_url}/v1/models",
+      "model_source": "catalog",
+      "regions": [
+        {
+          "id": "eu",
+          "residency": "EU",
+          "base_url": "https://api.eu.soniox.com"
+        }
+      ],
+      "recorded_limits": null
+    }
+  },
+  {
+    "id": "speechmatics",
+    "label": "Speechmatics",
+    "kinds": [
+      "stt"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [
+      "eu1.asr.api.speechmatics.com",
+      "eu2.rt.speechmatics.com"
+    ],
+    "stt": {
+      "protocol": "native",
+      "base_url": "https://eu1.asr.api.speechmatics.com/v2",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": null,
+      "model_source": "catalog",
+      "regions": [
+        {
+          "id": "eu",
+          "residency": "EU",
+          "base_url": "https://eu1.asr.api.speechmatics.com/v2"
+        }
+      ],
+      "recorded_limits": null
+    }
+  },
+  {
+    "id": "revai",
+    "label": "Rev AI",
+    "kinds": [
+      "stt"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [
+      "api.rev.ai"
+    ],
+    "stt": {
+      "protocol": "native",
+      "base_url": "https://api.rev.ai/speechtotext/v1",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": null,
+      "model_source": "catalog",
+      "regions": [],
+      "recorded_limits": null
+    }
+  },
+  {
+    "id": "gladia",
+    "label": "Gladia",
+    "kinds": [
+      "stt"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [
+      "api.gladia.io"
+    ],
+    "stt": {
+      "protocol": "native",
+      "base_url": "https://api.gladia.io",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": null,
+      "model_source": "catalog",
+      "regions": [],
+      "recorded_limits": null
+    }
+  },
+  {
+    "id": "cartesia",
+    "label": "Cartesia",
+    "kinds": [
+      "stt"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [
+      "api.cartesia.ai"
+    ],
+    "stt": {
+      "protocol": "native",
+      "base_url": "https://api.cartesia.ai",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": null,
+      "model_source": "catalog",
+      "regions": [],
+      "recorded_limits": null
+    }
+  },
+  {
+    "id": "smallestai",
+    "label": "Smallest AI",
+    "kinds": [
+      "stt"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [
+      "api.smallest.ai"
+    ],
+    "stt": {
+      "protocol": "native",
+      "base_url": "https://api.smallest.ai",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": null,
+      "model_source": "catalog",
+      "regions": [],
+      "recorded_limits": {
+        "max_bytes": 262144000,
+        "max_duration_s": 600
+      }
+    }
+  },
+  {
+    "id": "wisprflow",
+    "label": "Wispr Flow",
+    "kinds": [
+      "stt"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [
+      "platform-api.wisprflow.ai"
+    ],
+    "stt": {
+      "protocol": "native",
+      "base_url": "https://platform-api.wisprflow.ai",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": null,
+      "model_source": "catalog",
+      "regions": [],
+      "recorded_limits": {
+        "max_bytes": null,
+        "max_duration_s": 350
+      }
+    }
+  },
+  {
+    "id": "inworld",
+    "label": "Inworld",
+    "kinds": [
+      "stt"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [
+      "api.inworld.ai"
+    ],
+    "stt": {
+      "protocol": "native",
+      "base_url": "https://api.inworld.ai",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": null,
+      "model_source": "catalog",
+      "regions": [],
+      "recorded_limits": null
+    }
+  },
+  {
+    "id": "gradium",
+    "label": "Gradium",
+    "kinds": [
+      "stt"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [
+      "api.gradium.ai"
+    ],
+    "stt": {
+      "protocol": "native",
+      "base_url": "https://api.gradium.ai",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": null,
+      "model_source": "catalog",
+      "regions": [],
+      "recorded_limits": null
+    }
+  },
+  {
+    "id": "modulate",
+    "label": "Modulate",
+    "kinds": [
+      "stt"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [
+      "platform.modulate.ai"
+    ],
+    "stt": {
+      "protocol": "native",
+      "base_url": "https://platform.modulate.ai",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": null,
+      "model_source": "catalog",
+      "regions": [],
+      "recorded_limits": null
+    }
+  },
+  {
+    "id": "alebex",
+    "label": "Alebex",
+    "kinds": [
+      "stt"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [
+      "asr.alebex.ai"
+    ],
+    "stt": {
+      "protocol": "native",
+      "base_url": "https://asr.alebex.ai",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": null,
+      "model_source": "catalog",
+      "regions": [],
+      "recorded_limits": null
+    }
+  },
+  {
+    "id": "nvidia",
+    "label": "NVIDIA Speech NIM",
+    "kinds": [
+      "stt"
+    ],
+    "credential": "api_key_optional",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [],
+    "stt": {
+      "protocol": "native",
+      "base_url": null,
+      "base_url_required": true,
+      "base_url_template": null,
+      "models_endpoint": null,
+      "model_source": "user",
+      "regions": [],
+      "recorded_limits": null
+    }
+  },
+  {
+    "id": "nari",
+    "label": "Nari Labs",
+    "kinds": [
+      "stt"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [
+      "api.narilabs.com"
+    ],
+    "stt": {
+      "protocol": "native",
+      "base_url": "https://api.narilabs.com",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": null,
+      "model_source": "catalog",
+      "regions": [],
+      "recorded_limits": null
+    }
+  },
+  {
+    "id": "pyannote",
+    "label": "pyannoteAI",
+    "kinds": [
+      "stt"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [
+      "api.pyannote.ai"
+    ],
+    "stt": {
+      "protocol": "native",
+      "base_url": "https://api.pyannote.ai",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": null,
+      "model_source": "catalog",
+      "regions": [],
+      "recorded_limits": null
+    }
+  },
+  {
+    "id": "aquavoice",
+    "label": "AquaVoice",
+    "kinds": [
+      "stt"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": null,
+    "key_url": null,
+    "hosts": [
+      "api.aquavoice.com"
+    ],
+    "stt": {
+      "protocol": "native",
+      "base_url": "https://api.aquavoice.com/v1",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": null,
+      "model_source": "catalog",
+      "regions": [],
+      "recorded_limits": null
+    }
+  },
+  {
+    "id": "fishaudio",
+    "label": "Fish Audio",
+    "kinds": [
+      "stt"
+    ],
+    "credential": "api_key",
+    "oauth_flow": null,
+    "subscription": false,
+    "subscription_twin": null,
+    "built_in": false,
+    "local": null,
+    "docs_url": "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text",
+    "key_url": null,
+    "hosts": [
+      "api.fish.audio"
+    ],
+    "stt": {
+      "protocol": "native",
+      "base_url": "https://api.fish.audio/v1",
+      "base_url_required": false,
+      "base_url_template": null,
+      "models_endpoint": null,
+      "model_source": "catalog",
+      "regions": [],
+      "recorded_limits": null
+    }
+  }
+]

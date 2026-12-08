@@ -1,0 +1,21 @@
+{
+  "name": "@fastrepl/model-catalog",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "validate": "node scripts/validate.mjs",
+    "types": "json2ts --input schema/manifest.v1.schema.json --output types/manifest.v1.d.ts --bannerComment \"// Generated from schema/manifest.v1.schema.json by npm run types. Do not edit.\"",
+    "sync": "node scripts/sync.mjs",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "ajv": "8.20.0",
+    "ajv-formats": "3.0.1",
+    "json-schema-to-typescript": "16.0.0"
+  }
+}

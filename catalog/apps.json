@@ -1,0 +1,285 @@
+{
+  "anarlog": {
+    "listed": [
+      "alebex/alebex-asr",
+      "amazon/amazon-transcribe",
+      "amazon/amazon.nova-2-sonic-v1:0",
+      "anarlog/auto",
+      "anarlog/cloud",
+      "anthropic/claude-haiku-5.5",
+      "anthropic/claude-opus-5.5",
+      "anthropic/claude-sonnet-5",
+      "anthropic/claude-sonnet-5.5",
+      "apple/apple-speech",
+      "apple/system-language-model",
+      "aquavoice/avalon-v1.5",
+      "assemblyai/assemblyai-stt-3-7-realtime",
+      "assemblyai/stt-3.7",
+      "assemblyai/universal-3-5-pro",
+      "assemblyai/universal-3-5-pro-realtime",
+      "assemblyai/universal-3-6-pro",
+      "assemblyai/universal-3-6-pro-realtime",
+      "cartesia/ink-2",
+      "cohere/cohere-transcribe-03-2026",
+      "cohere/cohere-transcribe-arabic-07-2026",
+      "cohere/transcribe-2",
+      "cohere/transcribe-2-nano",
+      "deepgram/flux-general-en",
+      "deepgram/flux-general-multi",
+      "deepgram/nova-3",
+      "deepgram/nova-3-general",
+      "deepgram/nova-3-medical",
+      "elevenlabs/scribe-v2",
+      "elevenlabs/scribe-v2-realtime",
+      "elevenlabs/scribe_v3",
+      "elevenlabs/scribe_v3_live",
+      "fish-audio/transcribe-1-pro",
+      "fish-audio/transcribe-2-pro",
+      "funaudiollm/sensevoicesmall",
+      "gladia/solaria-1",
+      "gladia/solaria-3",
+      "google/chirp-3",
+      "google/gemini-3.1-flash-lite",
+      "google/gemini-3.1-pro-preview",
+      "google/gemini-3.5-flash",
+      "google/gemini-3.5-flash-lite",
+      "google/gemini-3.5-transcribe",
+      "google/gemini-3.5-transcribe-live",
+      "google/gemini-3.6-flash",
+      "google/gemini-3.7-flash",
+      "google/gemini-3.8-flash",
+      "google/gemini-4-hydrogen",
+      "google/gemini-4-neon",
+      "google/gemma-4-26b-a4b-it",
+      "google/latest_long",
+      "gradium/default",
+      "inworld/inworld-stt-1",
+      "meta-llama/llama-3.3-70b-instruct-fp8-fast",
+      "meta-llama/llama-4-scout-17b-16e-instruct",
+      "meta/muse-voice-transcribe-1.0",
+      "microsoft/fast-transcription",
+      "microsoft/mai-transcribe-2",
+      "microsoft/mai-transcribe-2.5",
+      "mistralai/mistral-small-3.1-24b-instruct",
+      "mistralai/voxtral-mini-2602",
+      "mistralai/voxtral-mini-3b-2507",
+      "mistralai/voxtral-mini-transcribe",
+      "mistralai/voxtral-mini-transcribe-3-0",
+      "mistralai/voxtral-mini-transcribe-realtime-2602",
+      "mistralai/voxtral-mini-transcribe-realtime-3-0",
+      "mistralai/voxtral-small-24b-2507-stt",
+      "mistralai/voxtral-small-transcribe-3-0",
+      "modulate/velma-2-stt-streaming-english-v2",
+      "modulate/velma-2-stt-streaming-multilingual-vfast",
+      "moonshotai/kimi-for-coding",
+      "moonshotai/kimi-k2.6",
+      "moonshotai/kimi-k2.7-code",
+      "nari/qwen3-asr",
+      "nari/qwen3-asr-fast",
+      "nvidia/nemotron-3-120b-a12b",
+      "nvidia/nemotron-3-asr-streaming-0.6b",
+      "nvidia/nemotron-3.5-asr-streaming-0.6b",
+      "nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b",
+      "nvidia/nemotron-3.5-transcribe",
+      "nvidia/parakeet-tdt-0.6b-v3",
+      "openai/gpt-4o-transcribe-diarize",
+      "openai/gpt-5.5",
+      "openai/gpt-live-transcribe",
+      "openai/gpt-oss-120b",
+      "openai/gpt-oss-20b",
+      "openai/gpt-transcribe",
+      "openai/whisper-1",
+      "openai/whisper-large-v3",
+      "openai/whisper-large-v3-turbo",
+      "pyannote/faster-whisper-large-v3-turbo",
+      "qwen/qwen-audio-3.1-asr-flash",
+      "qwen/qwen-audio-3.1-asr-flash-streaming",
+      "qwen/qwen3-30b-a3b-fp8",
+      "qwen/qwen3-asr-0.6b",
+      "qwen/qwen3-asr-1.7b",
+      "qwen/qwen3-asr-flash-realtime",
+      "qwen/qwen3-asr-flash-realtime-2026-02-10",
+      "revai/machine",
+      "smallestai/pulse",
+      "smallestai/pulse-pro",
+      "soniox/stt-rt-v6",
+      "soniqo/soniqo-parakeet-batch",
+      "soniqo/soniqo-parakeet-streaming",
+      "speechmatics/enhanced",
+      "speechmatics/standard",
+      "teleai/telespeechasr",
+      "wisprflow/flow",
+      "x-ai/grok-4.5",
+      "x-ai/grok-4.6",
+      "x-ai/grok-4.7",
+      "x-ai/grok-stt-2.0",
+      "x-ai/xai-stt",
+      "z-ai/glm-4.7-flash",
+      "z-ai/glm-5.2",
+      "z-ai/glm-asr-2512",
+      "~anthropic/claude-haiku-latest",
+      "~anthropic/claude-opus-latest",
+      "~anthropic/claude-sonnet-latest",
+      "~deepseek/deepseek-flash-latest",
+      "~deepseek/deepseek-pro-latest",
+      "~google/gemini-carbon-latest",
+      "~google/gemini-flash-latest",
+      "~google/gemini-hydrogen-latest",
+      "~google/gemini-neon-latest",
+      "~google/gemini-pro-latest",
+      "~moonshotai/kimi-latest",
+      "~moonshotai/kimi-pro-latest",
+      "~openai/gpt-astra-latest",
+      "~openai/gpt-luna-latest",
+      "~openai/gpt-sol-latest",
+      "~openai/gpt-terra-latest",
+      "~x-ai/grok-latest",
+      "~z-ai/glm-flash-latest",
+      "~z-ai/glm-latest"
+    ],
+    "defaults": {
+      "llm": {
+        "provider": "anarlog",
+        "model": "Auto"
+      },
+      "stt_live": {
+        "provider": "anarlog",
+        "model": "cloud"
+      },
+      "stt_recorded": {
+        "provider": "anarlog",
+        "model": "cloud"
+      },
+      "stt_fallback": null,
+      "providers": {
+        "soniqo": {
+          "stt": "soniqo-parakeet-streaming"
+        },
+        "apple_speech": {
+          "stt": "apple-speech"
+        },
+        "local_file": {
+          "stt": "local-file"
+        },
+        "deepgram": {
+          "stt": "nova-3-general"
+        },
+        "assemblyai": {
+          "stt": "assemblyai-stt-3-7"
+        },
+        "openai": {
+          "stt": "gpt-live-transcribe"
+        },
+        "openrouter": {
+          "stt": "openai/gpt-transcribe"
+        },
+        "cartesia": {
+          "stt": "ink-2"
+        },
+        "cloudflare_workers_ai": {
+          "stt": "nova-3"
+        },
+        "gladia": {
+          "stt": "solaria-1"
+        },
+        "soniox": {
+          "stt": "stt-rt-v6"
+        },
+        "elevenlabs": {
+          "stt": "scribe_v3"
+        },
+        "mistral": {
+          "stt": "voxtral-mini-transcribe-3-0"
+        },
+        "meta": {
+          "stt": "muse-voice-transcribe-1.0"
+        },
+        "pyannote": {
+          "stt": "parakeet-tdt-0.6b-v3"
+        },
+        "wisprflow": {
+          "stt": "flow"
+        },
+        "aquavoice": {
+          "stt": "avalon-v1.5"
+        },
+        "cohere": {
+          "stt": "cohere-transcribe-2.0"
+        },
+        "dashscope": {
+          "stt": "qwen3-asr-flash-realtime"
+        },
+        "zai": {
+          "stt": "glm-asr-2512"
+        },
+        "siliconflow": {
+          "stt": "FunAudioLLM/SenseVoiceSmall"
+        },
+        "groq": {
+          "stt": "whisper-large-v3-turbo"
+        },
+        "xai": {
+          "stt": "xai-stt"
+        },
+        "smallestai": {
+          "stt": "pulse"
+        },
+        "inworld": {
+          "stt": "inworld/inworld-stt-1"
+        },
+        "gradium": {
+          "stt": "default"
+        },
+        "modulate": {
+          "stt": "velma-2-stt-streaming-multilingual-vfast"
+        },
+        "alebex": {
+          "stt": "alebex-asr"
+        },
+        "nvidia": {
+          "stt": "nemotron-asr-streaming"
+        },
+        "amazon_bedrock": {
+          "stt": "amazon.nova-2-sonic-v1:0"
+        },
+        "nari": {
+          "stt": "qwen3-asr-fast"
+        },
+        "together": {
+          "stt": "openai/whisper-large-v3"
+        },
+        "speechmatics": {
+          "stt": "enhanced"
+        },
+        "azure_speech": {
+          "stt": "fast-transcription"
+        },
+        "google_cloud": {
+          "stt": "latest_long"
+        },
+        "google_generative_ai": {
+          "stt": "gemini-3.5-transcribe-live"
+        },
+        "aws_transcribe": {
+          "stt": "amazon-transcribe"
+        },
+        "revai": {
+          "stt": "machine"
+        },
+        "fishaudio": {
+          "stt": "transcribe-2-pro"
+        }
+      }
+    }
+  },
+  "char": {
+    "listed": [],
+    "defaults": {
+      "llm": null,
+      "stt_live": null,
+      "stt_recorded": null,
+      "stt_fallback": null,
+      "providers": {}
+    }
+  }
+}

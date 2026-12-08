@@ -1,0 +1,1706 @@
+[
+  {
+    "id": "alebex/alebex-asr",
+    "kind": "stt",
+    "route_ids": {
+      "alebex": "alebex-asr"
+    },
+    "stt": {
+      "mode_ids": {
+        "alebex": {
+          "live": "alebex-asr",
+          "recorded": null
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "alebex",
+    "label": "Alebex ASR"
+  },
+  {
+    "id": "amazon/amazon-transcribe",
+    "kind": "stt",
+    "route_ids": {
+      "aws_transcribe": "amazon-transcribe"
+    },
+    "stt": {
+      "mode_ids": {
+        "aws_transcribe": {
+          "live": null,
+          "recorded": "amazon-transcribe"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "amazon",
+    "label": "Amazon Transcribe"
+  },
+  {
+    "id": "amazon/amazon.nova-2-sonic-v1:0",
+    "kind": "stt",
+    "route_ids": {
+      "amazon_bedrock": "amazon.nova-2-sonic-v1:0"
+    },
+    "stt": {
+      "mode_ids": {
+        "amazon_bedrock": {
+          "live": null,
+          "recorded": "amazon.nova-2-sonic-v1:0"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "amazon",
+    "label": "Nova 2 Sonic"
+  },
+  {
+    "id": "anarlog/cloud",
+    "kind": "stt",
+    "route_ids": {
+      "anarlog": "cloud"
+    },
+    "stt": {
+      "mode_ids": {
+        "anarlog": {
+          "live": "cloud",
+          "recorded": "cloud"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "anarlog",
+    "label": "Pro (Cloud)"
+  },
+  {
+    "id": "apple/apple-speech",
+    "kind": "stt",
+    "route_ids": {
+      "apple_speech": "apple-speech"
+    },
+    "stt": {
+      "mode_ids": {
+        "apple_speech": {
+          "live": "apple-speech",
+          "recorded": "apple-speech"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "apple",
+    "label": "Apple Speech"
+  },
+  {
+    "id": "aquavoice/avalon-v1.5",
+    "kind": "stt",
+    "route_ids": {
+      "aquavoice": "avalon-v1.5"
+    },
+    "stt": {
+      "mode_ids": {
+        "aquavoice": {
+          "live": null,
+          "recorded": "avalon-v1.5"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "aquavoice",
+    "label": "Avalon 1.5"
+  },
+  {
+    "id": "assemblyai/assemblyai-stt-3-7-realtime",
+    "kind": "stt",
+    "route_ids": {
+      "assemblyai": "assemblyai-stt-3-7-realtime"
+    },
+    "stt": {
+      "mode_ids": {
+        "assemblyai": {
+          "live": "assemblyai-stt-3-7-realtime",
+          "recorded": "assemblyai-stt-3-7"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "assemblyai",
+    "label": "STT 3.7 Realtime"
+  },
+  {
+    "id": "assemblyai/stt-3.7",
+    "kind": "stt",
+    "route_ids": {
+      "assemblyai": "assemblyai-stt-3-7"
+    },
+    "stt": {
+      "mode_ids": {
+        "assemblyai": {
+          "live": null,
+          "recorded": "assemblyai-stt-3-7"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "label": "STT 3.7"
+  },
+  {
+    "id": "assemblyai/universal-3-5-pro",
+    "kind": "stt",
+    "route_ids": {
+      "assemblyai": "universal-3-5-pro"
+    },
+    "stt": {
+      "mode_ids": {
+        "assemblyai": {
+          "live": null,
+          "recorded": "universal-3-5-pro"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "label": "Universal 3.5 Pro"
+  },
+  {
+    "id": "assemblyai/universal-3-5-pro-realtime",
+    "kind": "stt",
+    "route_ids": {
+      "assemblyai": "universal-3-5-pro-realtime"
+    },
+    "stt": {
+      "mode_ids": {
+        "assemblyai": {
+          "live": "universal-3-5-pro-realtime",
+          "recorded": "universal-3-5-pro"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "assemblyai",
+    "label": "Universal 3.5 Pro Realtime"
+  },
+  {
+    "id": "assemblyai/universal-3-6-pro",
+    "kind": "stt",
+    "route_ids": {
+      "openrouter": "assemblyai/universal-3-6-pro"
+    },
+    "stt": {
+      "mode_ids": {
+        "openrouter": {
+          "live": null,
+          "recorded": "assemblyai/universal-3-6-pro"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "label": "Universal 3.6 Pro"
+  },
+  {
+    "id": "assemblyai/universal-3-6-pro-realtime",
+    "kind": "stt",
+    "route_ids": {
+      "assemblyai": "universal-3-6-pro-realtime"
+    },
+    "stt": {
+      "mode_ids": {
+        "assemblyai": {
+          "live": "universal-3-6-pro-realtime",
+          "recorded": "universal-3-5-pro"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "assemblyai",
+    "label": "Universal 3.6 Pro Realtime"
+  },
+  {
+    "id": "cartesia/ink-2",
+    "kind": "stt",
+    "route_ids": {
+      "cartesia": "ink-2"
+    },
+    "stt": {
+      "mode_ids": {
+        "cartesia": {
+          "live": "ink-2",
+          "recorded": "ink-2"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "cartesia",
+    "label": "Ink 2"
+  },
+  {
+    "id": "cohere/cohere-transcribe-03-2026",
+    "kind": "stt",
+    "route_ids": {
+      "cohere": "cohere-transcribe-03-2026"
+    },
+    "stt": {
+      "mode_ids": {
+        "cohere": {
+          "live": null,
+          "recorded": "cohere-transcribe-03-2026"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "cohere",
+    "label": "Cohere Transcribe"
+  },
+  {
+    "id": "cohere/cohere-transcribe-arabic-07-2026",
+    "kind": "stt",
+    "route_ids": {
+      "cohere": "cohere-transcribe-arabic-07-2026"
+    },
+    "stt": {
+      "mode_ids": {
+        "cohere": {
+          "live": null,
+          "recorded": "cohere-transcribe-arabic-07-2026"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "cohere",
+    "label": "Cohere Transcribe Arabic"
+  },
+  {
+    "id": "cohere/transcribe-2",
+    "kind": "stt",
+    "route_ids": {
+      "cohere": "cohere-transcribe-2.0"
+    },
+    "stt": {
+      "mode_ids": {
+        "cohere": {
+          "live": null,
+          "recorded": "cohere-transcribe-2.0"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "label": "Cohere Transcribe 2"
+  },
+  {
+    "id": "cohere/transcribe-2-nano",
+    "kind": "stt",
+    "route_ids": {
+      "cohere": "cohere-transcribe-2.0-nano"
+    },
+    "stt": {
+      "mode_ids": {
+        "cohere": {
+          "live": null,
+          "recorded": "cohere-transcribe-2.0-nano"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "label": "Cohere Transcribe 2 Nano"
+  },
+  {
+    "id": "deepgram/flux-general-en",
+    "kind": "stt",
+    "route_ids": {
+      "deepgram": "flux-general-en"
+    },
+    "stt": {
+      "mode_ids": {
+        "deepgram": {
+          "live": "flux-general-en",
+          "recorded": "nova-3-general"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "deepgram",
+    "label": "Flux General English"
+  },
+  {
+    "id": "deepgram/flux-general-multi",
+    "kind": "stt",
+    "route_ids": {
+      "deepgram": "flux-general-multi"
+    },
+    "stt": {
+      "mode_ids": {
+        "deepgram": {
+          "live": "flux-general-multi",
+          "recorded": "nova-3-general"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "deepgram",
+    "label": "Flux General Multilingual"
+  },
+  {
+    "id": "deepgram/nova-3",
+    "kind": "stt",
+    "route_ids": {
+      "openrouter": "deepgram/nova-3",
+      "cloudflare_workers_ai": "nova-3"
+    },
+    "stt": {
+      "mode_ids": {
+        "openrouter": {
+          "live": null,
+          "recorded": "deepgram/nova-3"
+        },
+        "cloudflare_workers_ai": {
+          "live": "nova-3",
+          "recorded": "nova-3"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "label": "Nova 3"
+  },
+  {
+    "id": "deepgram/nova-3-general",
+    "kind": "stt",
+    "route_ids": {
+      "deepgram": "nova-3-general"
+    },
+    "stt": {
+      "mode_ids": {
+        "deepgram": {
+          "live": "nova-3-general",
+          "recorded": "nova-3-general"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "deepgram",
+    "label": "Nova 3"
+  },
+  {
+    "id": "deepgram/nova-3-medical",
+    "kind": "stt",
+    "route_ids": {
+      "deepgram": "nova-3-medical"
+    },
+    "stt": {
+      "mode_ids": {
+        "deepgram": {
+          "live": "nova-3-medical",
+          "recorded": "nova-3-medical"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "deepgram",
+    "label": "Nova 3 Medical"
+  },
+  {
+    "id": "elevenlabs/scribe_v3",
+    "kind": "stt",
+    "route_ids": {
+      "elevenlabs": "scribe_v3"
+    },
+    "stt": {
+      "mode_ids": {
+        "elevenlabs": {
+          "live": null,
+          "recorded": "scribe_v3"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "elevenlabs",
+    "label": "Scribe v3"
+  },
+  {
+    "id": "elevenlabs/scribe_v3_live",
+    "kind": "stt",
+    "route_ids": {
+      "elevenlabs": "scribe_v3_live"
+    },
+    "stt": {
+      "mode_ids": {
+        "elevenlabs": {
+          "live": "scribe_v3_live",
+          "recorded": "scribe_v3"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "elevenlabs",
+    "label": "Scribe v3 Live"
+  },
+  {
+    "id": "elevenlabs/scribe-v2",
+    "kind": "stt",
+    "route_ids": {
+      "elevenlabs": "scribe_v2"
+    },
+    "stt": {
+      "mode_ids": {
+        "elevenlabs": {
+          "live": null,
+          "recorded": "scribe_v2"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "label": "Scribe V2"
+  },
+  {
+    "id": "elevenlabs/scribe-v2-realtime",
+    "kind": "stt",
+    "route_ids": {
+      "elevenlabs": "scribe_v2_realtime"
+    },
+    "stt": {
+      "mode_ids": {
+        "elevenlabs": {
+          "live": "scribe_v2_realtime",
+          "recorded": "scribe_v2"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "label": "Scribe V2 Realtime"
+  },
+  {
+    "id": "fish-audio/transcribe-1-pro",
+    "kind": "stt",
+    "route_ids": {
+      "fishaudio": "transcribe-1-pro"
+    },
+    "stt": {
+      "mode_ids": {
+        "fishaudio": {
+          "live": null,
+          "recorded": "transcribe-1-pro"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "label": "Transcribe 1 Pro"
+  },
+  {
+    "id": "fish-audio/transcribe-2-pro",
+    "kind": "stt",
+    "route_ids": {
+      "fishaudio": "transcribe-2-pro"
+    },
+    "stt": {
+      "mode_ids": {
+        "fishaudio": {
+          "live": null,
+          "recorded": "transcribe-2-pro"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "label": "Transcribe 2 Pro"
+  },
+  {
+    "id": "funaudiollm/sensevoicesmall",
+    "kind": "stt",
+    "route_ids": {
+      "siliconflow": "FunAudioLLM/SenseVoiceSmall"
+    },
+    "stt": {
+      "mode_ids": {
+        "siliconflow": {
+          "live": null,
+          "recorded": "FunAudioLLM/SenseVoiceSmall"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "funaudiollm",
+    "label": "SenseVoice Small"
+  },
+  {
+    "id": "gladia/solaria-1",
+    "kind": "stt",
+    "route_ids": {
+      "gladia": "solaria-1"
+    },
+    "stt": {
+      "mode_ids": {
+        "gladia": {
+          "live": "solaria-1",
+          "recorded": "solaria-1"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "gladia",
+    "label": "Solaria 1"
+  },
+  {
+    "id": "gladia/solaria-3",
+    "kind": "stt",
+    "route_ids": {
+      "gladia": "solaria-3"
+    },
+    "stt": {
+      "mode_ids": {
+        "gladia": {
+          "live": null,
+          "recorded": "solaria-3"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "gladia",
+    "label": "Solaria 3"
+  },
+  {
+    "id": "google/chirp-3",
+    "kind": "stt",
+    "route_ids": {
+      "openrouter": "google/chirp-3"
+    },
+    "stt": {
+      "mode_ids": {
+        "openrouter": {
+          "live": null,
+          "recorded": "google/chirp-3"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "label": "Chirp 3"
+  },
+  {
+    "id": "google/gemini-3.5-transcribe",
+    "kind": "stt",
+    "route_ids": {
+      "google_generative_ai": "gemini-3.5-transcribe"
+    },
+    "stt": {
+      "mode_ids": {
+        "google_generative_ai": {
+          "live": null,
+          "recorded": "gemini-3.5-transcribe"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "label": "3.5 Transcribe"
+  },
+  {
+    "id": "google/gemini-3.5-transcribe-live",
+    "kind": "stt",
+    "route_ids": {
+      "google_generative_ai": "gemini-3.5-transcribe-live"
+    },
+    "stt": {
+      "mode_ids": {
+        "google_generative_ai": {
+          "live": "gemini-3.5-transcribe-live",
+          "recorded": "gemini-3.5-transcribe"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    }
+  },
+  {
+    "id": "google/latest_long",
+    "kind": "stt",
+    "route_ids": {
+      "google_cloud": "latest_long"
+    },
+    "stt": {
+      "mode_ids": {
+        "google_cloud": {
+          "live": null,
+          "recorded": "latest_long"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "google",
+    "label": "Latest Long"
+  },
+  {
+    "id": "gradium/default",
+    "kind": "stt",
+    "route_ids": {
+      "gradium": "default"
+    },
+    "stt": {
+      "mode_ids": {
+        "gradium": {
+          "live": "default",
+          "recorded": null
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "gradium",
+    "label": "Default"
+  },
+  {
+    "id": "inworld/inworld-stt-1",
+    "kind": "stt",
+    "route_ids": {
+      "inworld": "inworld/inworld-stt-1"
+    },
+    "stt": {
+      "mode_ids": {
+        "inworld": {
+          "live": "inworld/inworld-stt-1",
+          "recorded": null
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "inworld",
+    "label": "Inworld STT 1"
+  },
+  {
+    "id": "meta/muse-voice-transcribe-1.0",
+    "kind": "stt",
+    "route_ids": {
+      "meta": "muse-voice-transcribe-1.0"
+    },
+    "stt": {
+      "mode_ids": {
+        "meta": {
+          "live": "muse-voice-transcribe-1.0",
+          "recorded": "muse-voice-transcribe-1.0"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "label": "Muse Voice Transcribe"
+  },
+  {
+    "id": "microsoft/fast-transcription",
+    "kind": "stt",
+    "route_ids": {
+      "azure_speech": "fast-transcription"
+    },
+    "stt": {
+      "mode_ids": {
+        "azure_speech": {
+          "live": null,
+          "recorded": "fast-transcription"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "microsoft",
+    "label": "Fast Transcription"
+  },
+  {
+    "id": "microsoft/mai-transcribe-2",
+    "kind": "stt",
+    "route_ids": {
+      "openrouter": "microsoft/mai-transcribe-2"
+    },
+    "stt": {
+      "mode_ids": {
+        "openrouter": {
+          "live": null,
+          "recorded": "microsoft/mai-transcribe-2"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "label": "MAI Transcribe 2"
+  },
+  {
+    "id": "microsoft/mai-transcribe-2.5",
+    "kind": "stt",
+    "route_ids": {
+      "openrouter": "microsoft/mai-transcribe-2.5",
+      "azure_speech": "MAI-Transcribe-2.5"
+    },
+    "stt": {
+      "mode_ids": {
+        "openrouter": {
+          "live": null,
+          "recorded": "microsoft/mai-transcribe-2.5"
+        },
+        "azure_speech": {
+          "live": null,
+          "recorded": "MAI-Transcribe-2.5"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "status": "preview",
+    "label": "MAI Transcribe 2.5 (Preview)"
+  },
+  {
+    "id": "mistralai/voxtral-mini-2602",
+    "kind": "stt",
+    "route_ids": {
+      "mistral": "voxtral-mini-2602"
+    },
+    "stt": {
+      "mode_ids": {
+        "mistral": {
+          "live": null,
+          "recorded": "voxtral-mini-2602"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "mistralai",
+    "label": "Voxtral Mini Transcribe 2"
+  },
+  {
+    "id": "mistralai/voxtral-mini-3b-2507",
+    "kind": "stt",
+    "route_ids": {
+      "openrouter": "mistralai/voxtral-mini-3b-2507"
+    },
+    "stt": {
+      "mode_ids": {
+        "openrouter": {
+          "live": null,
+          "recorded": "mistralai/voxtral-mini-3b-2507"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "label": "Voxtral Mini 3B"
+  },
+  {
+    "id": "mistralai/voxtral-mini-transcribe",
+    "kind": "stt",
+    "route_ids": {
+      "openrouter": "mistralai/voxtral-mini-transcribe"
+    },
+    "stt": {
+      "mode_ids": {
+        "openrouter": {
+          "live": null,
+          "recorded": "mistralai/voxtral-mini-transcribe"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "label": "Voxtral Mini Transcribe"
+  },
+  {
+    "id": "mistralai/voxtral-mini-transcribe-3-0",
+    "kind": "stt",
+    "route_ids": {
+      "openrouter": "mistralai/voxtral-mini-transcribe-3-0",
+      "mistral": "voxtral-mini-transcribe-3-0"
+    },
+    "stt": {
+      "mode_ids": {
+        "openrouter": {
+          "live": null,
+          "recorded": "mistralai/voxtral-mini-transcribe-3-0"
+        },
+        "mistral": {
+          "live": null,
+          "recorded": "voxtral-mini-transcribe-3-0"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "status": "preview",
+    "label": "Voxtral Mini Transcribe 3"
+  },
+  {
+    "id": "mistralai/voxtral-mini-transcribe-realtime-2602",
+    "kind": "stt",
+    "route_ids": {
+      "mistral": "voxtral-mini-transcribe-realtime-2602"
+    },
+    "stt": {
+      "mode_ids": {
+        "mistral": {
+          "live": "voxtral-mini-transcribe-realtime-2602",
+          "recorded": "voxtral-mini-2602"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "mistralai",
+    "label": "Voxtral Realtime 2"
+  },
+  {
+    "id": "mistralai/voxtral-mini-transcribe-realtime-3-0",
+    "kind": "stt",
+    "route_ids": {
+      "mistral": "voxtral-mini-transcribe-realtime-3-0"
+    },
+    "stt": {
+      "mode_ids": {
+        "mistral": {
+          "live": "voxtral-mini-transcribe-realtime-3-0",
+          "recorded": "voxtral-mini-transcribe-3-0"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "mistralai",
+    "label": "Voxtral Realtime 3",
+    "status": "preview"
+  },
+  {
+    "id": "mistralai/voxtral-small-24b-2507-stt",
+    "kind": "stt",
+    "route_ids": {
+      "openrouter": "mistralai/voxtral-small-24b-2507-stt"
+    },
+    "stt": {
+      "mode_ids": {
+        "openrouter": {
+          "live": null,
+          "recorded": "mistralai/voxtral-small-24b-2507-stt"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "label": "Voxtral Small 24B"
+  },
+  {
+    "id": "mistralai/voxtral-small-transcribe-3-0",
+    "kind": "stt",
+    "route_ids": {
+      "openrouter": "mistralai/voxtral-small-transcribe-3-0",
+      "mistral": "voxtral-small-transcribe-3-0"
+    },
+    "stt": {
+      "mode_ids": {
+        "openrouter": {
+          "live": null,
+          "recorded": "mistralai/voxtral-small-transcribe-3-0"
+        },
+        "mistral": {
+          "live": null,
+          "recorded": "voxtral-small-transcribe-3-0"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "status": "preview",
+    "label": "Voxtral Small Transcribe 3"
+  },
+  {
+    "id": "modulate/velma-2-stt-streaming-english-v2",
+    "kind": "stt",
+    "route_ids": {
+      "modulate": "velma-2-stt-streaming-english-v2"
+    },
+    "stt": {
+      "mode_ids": {
+        "modulate": {
+          "live": "velma-2-stt-streaming-english-v2",
+          "recorded": null
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "modulate",
+    "label": "Velma 2 English"
+  },
+  {
+    "id": "modulate/velma-2-stt-streaming-multilingual-vfast",
+    "kind": "stt",
+    "route_ids": {
+      "modulate": "velma-2-stt-streaming-multilingual-vfast"
+    },
+    "stt": {
+      "mode_ids": {
+        "modulate": {
+          "live": "velma-2-stt-streaming-multilingual-vfast",
+          "recorded": null
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "modulate",
+    "label": "Velma 2 Multilingual"
+  },
+  {
+    "id": "nari/qwen3-asr",
+    "kind": "stt",
+    "route_ids": {
+      "nari": "qwen3-asr"
+    },
+    "stt": {
+      "mode_ids": {
+        "nari": {
+          "live": "qwen3-asr",
+          "recorded": null
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "nari",
+    "label": "Qwen3 ASR"
+  },
+  {
+    "id": "nari/qwen3-asr-fast",
+    "kind": "stt",
+    "route_ids": {
+      "nari": "qwen3-asr-fast"
+    },
+    "stt": {
+      "mode_ids": {
+        "nari": {
+          "live": "qwen3-asr-fast",
+          "recorded": null
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "nari",
+    "label": "Qwen3 ASR Fast"
+  },
+  {
+    "id": "nvidia/nemotron-3-asr-streaming-0.6b",
+    "kind": "stt",
+    "route_ids": {
+      "together": "nvidia/nemotron-3-asr-streaming-0.6b"
+    },
+    "stt": {
+      "mode_ids": {
+        "together": {
+          "live": null,
+          "recorded": "nvidia/nemotron-3-asr-streaming-0.6b"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "nvidia",
+    "label": "Nemotron 3 ASR 0.6B"
+  },
+  {
+    "id": "nvidia/nemotron-3.5-asr-streaming-0.6b",
+    "kind": "stt",
+    "route_ids": {
+      "together": "nvidia/nemotron-3.5-asr-streaming-0.6b"
+    },
+    "stt": {
+      "mode_ids": {
+        "together": {
+          "live": null,
+          "recorded": "nvidia/nemotron-3.5-asr-streaming-0.6b"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "nvidia",
+    "label": "Nemotron 3.5 ASR 0.6B"
+  },
+  {
+    "id": "nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b",
+    "kind": "stt",
+    "route_ids": {
+      "openrouter": "nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b"
+    },
+    "stt": {
+      "mode_ids": {
+        "openrouter": {
+          "live": null,
+          "recorded": "nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    }
+  },
+  {
+    "id": "nvidia/nemotron-3.5-transcribe",
+    "kind": "stt",
+    "route_ids": {
+      "openrouter": "nvidia/nemotron-3.5-transcribe"
+    },
+    "stt": {
+      "mode_ids": {
+        "openrouter": {
+          "live": null,
+          "recorded": "nvidia/nemotron-3.5-transcribe"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "label": "Nemotron 3.5 Transcribe"
+  },
+  {
+    "id": "nvidia/parakeet-tdt-0.6b-v3",
+    "kind": "stt",
+    "route_ids": {
+      "openrouter": "nvidia/parakeet-tdt-0.6b-v3",
+      "together": "nvidia/parakeet-tdt-0.6b-v3",
+      "pyannote": "parakeet-tdt-0.6b-v3"
+    },
+    "stt": {
+      "mode_ids": {
+        "openrouter": {
+          "live": null,
+          "recorded": "nvidia/parakeet-tdt-0.6b-v3"
+        },
+        "together": {
+          "live": null,
+          "recorded": "nvidia/parakeet-tdt-0.6b-v3"
+        },
+        "pyannote": {
+          "live": null,
+          "recorded": "parakeet-tdt-0.6b-v3"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "label": "Parakeet TDT 0.6B V3"
+  },
+  {
+    "id": "openai/gpt-4o-transcribe-diarize",
+    "kind": "stt",
+    "route_ids": {
+      "openai": "gpt-4o-transcribe-diarize"
+    },
+    "stt": {
+      "mode_ids": {
+        "openai": {
+          "live": null,
+          "recorded": "gpt-4o-transcribe-diarize"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "openai",
+    "label": "GPT-4o Transcribe Diarize"
+  },
+  {
+    "id": "openai/gpt-live-transcribe",
+    "kind": "stt",
+    "route_ids": {
+      "openai": "gpt-live-transcribe"
+    },
+    "stt": {
+      "mode_ids": {
+        "openai": {
+          "live": "gpt-live-transcribe",
+          "recorded": "gpt-transcribe"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "label": "GPT Live Transcribe"
+  },
+  {
+    "id": "openai/gpt-transcribe",
+    "kind": "stt",
+    "route_ids": {
+      "openai": "gpt-transcribe",
+      "openrouter": "openai/gpt-transcribe"
+    },
+    "stt": {
+      "mode_ids": {
+        "openai": {
+          "live": null,
+          "recorded": "gpt-transcribe"
+        },
+        "openrouter": {
+          "live": null,
+          "recorded": "openai/gpt-transcribe"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "label": "GPT Transcribe"
+  },
+  {
+    "id": "openai/whisper-1",
+    "kind": "stt",
+    "route_ids": {
+      "openai": "whisper-1",
+      "openrouter": "openai/whisper-1"
+    },
+    "stt": {
+      "mode_ids": {
+        "openai": {
+          "live": null,
+          "recorded": "whisper-1"
+        },
+        "openrouter": {
+          "live": null,
+          "recorded": "openai/whisper-1"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "label": "Whisper 1"
+  },
+  {
+    "id": "openai/whisper-large-v3",
+    "kind": "stt",
+    "route_ids": {
+      "openrouter": "openai/whisper-large-v3",
+      "groq": "whisper-large-v3",
+      "together": "openai/whisper-large-v3"
+    },
+    "stt": {
+      "mode_ids": {
+        "openrouter": {
+          "live": null,
+          "recorded": "openai/whisper-large-v3"
+        },
+        "groq": {
+          "live": null,
+          "recorded": "whisper-large-v3"
+        },
+        "together": {
+          "live": null,
+          "recorded": "openai/whisper-large-v3"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "label": "Whisper Large V3"
+  },
+  {
+    "id": "openai/whisper-large-v3-turbo",
+    "kind": "stt",
+    "route_ids": {
+      "openrouter": "openai/whisper-large-v3-turbo",
+      "groq": "whisper-large-v3-turbo"
+    },
+    "stt": {
+      "mode_ids": {
+        "openrouter": {
+          "live": null,
+          "recorded": "openai/whisper-large-v3-turbo"
+        },
+        "groq": {
+          "live": null,
+          "recorded": "whisper-large-v3-turbo"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "label": "Whisper Large V3 Turbo"
+  },
+  {
+    "id": "pyannote/faster-whisper-large-v3-turbo",
+    "kind": "stt",
+    "route_ids": {
+      "pyannote": "faster-whisper-large-v3-turbo"
+    },
+    "stt": {
+      "mode_ids": {
+        "pyannote": {
+          "live": null,
+          "recorded": "faster-whisper-large-v3-turbo"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "pyannote",
+    "label": "Faster Whisper Large V3 Turbo"
+  },
+  {
+    "id": "qwen/qwen-audio-3.1-asr-flash",
+    "kind": "stt",
+    "route_ids": {
+      "openrouter": "qwen/qwen-audio-3.1-asr-flash"
+    },
+    "stt": {
+      "mode_ids": {
+        "openrouter": {
+          "live": null,
+          "recorded": "qwen/qwen-audio-3.1-asr-flash"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "label": "Qwen-Audio 3.1 ASR Flash"
+  },
+  {
+    "id": "qwen/qwen-audio-3.1-asr-flash-streaming",
+    "kind": "stt",
+    "route_ids": {
+      "dashscope": "qwen-audio-3.1-asr-flash-streaming"
+    },
+    "stt": {
+      "mode_ids": {
+        "dashscope": {
+          "live": "qwen-audio-3.1-asr-flash-streaming",
+          "recorded": null
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "qwen",
+    "label": "Qwen-Audio 3.1 ASR Flash Streaming"
+  },
+  {
+    "id": "qwen/qwen3-asr-0.6b",
+    "kind": "stt",
+    "route_ids": {
+      "openrouter": "qwen/qwen3-asr-0.6b"
+    },
+    "stt": {
+      "mode_ids": {
+        "openrouter": {
+          "live": null,
+          "recorded": "qwen/qwen3-asr-0.6b"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "label": "Qwen3 ASR 0.6B"
+  },
+  {
+    "id": "qwen/qwen3-asr-1.7b",
+    "kind": "stt",
+    "route_ids": {
+      "openrouter": "qwen/qwen3-asr-1.7b"
+    },
+    "stt": {
+      "mode_ids": {
+        "openrouter": {
+          "live": null,
+          "recorded": "qwen/qwen3-asr-1.7b"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "label": "Qwen3 ASR 1.7B"
+  },
+  {
+    "id": "qwen/qwen3-asr-flash-realtime",
+    "kind": "stt",
+    "route_ids": {
+      "dashscope": "qwen3-asr-flash-realtime"
+    },
+    "stt": {
+      "mode_ids": {
+        "dashscope": {
+          "live": "qwen3-asr-flash-realtime",
+          "recorded": null
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "qwen",
+    "label": "Qwen3 ASR Flash Realtime"
+  },
+  {
+    "id": "qwen/qwen3-asr-flash-realtime-2026-02-10",
+    "kind": "stt",
+    "route_ids": {
+      "dashscope": "qwen3-asr-flash-realtime-2026-02-10"
+    },
+    "stt": {
+      "mode_ids": {
+        "dashscope": {
+          "live": "qwen3-asr-flash-realtime-2026-02-10",
+          "recorded": null
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "qwen",
+    "label": "Qwen3 ASR Flash Realtime (2026-02-10)"
+  },
+  {
+    "id": "revai/machine",
+    "kind": "stt",
+    "route_ids": {
+      "revai": "machine"
+    },
+    "stt": {
+      "mode_ids": {
+        "revai": {
+          "live": null,
+          "recorded": "machine"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "revai",
+    "label": "Machine Transcription"
+  },
+  {
+    "id": "smallestai/pulse",
+    "kind": "stt",
+    "route_ids": {
+      "smallestai": "pulse"
+    },
+    "stt": {
+      "mode_ids": {
+        "smallestai": {
+          "live": "pulse",
+          "recorded": "pulse"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "smallestai",
+    "label": "Pulse"
+  },
+  {
+    "id": "smallestai/pulse-pro",
+    "kind": "stt",
+    "route_ids": {
+      "smallestai": "pulse-pro"
+    },
+    "stt": {
+      "mode_ids": {
+        "smallestai": {
+          "live": null,
+          "recorded": "pulse-pro"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "smallestai",
+    "label": "Pulse Pro"
+  },
+  {
+    "id": "soniox/stt-rt-v6",
+    "kind": "stt",
+    "route_ids": {
+      "soniox": "stt-rt-v6"
+    },
+    "stt": {
+      "mode_ids": {
+        "soniox": {
+          "live": "stt-rt-v6",
+          "recorded": "stt-async-v6"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "soniox",
+    "label": "Soniox 6"
+  },
+  {
+    "id": "soniqo/soniqo-parakeet-batch",
+    "kind": "stt",
+    "route_ids": {
+      "soniqo": "soniqo-parakeet-batch"
+    },
+    "stt": {
+      "mode_ids": {
+        "soniqo": {
+          "live": null,
+          "recorded": "soniqo-parakeet-batch"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "soniqo",
+    "label": "Parakeet Batch"
+  },
+  {
+    "id": "soniqo/soniqo-parakeet-streaming",
+    "kind": "stt",
+    "route_ids": {
+      "soniqo": "soniqo-parakeet-streaming"
+    },
+    "stt": {
+      "mode_ids": {
+        "soniqo": {
+          "live": "soniqo-parakeet-streaming",
+          "recorded": null
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "soniqo",
+    "label": "Parakeet Streaming"
+  },
+  {
+    "id": "speechmatics/enhanced",
+    "kind": "stt",
+    "route_ids": {
+      "speechmatics": "enhanced"
+    },
+    "stt": {
+      "mode_ids": {
+        "speechmatics": {
+          "live": null,
+          "recorded": "enhanced"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "speechmatics",
+    "label": "Enhanced"
+  },
+  {
+    "id": "speechmatics/standard",
+    "kind": "stt",
+    "route_ids": {
+      "speechmatics": "standard"
+    },
+    "stt": {
+      "mode_ids": {
+        "speechmatics": {
+          "live": null,
+          "recorded": "standard"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "speechmatics",
+    "label": "Standard"
+  },
+  {
+    "id": "teleai/telespeechasr",
+    "kind": "stt",
+    "route_ids": {
+      "siliconflow": "TeleAI/TeleSpeechASR"
+    },
+    "stt": {
+      "mode_ids": {
+        "siliconflow": {
+          "live": null,
+          "recorded": "TeleAI/TeleSpeechASR"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "teleai",
+    "label": "TeleSpeech ASR"
+  },
+  {
+    "id": "wisprflow/flow",
+    "kind": "stt",
+    "route_ids": {
+      "wisprflow": "flow"
+    },
+    "stt": {
+      "mode_ids": {
+        "wisprflow": {
+          "live": "flow",
+          "recorded": "flow"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "wisprflow",
+    "label": "Flow"
+  },
+  {
+    "id": "x-ai/grok-stt-2.0",
+    "kind": "stt",
+    "route_ids": {
+      "openrouter": "x-ai/grok-stt-2.0"
+    },
+    "stt": {
+      "mode_ids": {
+        "openrouter": {
+          "live": null,
+          "recorded": "x-ai/grok-stt-2.0"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "label": "Grok STT 2.0"
+  },
+  {
+    "id": "x-ai/xai-stt",
+    "kind": "stt",
+    "route_ids": {
+      "xai": "xai-stt"
+    },
+    "stt": {
+      "mode_ids": {
+        "xai": {
+          "live": "xai-stt",
+          "recorded": "xai-stt"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "x-ai",
+    "label": "xAI Speech to Text"
+  },
+  {
+    "id": "z-ai/glm-asr-2512",
+    "kind": "stt",
+    "route_ids": {
+      "zai": "glm-asr-2512"
+    },
+    "stt": {
+      "mode_ids": {
+        "zai": {
+          "live": null,
+          "recorded": "glm-asr-2512"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "vendor": "z-ai",
+    "label": "GLM ASR"
+  }
+]
