@@ -3,22 +3,22 @@
     {
       "id": "openrouter",
       "url": "https://openrouter.ai/api/v1/models",
-      "fetched_at": "2026-12-08T08:11:19Z"
+      "fetched_at": "2026-12-08T10:52:03Z"
     },
     {
       "id": "openrouter-transcription",
       "url": "https://openrouter.ai/api/v1/models?output_modalities=transcription",
-      "fetched_at": "2026-12-08T08:11:19Z"
+      "fetched_at": "2026-12-08T10:52:03Z"
     },
     {
       "id": "openrouter-zdr",
       "url": "https://openrouter.ai/api/v1/endpoints/zdr",
-      "fetched_at": "2026-12-08T08:11:19Z"
+      "fetched_at": "2026-12-08T10:52:03Z"
     },
     {
       "id": "vercel-ai-gateway",
       "url": "https://ai-gateway.vercel.sh/v1/models",
-      "fetched_at": "2026-12-08T08:11:19Z"
+      "fetched_at": "2026-12-08T10:52:03Z"
     }
   ],
   "models": [
@@ -34,6 +34,15 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -81,6 +90,16 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -130,6 +149,15 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -176,6 +204,15 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -224,6 +261,14 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -270,6 +315,14 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -314,6 +367,14 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -360,6 +421,13 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -405,6 +473,14 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -453,6 +529,14 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -499,6 +583,14 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -547,6 +639,13 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -592,6 +691,14 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -639,6 +746,14 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -684,6 +799,15 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -731,6 +855,16 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -780,6 +914,15 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -827,6 +970,15 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -873,6 +1025,16 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -922,6 +1084,9 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -953,6 +1118,14 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -1000,6 +1173,13 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -1044,6 +1224,13 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "high",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -1090,6 +1277,9 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -1125,6 +1315,9 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -1162,6 +1355,9 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -1197,6 +1393,13 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "high",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -1238,6 +1441,13 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -1278,6 +1488,9 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -1311,7 +1524,17 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -1349,6 +1572,12 @@
       "zdr": {
         "openrouter": false,
         "vercel": true
+      },
+      "route_efforts": {
+        "vercel": [
+          "low",
+          "medium"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -1388,6 +1617,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -1424,6 +1656,9 @@
       "zdr": {
         "openrouter": false,
         "vercel": true
+      },
+      "route_efforts": {
+        "vercel": []
       },
       "status": "ga",
       "tier": null,
@@ -1463,6 +1698,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -1499,6 +1737,9 @@
       "zdr": {
         "openrouter": false,
         "vercel": true
+      },
+      "route_efforts": {
+        "vercel": []
       },
       "status": "ga",
       "tier": null,
@@ -1537,6 +1778,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -1572,6 +1816,9 @@
       "zdr": {
         "openrouter": false,
         "vercel": true
+      },
+      "route_efforts": {
+        "vercel": []
       },
       "status": "ga",
       "tier": null,
@@ -1611,6 +1858,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -1647,6 +1897,22 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "vercel": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -1692,6 +1958,15 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -1729,6 +2004,22 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "vercel": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -1774,6 +2065,15 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -1811,6 +2111,22 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "vercel": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -1856,6 +2172,15 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -1893,6 +2218,15 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "vercel": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -1932,6 +2266,10 @@
         "openrouter": true,
         "vercel": true
       },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -1970,6 +2308,9 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -2007,6 +2348,24 @@
       "zdr": {
         "openrouter": true,
         "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -2053,6 +2412,16 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -2090,6 +2459,15 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -2135,6 +2513,15 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -2178,6 +2565,15 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -2223,6 +2619,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -2259,6 +2658,15 @@
       "zdr": {
         "openrouter": true,
         "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -2298,6 +2706,14 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -2335,6 +2751,22 @@
       "zdr": {
         "openrouter": true,
         "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "max"
+        ],
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -2380,6 +2812,15 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -2417,6 +2858,24 @@
       "zdr": {
         "openrouter": true,
         "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -2463,6 +2922,16 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -2500,6 +2969,24 @@
       "zdr": {
         "openrouter": true,
         "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -2546,6 +3033,16 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -2584,6 +3081,16 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -2621,6 +3128,24 @@
       "zdr": {
         "openrouter": true,
         "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -2667,6 +3192,16 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -2705,6 +3240,16 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -2742,6 +3287,22 @@
       "zdr": {
         "openrouter": true,
         "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "vercel": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -2787,6 +3348,15 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -2824,6 +3394,15 @@
       "zdr": {
         "openrouter": false,
         "vercel": true
+      },
+      "route_efforts": {
+        "vercel": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -2863,6 +3442,10 @@
         "openrouter": true,
         "vercel": true
       },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -2900,6 +3483,22 @@
       "zdr": {
         "openrouter": true,
         "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "max"
+        ],
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -2945,6 +3544,15 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -2982,6 +3590,24 @@
       "zdr": {
         "openrouter": true,
         "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -3028,6 +3654,16 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -3065,6 +3701,22 @@
       "zdr": {
         "openrouter": true,
         "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "vercel": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -3110,6 +3762,15 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -3148,6 +3809,7 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -3179,6 +3841,7 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -3210,6 +3873,7 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -3241,6 +3905,7 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -3271,6 +3936,14 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "preview",
       "tier": null,
@@ -3314,6 +3987,14 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -3356,6 +4037,15 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -3393,6 +4083,15 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -3438,6 +4137,15 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -3482,6 +4190,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -3518,6 +4229,14 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "xhigh"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -3556,6 +4275,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -3590,6 +4312,10 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": []
       },
       "status": "ga",
       "tier": null,
@@ -3627,6 +4353,9 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -3666,6 +4395,9 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -3702,6 +4434,9 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -3740,6 +4475,9 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -3777,6 +4515,7 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -3808,6 +4547,7 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -3839,6 +4579,7 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -3869,6 +4610,9 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -3907,6 +4651,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -3943,6 +4690,9 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -3981,6 +4731,9 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "vercel": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -4016,6 +4769,9 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -4054,6 +4810,14 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -4091,6 +4855,9 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -4126,7 +4893,16 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -4165,6 +4941,9 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -4200,7 +4979,15 @@
       },
       "zdr": {
         "openrouter": false,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -4236,7 +5023,20 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "high",
+          "xhigh"
+        ],
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -4277,7 +5077,21 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ],
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -4321,6 +5135,20 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ],
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -4362,7 +5190,20 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "high",
+          "xhigh"
+        ],
+        "vercel": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -4403,7 +5244,21 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ],
+        "vercel": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -4445,7 +5300,21 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ],
+        "vercel": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -4488,7 +5357,21 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ],
+        "vercel": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -4533,6 +5416,14 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -4570,6 +5461,14 @@
       "zdr": {
         "openrouter": false,
         "vercel": true
+      },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -4609,6 +5508,14 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -4647,6 +5554,7 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -4678,6 +5586,7 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -4709,6 +5618,7 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -4734,6 +5644,14 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": [
+          "low",
+          "medium",
+          "xhigh"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -4772,6 +5690,19 @@
       "zdr": {
         "openrouter": true,
         "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ],
+        "vercel": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -4816,6 +5747,7 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -4847,6 +5779,7 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -4878,6 +5811,7 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -4904,6 +5838,7 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -4934,6 +5869,14 @@
       "zdr": {
         "openrouter": false,
         "vercel": true
+      },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -4971,7 +5914,16 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -5008,7 +5960,16 @@
       },
       "zdr": {
         "openrouter": false,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -5049,6 +6010,14 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -5086,6 +6055,13 @@
       "zdr": {
         "openrouter": false,
         "vercel": true
+      },
+      "route_efforts": {
+        "vercel": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -5125,6 +6101,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "preview",
       "tier": null,
       "capabilities": [
@@ -5162,7 +6141,15 @@
       },
       "zdr": {
         "openrouter": false,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "vercel": [
+          "minimal",
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -5202,6 +6189,14 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "minimal",
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -5239,6 +6234,15 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "preview",
       "tier": null,
@@ -5283,7 +6287,15 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -5323,6 +6335,9 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "preview",
       "tier": null,
       "capabilities": [
@@ -5358,7 +6373,18 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "minimal",
+          "high"
+        ],
+        "vercel": [
+          "minimal",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -5401,6 +6427,13 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "minimal",
+          "high"
+        ]
+      },
       "status": "preview",
       "tier": null,
       "capabilities": [
@@ -5440,7 +6473,22 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high"
+        ],
+        "vercel": [
+          "minimal",
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -5487,6 +6535,14 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "minimal",
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -5523,7 +6579,18 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "minimal",
+          "high"
+        ],
+        "vercel": [
+          "minimal",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -5564,6 +6631,15 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "preview",
       "tier": null,
@@ -5608,7 +6684,19 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high"
+        ],
+        "vercel": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "preview",
       "tier": null,
@@ -5653,6 +6741,13 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "status": "preview",
       "tier": null,
       "capabilities": [
@@ -5690,6 +6785,13 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "preview",
       "tier": null,
@@ -5734,6 +6836,20 @@
         "openrouter": true,
         "vercel": true
       },
+      "route_efforts": {
+        "openrouter": [
+          "minimal",
+          "low",
+          "medium",
+          "high"
+        ],
+        "vercel": [
+          "minimal",
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -5776,7 +6892,21 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "minimal",
+          "low",
+          "medium",
+          "high"
+        ],
+        "vercel": [
+          "minimal",
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -5822,6 +6952,14 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "minimal",
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -5860,6 +6998,7 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -5886,6 +7025,7 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -5916,6 +7056,20 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "minimal",
+          "low",
+          "medium",
+          "high"
+        ],
+        "vercel": [
+          "minimal",
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -5961,6 +7115,14 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "minimal",
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -5998,6 +7160,18 @@
       "zdr": {
         "openrouter": true,
         "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high"
+        ],
+        "vercel": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -6040,7 +7214,19 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high"
+        ],
+        "vercel": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -6083,7 +7269,19 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high"
+        ],
+        "vercel": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -6126,7 +7324,19 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high"
+        ],
+        "vercel": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -6169,7 +7379,21 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ],
+        "vercel": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -6213,7 +7437,21 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ],
+        "vercel": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -6257,7 +7495,15 @@
       },
       "zdr": {
         "openrouter": false,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "vercel": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -6295,7 +7541,19 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "minimal",
+          "high"
+        ],
+        "vercel": [
+          "minimal",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -6339,6 +7597,12 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -6376,7 +7640,14 @@
       },
       "zdr": {
         "openrouter": false,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "high"
+        ],
+        "vercel": []
       },
       "status": "ga",
       "tier": null,
@@ -6417,6 +7688,9 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "vercel": []
+      },
       "status": "preview",
       "tier": null,
       "capabilities": [
@@ -6454,6 +7728,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -6489,6 +7766,9 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -6528,6 +7808,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -6566,6 +7849,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -6601,7 +7887,11 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": []
       },
       "status": "ga",
       "tier": null,
@@ -6639,7 +7929,11 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": []
       },
       "status": "ga",
       "tier": null,
@@ -6679,6 +7973,9 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "preview",
       "tier": null,
       "capabilities": [
@@ -6714,6 +8011,9 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "preview",
       "tier": null,
@@ -6751,6 +8051,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -6787,6 +8090,14 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "low",
+          "medium",
+          "high",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -6822,6 +8133,13 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -6864,6 +8182,14 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "low",
+          "medium",
+          "high",
+          "instant"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -6905,6 +8231,10 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -6942,6 +8272,9 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -6978,6 +8311,9 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -7013,6 +8349,10 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": []
       },
       "status": "ga",
       "tier": null,
@@ -7056,6 +8396,10 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -7093,6 +8437,9 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -7128,6 +8475,9 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -7165,6 +8515,9 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -7204,6 +8557,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -7242,6 +8598,10 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -7278,6 +8638,10 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -7313,6 +8677,13 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "vercel": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "preview",
       "tier": null,
@@ -7352,6 +8723,9 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -7388,6 +8762,17 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": [
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -7426,6 +8811,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -7462,6 +8850,9 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "vercel": []
       },
       "status": "ga",
       "tier": null,
@@ -7501,6 +8892,9 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "vercel": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -7537,6 +8931,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -7571,7 +8968,10 @@
       },
       "zdr": {
         "openrouter": false,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "vercel": []
       },
       "status": "ga",
       "tier": null,
@@ -7610,6 +9010,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -7647,6 +9050,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -7683,6 +9089,9 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "vercel": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -7718,6 +9127,9 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -7756,6 +9168,10 @@
         "openrouter": true,
         "vercel": true
       },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -7792,7 +9208,11 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": []
       },
       "status": "ga",
       "tier": null,
@@ -7832,6 +9252,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -7867,6 +9290,16 @@
       "zdr": {
         "openrouter": false,
         "vercel": true
+      },
+      "route_efforts": {
+        "vercel": [
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -7906,6 +9339,14 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -7943,6 +9384,15 @@
       "zdr": {
         "openrouter": false,
         "vercel": true
+      },
+      "route_efforts": {
+        "vercel": [
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -7982,6 +9432,15 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "vercel": [
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -8019,6 +9478,15 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "vercel": [
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -8058,6 +9526,16 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "vercel": [
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -8096,6 +9574,16 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -8133,6 +9621,14 @@
       "zdr": {
         "openrouter": false,
         "vercel": true
+      },
+      "route_efforts": {
+        "vercel": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -8173,6 +9669,16 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "vercel": [
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -8210,6 +9716,16 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -8257,6 +9773,14 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -8299,6 +9823,15 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -8344,6 +9877,15 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": [
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -8388,6 +9930,15 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": [
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -8431,6 +9982,16 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -8477,6 +10038,16 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": [
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -8522,6 +10093,14 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -8566,6 +10145,7 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -8596,6 +10176,16 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -8643,6 +10233,7 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -8669,6 +10260,7 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -8699,6 +10291,7 @@
         "openrouter": true,
         "vercel": true
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -8730,6 +10323,7 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -8756,6 +10350,7 @@
         "openrouter": true,
         "vercel": true
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -8786,6 +10381,9 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -8827,6 +10425,9 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "vercel": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -8863,6 +10464,10 @@
       "zdr": {
         "openrouter": true,
         "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": []
       },
       "status": "ga",
       "tier": null,
@@ -8901,6 +10506,14 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": [
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -8935,7 +10548,11 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": []
       },
       "status": "ga",
       "tier": null,
@@ -8973,7 +10590,23 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "vercel": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -9019,6 +10652,22 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "vercel": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -9062,6 +10711,9 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "vercel": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -9098,6 +10750,9 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -9140,6 +10795,9 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "vercel": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -9177,6 +10835,9 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -9216,6 +10877,9 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "vercel": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -9252,6 +10916,9 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -9291,6 +10958,9 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "vercel": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -9328,6 +10998,9 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -9367,6 +11040,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -9404,6 +11080,9 @@
       "zdr": {
         "openrouter": false,
         "vercel": true
+      },
+      "route_efforts": {
+        "vercel": []
       },
       "status": "ga",
       "tier": null,
@@ -9443,6 +11122,12 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -9480,6 +11165,12 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -9522,6 +11213,16 @@
         "openrouter": true,
         "vercel": true
       },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "high"
+        ],
+        "vercel": [
+          "none",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -9563,6 +11264,10 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -9599,6 +11304,9 @@
       "zdr": {
         "openrouter": false,
         "vercel": true
+      },
+      "route_efforts": {
+        "vercel": []
       },
       "status": "ga",
       "tier": null,
@@ -9638,6 +11346,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -9673,6 +11384,12 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -9715,6 +11432,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -9752,6 +11472,9 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -9791,6 +11514,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -9827,6 +11553,7 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -9858,6 +11585,7 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -9889,6 +11617,7 @@
         "openrouter": true,
         "vercel": true
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -9919,6 +11648,9 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -9958,6 +11690,7 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -9989,6 +11722,7 @@
         "openrouter": true,
         "vercel": true
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -10019,6 +11753,9 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "vercel": []
       },
       "status": "ga",
       "tier": null,
@@ -10057,6 +11794,7 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -10087,6 +11825,9 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "vercel": []
       },
       "status": "ga",
       "tier": null,
@@ -10122,7 +11863,16 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -10160,7 +11910,11 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": []
       },
       "status": "ga",
       "tier": null,
@@ -10200,6 +11954,15 @@
         "openrouter": true,
         "vercel": true
       },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -10238,6 +12001,14 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -10274,7 +12045,20 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ],
+        "vercel": [
+          "low",
+          "high",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -10319,6 +12103,15 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -10355,7 +12148,20 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ],
+        "vercel": [
+          "low",
+          "high",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -10398,7 +12204,14 @@
       },
       "zdr": {
         "openrouter": false,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "vercel": [
+          "low",
+          "high",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -10438,6 +12251,10 @@
         "openrouter": true,
         "vercel": true
       },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -10474,6 +12291,10 @@
         "openrouter": true,
         "vercel": true
       },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -10509,6 +12330,9 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -10547,6 +12371,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -10582,6 +12409,9 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -10619,6 +12449,14 @@
       "zdr": {
         "openrouter": true,
         "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "medium"
+        ],
+        "vercel": []
       },
       "status": "ga",
       "tier": null,
@@ -10659,7 +12497,20 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "medium",
+          "high"
+        ],
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -10702,6 +12553,7 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -10732,6 +12584,15 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -10770,6 +12631,14 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -10805,7 +12674,16 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -10845,6 +12723,7 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -10875,6 +12754,9 @@
       "zdr": {
         "openrouter": false,
         "vercel": true
+      },
+      "route_efforts": {
+        "vercel": []
       },
       "status": "ga",
       "tier": null,
@@ -10913,6 +12795,9 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "vercel": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -10949,6 +12834,7 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -10980,6 +12866,9 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -11007,6 +12896,10 @@
       "zdr": {
         "openrouter": true,
         "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": []
       },
       "status": "ga",
       "tier": null,
@@ -11046,6 +12939,9 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -11083,6 +12979,9 @@
       "zdr": {
         "openrouter": false,
         "vercel": true
+      },
+      "route_efforts": {
+        "vercel": []
       },
       "status": "ga",
       "tier": null,
@@ -11122,6 +13021,10 @@
         "openrouter": true,
         "vercel": true
       },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -11159,6 +13062,9 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "vercel": []
       },
       "status": "ga",
       "tier": null,
@@ -11198,6 +13104,9 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "vercel": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -11235,6 +13144,10 @@
       "zdr": {
         "openrouter": true,
         "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": []
       },
       "status": "ga",
       "tier": null,
@@ -11274,6 +13187,10 @@
         "openrouter": true,
         "vercel": true
       },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -11311,6 +13228,9 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -11354,6 +13274,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -11391,6 +13314,9 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -11430,6 +13356,9 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -11467,6 +13396,9 @@
       "zdr": {
         "openrouter": false,
         "vercel": true
+      },
+      "route_efforts": {
+        "vercel": []
       },
       "status": "ga",
       "tier": null,
@@ -11506,6 +13438,10 @@
         "openrouter": true,
         "vercel": true
       },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -11543,6 +13479,9 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -11582,6 +13521,9 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -11619,6 +13561,9 @@
       "zdr": {
         "openrouter": false,
         "vercel": true
+      },
+      "route_efforts": {
+        "vercel": []
       },
       "status": "ga",
       "tier": null,
@@ -11658,6 +13603,7 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -11684,6 +13630,7 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -11709,6 +13656,20 @@
       "zdr": {
         "openrouter": true,
         "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "minimal",
+          "low",
+          "medium",
+          "high"
+        ],
+        "vercel": [
+          "minimal",
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -11757,6 +13718,14 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "minimal",
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -11794,6 +13763,13 @@
       "zdr": {
         "openrouter": false,
         "vercel": true
+      },
+      "route_efforts": {
+        "vercel": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -11833,6 +13809,14 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "vercel": [
+          "minimal",
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -11870,6 +13854,9 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -11911,6 +13898,20 @@
       "zdr": {
         "openrouter": true,
         "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "minimal",
+          "low",
+          "medium",
+          "high"
+        ],
+        "vercel": [
+          "minimal",
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -11959,6 +13960,14 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "minimal",
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -11997,6 +14006,14 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "vercel": [
+          "minimal",
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -12034,6 +14051,20 @@
       "zdr": {
         "openrouter": true,
         "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "minimal",
+          "low",
+          "medium",
+          "high"
+        ],
+        "vercel": [
+          "minimal",
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -12082,6 +14113,14 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "minimal",
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -12119,6 +14158,14 @@
       "zdr": {
         "openrouter": true,
         "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "high"
+        ],
+        "vercel": [
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -12164,6 +14211,11 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -12200,6 +14252,14 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -12244,6 +14304,18 @@
         "openrouter": true,
         "vercel": true
       },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high"
+        ],
+        "vercel": [
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -12285,6 +14357,20 @@
       "zdr": {
         "openrouter": true,
         "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ],
+        "vercel": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -12329,6 +14415,18 @@
         "openrouter": true,
         "vercel": true
       },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high"
+        ],
+        "vercel": [
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -12371,6 +14469,14 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -12409,6 +14515,14 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -12446,6 +14560,22 @@
       "zdr": {
         "openrouter": true,
         "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ],
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -12491,6 +14621,15 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -12529,6 +14668,9 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -12566,6 +14708,20 @@
       "zdr": {
         "openrouter": true,
         "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ],
+        "vercel": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -12610,6 +14766,15 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -12647,6 +14812,18 @@
       "zdr": {
         "openrouter": true,
         "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "medium",
+          "high",
+          "xhigh"
+        ],
+        "vercel": [
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -12689,6 +14866,22 @@
       "zdr": {
         "openrouter": true,
         "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ],
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -12734,6 +14927,15 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -12771,6 +14973,22 @@
       "zdr": {
         "openrouter": true,
         "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ],
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -12816,6 +15034,15 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -12854,6 +15081,15 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -12891,6 +15127,15 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -12934,6 +15179,22 @@
       "zdr": {
         "openrouter": true,
         "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ],
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -12979,6 +15240,15 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -13017,6 +15287,15 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -13054,6 +15333,22 @@
       "zdr": {
         "openrouter": true,
         "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ],
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -13099,6 +15394,15 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -13136,6 +15440,18 @@
       "zdr": {
         "openrouter": true,
         "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "medium",
+          "high",
+          "xhigh"
+        ],
+        "vercel": [
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -13177,7 +15493,23 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ],
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -13223,6 +15555,15 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -13259,7 +15600,16 @@
       },
       "zdr": {
         "openrouter": false,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -13298,6 +15648,18 @@
       "zdr": {
         "openrouter": true,
         "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "medium",
+          "high",
+          "xhigh"
+        ],
+        "vercel": [
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -13341,6 +15703,13 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -13378,6 +15747,16 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -13422,7 +15801,25 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -13469,6 +15866,16 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -13505,7 +15912,17 @@
       },
       "zdr": {
         "openrouter": false,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -13544,6 +15961,16 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -13588,7 +16015,25 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -13635,6 +16080,16 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -13671,7 +16126,17 @@
       },
       "zdr": {
         "openrouter": false,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -13710,6 +16175,16 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -13754,7 +16229,25 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -13801,6 +16294,16 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -13837,7 +16340,17 @@
       },
       "zdr": {
         "openrouter": false,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -13876,6 +16389,16 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -13920,7 +16443,23 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "vercel": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -13966,6 +16505,15 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -14002,7 +16550,16 @@
       },
       "zdr": {
         "openrouter": false,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "vercel": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -14041,6 +16598,15 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -14084,7 +16650,25 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -14131,6 +16715,16 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -14167,7 +16761,17 @@
       },
       "zdr": {
         "openrouter": false,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -14206,6 +16810,16 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -14250,7 +16864,25 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -14297,6 +16929,16 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -14333,7 +16975,17 @@
       },
       "zdr": {
         "openrouter": false,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -14372,6 +17024,16 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -14416,7 +17078,23 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "vercel": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -14462,6 +17140,15 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -14498,7 +17185,16 @@
       },
       "zdr": {
         "openrouter": false,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "vercel": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -14537,6 +17233,15 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -14580,7 +17285,25 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -14625,7 +17348,17 @@
       },
       "zdr": {
         "openrouter": false,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -14664,6 +17397,15 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -14707,7 +17449,23 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "vercel": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -14751,7 +17509,16 @@
       },
       "zdr": {
         "openrouter": false,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "vercel": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -14790,6 +17557,15 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -14833,7 +17609,23 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "vercel": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -14877,7 +17669,16 @@
       },
       "zdr": {
         "openrouter": false,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "vercel": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -14916,6 +17717,15 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -14961,6 +17771,9 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -14998,6 +17811,9 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -15037,6 +17853,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -15075,6 +17894,7 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -15104,7 +17924,19 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high"
+        ],
+        "vercel": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -15145,7 +17977,19 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high"
+        ],
+        "vercel": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -15188,6 +18032,13 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "vercel": [
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -15224,6 +18075,14 @@
       "zdr": {
         "openrouter": true,
         "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -15262,6 +18121,7 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -15293,6 +18153,7 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -15323,6 +18184,13 @@
       "zdr": {
         "openrouter": false,
         "vercel": true
+      },
+      "route_efforts": {
+        "vercel": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -15361,6 +18229,14 @@
       "zdr": {
         "openrouter": true,
         "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -15404,6 +18280,13 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "vercel": [
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -15442,6 +18325,13 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "vercel": [
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -15478,6 +18368,14 @@
       "zdr": {
         "openrouter": true,
         "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -15521,6 +18419,13 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "vercel": [
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -15559,6 +18464,7 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -15590,6 +18496,7 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -15621,6 +18528,7 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -15651,6 +18559,9 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -15684,6 +18595,9 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "preview",
       "tier": null,
       "capabilities": [
@@ -15715,6 +18629,9 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -15748,6 +18665,9 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "preview",
       "tier": null,
       "capabilities": [
@@ -15775,6 +18695,9 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -15814,6 +18737,9 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -15841,6 +18767,9 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -15871,6 +18800,13 @@
       "zdr": {
         "openrouter": false,
         "vercel": true
+      },
+      "route_efforts": {
+        "vercel": [
+          "low",
+          "high",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -15909,6 +18845,23 @@
       "zdr": {
         "openrouter": true,
         "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "vercel": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -15956,6 +18909,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -15992,6 +18948,15 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -16038,6 +19003,17 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -16074,6 +19050,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -16108,6 +19087,9 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -16144,6 +19126,9 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -16182,6 +19167,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -16217,6 +19205,13 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "medium",
+          "xhigh"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -16260,6 +19255,9 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -16298,6 +19296,14 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -16334,6 +19340,14 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "vercel": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -16372,6 +19386,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -16409,6 +19426,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -16443,6 +19463,9 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "vercel": []
       },
       "status": "ga",
       "tier": null,
@@ -16481,6 +19504,7 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -16507,6 +19531,7 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -16532,6 +19557,9 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -16570,6 +19598,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -16606,6 +19637,10 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": []
       },
       "status": "ga",
       "tier": null,
@@ -16644,6 +19679,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -16680,6 +19718,9 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -16718,6 +19759,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -16753,7 +19797,16 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -16792,6 +19845,7 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -16823,6 +19877,7 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -16853,6 +19908,9 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -16891,6 +19949,9 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "vercel": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -16927,6 +19988,9 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -16965,6 +20029,9 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -17000,6 +20067,10 @@
       "zdr": {
         "openrouter": true,
         "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": []
       },
       "status": "ga",
       "tier": null,
@@ -17038,6 +20109,10 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -17074,6 +20149,9 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -17113,6 +20191,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -17150,6 +20231,9 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -17189,6 +20273,9 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -17225,6 +20312,9 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -17264,6 +20354,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -17301,6 +20394,9 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -17340,6 +20436,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -17378,6 +20477,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -17394,10 +20496,10 @@
       "price": {
         "unit": "usd_per_mtok",
         "route": "openrouter",
-        "input": 0.083,
-        "output": 0.122,
+        "input": 0.085,
+        "output": 0.125,
         "audio_input": null,
-        "cache_read": 0.075
+        "cache_read": 0.0765
       },
       "source_url": "https://openrouter.ai/qwen/qwen3.5-9b",
       "deprecated": null,
@@ -17415,6 +20517,17 @@
       "zdr": {
         "openrouter": false,
         "vercel": true
+      },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -17452,6 +20565,9 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -17491,6 +20607,17 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -17527,6 +20654,9 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -17566,6 +20696,9 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -17604,6 +20737,10 @@
         "openrouter": true,
         "vercel": true
       },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -17640,7 +20777,11 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": []
       },
       "status": "ga",
       "tier": null,
@@ -17658,10 +20799,10 @@
       "price": {
         "unit": "usd_per_mtok",
         "route": "openrouter",
-        "input": 0.111,
-        "output": 0.835,
+        "input": 0.12,
+        "output": 0.9,
         "audio_input": null,
-        "cache_read": 0.1
+        "cache_read": 0.108
       },
       "source_url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b",
       "deprecated": null,
@@ -17679,6 +20820,9 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -17718,6 +20862,18 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -17756,6 +20912,18 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -17792,6 +20960,18 @@
       "zdr": {
         "openrouter": false,
         "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -17830,6 +21010,18 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -17846,10 +21038,10 @@
       "price": {
         "unit": "usd_per_mtok",
         "route": "openrouter",
-        "input": 0.32,
-        "output": 1.28,
+        "input": 0.2208,
+        "output": 0.8808,
         "audio_input": null,
-        "cache_read": 0.064
+        "cache_read": 0.0448
       },
       "source_url": "https://openrouter.ai/qwen/qwen3.7-plus",
       "deprecated": null,
@@ -17866,7 +21058,19 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "xhigh"
+        ],
+        "vercel": [
+          "low",
+          "medium",
+          "xhigh"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -17907,7 +21111,21 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "medium",
+          "xhigh"
+        ],
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "xhigh"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -17952,6 +21170,14 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": [
+          "low",
+          "medium",
+          "xhigh"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -17968,10 +21194,10 @@
       "price": {
         "unit": "usd_per_mtok",
         "route": "openrouter",
-        "input": 0.15,
-        "output": 0.47,
+        "input": 0.113,
+        "output": 0.382,
         "audio_input": null,
-        "cache_read": 0.016
+        "cache_read": 0.014
       },
       "source_url": "https://openrouter.ai/qwen/qwen3.8-flash",
       "deprecated": null,
@@ -17989,6 +21215,13 @@
       "zdr": {
         "openrouter": false,
         "vercel": true
+      },
+      "route_efforts": {
+        "vercel": [
+          "low",
+          "medium",
+          "xhigh"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -18027,6 +21260,20 @@
       "zdr": {
         "openrouter": false,
         "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ],
+        "vercel": [
+          "low",
+          "medium",
+          "xhigh"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -18072,6 +21319,20 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "openrouter": [
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ],
+        "vercel": [
+          "low",
+          "medium",
+          "xhigh"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -18116,6 +21377,15 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "xhigh"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -18154,6 +21424,20 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "high",
+          "xhigh"
+        ],
+        "vercel": [
+          "none",
+          "low",
+          "high",
+          "xhigh"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -18198,6 +21482,20 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "high",
+          "xhigh"
+        ],
+        "vercel": [
+          "none",
+          "low",
+          "high",
+          "xhigh"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -18240,6 +21538,14 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "medium",
+          "xhigh"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -18284,6 +21590,13 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -18321,6 +21634,15 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "vercel": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -18357,6 +21679,15 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -18401,6 +21732,15 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -18437,6 +21777,9 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -18476,6 +21819,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -18512,6 +21858,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -18546,6 +21895,9 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -18583,6 +21935,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "preview",
       "tier": null,
       "capabilities": [
@@ -18618,6 +21973,18 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "vercel": [
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -18661,6 +22028,18 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": [
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "vercel": [
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -18702,6 +22081,18 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "vercel": [
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -18745,6 +22136,17 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -18782,6 +22184,12 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -18824,6 +22232,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -18859,6 +22270,9 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -18896,6 +22310,9 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -18932,6 +22349,9 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -18966,6 +22386,9 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -19003,6 +22426,9 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -19039,6 +22465,14 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -19074,6 +22508,14 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "max"
+        ],
+        "vercel": [
+          "max"
+        ]
       },
       "status": "preview",
       "tier": null,
@@ -19120,6 +22562,18 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high"
+        ],
+        "vercel": [
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -19161,6 +22615,22 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "vercel": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -19206,6 +22676,14 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "status": "preview",
       "tier": null,
       "capabilities": [
@@ -19243,6 +22721,13 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "vercel": [
+          "low",
+          "high",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -19282,6 +22767,9 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -19316,6 +22804,9 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -19353,6 +22844,9 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -19389,6 +22883,9 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -19423,6 +22920,9 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "vercel": []
       },
       "status": "ga",
       "tier": null,
@@ -19460,6 +22960,9 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -19495,6 +22998,18 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "high"
+        ],
+        "vercel": [
+          "none",
+          "low",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -19537,6 +23052,17 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "high"
+        ],
+        "vercel": [
+          "none",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -19577,7 +23103,14 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": [
+          "none",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -19616,6 +23149,17 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "high"
+        ],
+        "vercel": [
+          "none",
+          "high"
+        ]
       },
       "status": "preview",
       "tier": null,
@@ -19662,6 +23206,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -19697,6 +23244,9 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -19734,6 +23284,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -19768,7 +23321,26 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "max"
+        ],
+        "vercel": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -19813,7 +23385,26 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "max"
+        ],
+        "vercel": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -19858,7 +23449,25 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "max"
+        ],
+        "vercel": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -19903,6 +23512,25 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "max"
+        ],
+        "vercel": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -19949,6 +23577,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -19984,6 +23615,9 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -20015,6 +23649,17 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -20061,6 +23706,17 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -20105,6 +23761,17 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -20151,6 +23818,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -20185,6 +23855,9 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
       },
       "status": "ga",
       "tier": null,
@@ -20223,6 +23896,19 @@
       "zdr": {
         "openrouter": true,
         "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ],
+        "vercel": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -20266,6 +23952,13 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -20303,6 +23996,13 @@
       "zdr": {
         "openrouter": false,
         "vercel": true
+      },
+      "route_efforts": {
+        "vercel": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "preview",
       "tier": null,
@@ -20342,6 +24042,9 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "vercel": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -20379,6 +24082,9 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "vercel": []
       },
       "status": "ga",
       "tier": null,
@@ -20418,6 +24124,9 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "vercel": []
+      },
       "status": "preview",
       "tier": null,
       "capabilities": [
@@ -20455,6 +24164,9 @@
       "zdr": {
         "openrouter": false,
         "vercel": true
+      },
+      "route_efforts": {
+        "vercel": []
       },
       "status": "ga",
       "tier": null,
@@ -20494,6 +24206,9 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -20532,6 +24247,9 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "vercel": []
+      },
       "status": "preview",
       "tier": null,
       "capabilities": [
@@ -20569,6 +24287,19 @@
       "zdr": {
         "openrouter": true,
         "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ],
+        "vercel": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -20613,6 +24344,13 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -20650,6 +24388,18 @@
       "zdr": {
         "openrouter": true,
         "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high"
+        ],
+        "vercel": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -20692,6 +24442,20 @@
       "zdr": {
         "openrouter": true,
         "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ],
+        "vercel": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -20736,6 +24500,20 @@
         "openrouter": true,
         "vercel": true
       },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ],
+        "vercel": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -20779,6 +24557,7 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -20810,6 +24589,7 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {},
       "status": "ga",
       "tier": null,
       "capabilities": [],
@@ -20840,6 +24620,16 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -20880,6 +24670,9 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -20917,6 +24710,16 @@
       "zdr": {
         "openrouter": true,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -20957,6 +24760,16 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -20995,6 +24808,10 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": []
       },
       "status": "ga",
       "tier": null,
@@ -21036,6 +24853,10 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -21071,6 +24892,10 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": []
       },
       "status": "ga",
       "tier": null,
@@ -21113,6 +24938,10 @@
         "openrouter": true,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -21150,6 +24979,9 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": []
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -21185,7 +25017,16 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -21222,7 +25063,16 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -21261,6 +25111,14 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -21295,7 +25153,16 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -21334,6 +25201,15 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -21370,6 +25246,15 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -21405,7 +25290,19 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "none",
+          "high",
+          "xhigh"
+        ],
+        "vercel": [
+          "none",
+          "high",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -21446,7 +25343,15 @@
       },
       "zdr": {
         "openrouter": false,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -21483,7 +25388,19 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "high",
+          "max"
+        ],
+        "vercel": [
+          "low",
+          "high",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -21526,6 +25443,14 @@
         "openrouter": false,
         "vercel": true
       },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -21561,7 +25486,19 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "high",
+          "max"
+        ],
+        "vercel": [
+          "low",
+          "high",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -21605,6 +25542,18 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "high",
+          "max"
+        ],
+        "vercel": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -21646,6 +25595,18 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "high",
+          "max"
+        ],
+        "vercel": [
+          "low",
+          "high",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -21689,6 +25650,13 @@
         "openrouter": false,
         "vercel": false
       },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
       "status": "ga",
       "tier": null,
       "capabilities": [
@@ -21727,7 +25695,19 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "low",
+          "high",
+          "max"
+        ],
+        "vercel": [
+          "low",
+          "high",
+          "max"
+        ]
       },
       "status": "ga",
       "tier": null,
@@ -21770,6 +25750,15 @@
       "zdr": {
         "openrouter": false,
         "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [],
+        "vercel": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "status": "ga",
       "tier": null,

@@ -23,6 +23,7 @@ const model = (overrides) => ({
   label: "Claude X",
   route_ids: { openrouter: "anthropic/claude-x" },
   zdr: { openrouter: true },
+  route_efforts: {},
   status: "ga",
   listed: { anarlog: false, char: false },
   deprecated: null,
@@ -69,5 +70,14 @@ test("a retired model is listed for no app and is no app's default", () => {
   const defaults = { anarlog: { llm: { provider: "openrouter", model: "anthropic/claude-x" }, stt_live: null, stt_recorded: null, providers: {} } };
   assert.deepEqual(checkRules(manifest([model({ retired })], defaults)), [
     "defaults.anarlog.llm: openrouter serves no model anthropic/claude-x",
+  ]);
+});
+
+test("route_efforts only names routes that serve the model", () => {
+  const route_ids = { openrouter: "moonshotai/kimi-k3", vercel: null };
+  const kimi = (route_efforts) => model({ id: "moonshotai/kimi-k3", vendor: "moonshotai", route_ids, route_efforts });
+  assert.deepEqual(checkRules(manifest([kimi({ openrouter: ["low", "high"] })])), []);
+  assert.deepEqual(checkRules(manifest([kimi({ vercel: ["low", "high"] })])), [
+    "model moonshotai/kimi-k3: route_efforts for a route that does not serve it: vercel",
   ]);
 });
