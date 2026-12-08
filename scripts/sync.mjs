@@ -196,24 +196,11 @@ export function vercelModel(v, kind) {
   };
 }
 
-// Merges the Gateway's models into OpenRouter's. A model the Gateway still
-// serves keeps its published id when OpenRouter drops it, instead of
-// reappearing under the Gateway's spelling.
-export function addVercel(models, vercel, kind, previous = []) {
-  const ofKind = models.filter((m) => m.kind === kind);
-  const byKey = new Map(ofKind.map((m) => [slugKey(m.id), m]));
-  const byId = new Map(ofKind.map((m) => [m.id, m]));
-  const publishedId = new Map(
-    previous.filter((m) => m.kind === kind && m.route_ids.vercel).map((m) => [m.route_ids.vercel, m.id]),
-  );
+function addVercel(models, vercel, kind) {
+  const byKey = new Map(models.filter((m) => m.kind === kind).map((m) => [slugKey(m.id), m]));
   for (const v of vercel) {
     const candidate = vercelModel(v, kind);
-    const known = publishedId.get(v.id);
-    const match = byKey.get(slugKey(candidate.id)) ?? byId.get(known);
-    if (!match && known) {
-      candidate.id = known;
-      candidate.vendor = known.replace(/^~/, "").split("/")[0];
-    }
+    const match = byKey.get(slugKey(candidate.id));
     if (match) {
       match.route_ids.vercel = v.id;
       match.zdr.vercel = candidate.zdr.vercel;
@@ -222,9 +209,32 @@ export function addVercel(models, vercel, kind, previous = []) {
     } else {
       models.push(candidate);
       byKey.set(slugKey(candidate.id), candidate);
-      byId.set(candidate.id, candidate);
     }
   }
+}
+
+// A model keeps the id it was published under when a route is added or
+// dropped and the other route spells it differently (mistral-medium-3-5 on
+// OpenRouter, mistral-medium-3.5 on the Gateway). Route ids keep each
+// route's own spelling.
+export function keepPublishedIds(models, previous) {
+  const ids = new Set(models.map((m) => m.id));
+  const before = new Set(previous.map((m) => m.id));
+  const published = new Map();
+  for (const p of previous) {
+    published.set(`${p.kind} ${slugKey(p.id)}`, p.id);
+    if (p.route_ids.vercel) published.set(`${p.kind} vercel ${p.route_ids.vercel}`, p.id);
+  }
+  for (const m of models) {
+    if (before.has(m.id)) continue;
+    const id = published.get(`${m.kind} ${slugKey(m.id)}`) ?? published.get(`${m.kind} vercel ${m.route_ids.vercel}`);
+    if (!id || ids.has(id)) continue;
+    ids.delete(m.id);
+    ids.add(id);
+    m.id = id;
+    m.vendor = id.replace(/^~/, "").split("/")[0];
+  }
+  return models;
 }
 
 // Ids are never deleted: a model that left every upstream source stays,
@@ -254,10 +264,10 @@ async function main() {
       .map((m) => openrouterLlm(m, zdr)),
     ...orStt.data.filter((m) => !isVariant(m.id)).map((m) => openrouterStt(m, zdr)),
   ];
+  addVercel(models, vercel.data.filter((v) => v.type === "language"), "llm");
+  addVercel(models, vercel.data.filter((v) => v.type === "transcription"), "stt");
   const previous = JSON.parse(await readFile(OUTPUT, "utf8").catch(() => '{"models":[]}')).models;
-  addVercel(models, vercel.data.filter((v) => v.type === "language"), "llm", previous);
-  addVercel(models, vercel.data.filter((v) => v.type === "transcription"), "stt", previous);
-  const synced = carryForward(previous, models, fetchedAt.slice(0, 10));
+  const synced = carryForward(previous, keepPublishedIds(models, previous), fetchedAt.slice(0, 10));
 
   const sources = [
     { id: "openrouter", url: SOURCES.openrouter, fetched_at: fetchedAt },
