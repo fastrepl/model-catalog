@@ -388,6 +388,7 @@
         "label",
         "route_ids",
         "zdr",
+        "route_efforts",
         "status",
         "listed",
         "deprecated",
@@ -443,6 +444,22 @@
           },
           "additionalProperties": {
             "type": "boolean"
+          }
+        },
+        "route_efforts": {
+          "type": "object",
+          "description": "Per route: the reasoning efforts that route accepts for this model, an empty list when it accepts none. A route without an entry falls back to `efforts`.",
+          "propertyNames": {
+            "type": "string",
+            "pattern": "^[a-z0-9_]+$"
+          },
+          "additionalProperties": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
           }
         },
         "status": {

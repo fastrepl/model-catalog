@@ -134,6 +134,12 @@ export interface Model {
   zdr: {
     [k: string]: boolean;
   };
+  /**
+   * Per route: the reasoning efforts that route accepts for this model, an empty list when it accepts none. A route without an entry falls back to `efforts`.
+   */
+  route_efforts: {
+    [k: string]: string[];
+  };
   status: "preview" | "ga";
   tier?: ("frontier" | "standard" | "fast") | null;
   capabilities?: ("chat" | "vision" | "audio" | "tools" | "json_schema")[];
