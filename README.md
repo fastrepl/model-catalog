@@ -28,6 +28,19 @@ Both apps read one manifest and keep a bundled copy for offline use. Schema majo
 - `npm run validate` checks the schema and the rules it can't express: every model listed for Char, and every hosted Anarlog LLM, has an OpenRouter route with zero data retention; defaults name models the catalog still serves on that provider; retired models are listed for no app; the manifest stays under 1 MB. `--online` also checks that each listed model is still served on its OpenRouter and Vercel routes.
 - The manifest never decides where a key is sent: apps take base URLs and hosts for providers they already know from their own code.
 
+## Daily sync
+
+`.github/workflows/sync.yaml` runs every day at 03:17 UTC. It refreshes `catalog/synced.json` and opens or updates one PR from `chore/sync-upstream-catalog`. It never merges. The PR is labeled `needs human merge`, with the reasons in its body, when:
+
+- a listed model is no longer served upstream (it is marked retired, and must be unlisted before the PR validates);
+- more than 10% of the served ids are retired;
+- a listed model's price moves more than 25%;
+- a listed model loses its OpenRouter zero-data-retention endpoint.
+
+A change to any app's defaults only comes from a hand-edited `catalog/apps.json`, so it never arrives through the sync.
+
+One-time setup: a GitHub App installed on this repository with contents, pull requests and issues write access, stored as the repository secrets `MODEL_CATALOG_APP_ID` and `MODEL_CATALOG_APP_PRIVATE_KEY`. Its token, unlike `GITHUB_TOKEN`, lets the sync PR trigger CI.
+
 ## Commands
 
 ```sh
