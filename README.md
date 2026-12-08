@@ -53,8 +53,8 @@ Each run rebuilds the PR from `main`. It leaves an open sync PR alone once a mai
 
 One-time setup, in this order:
 
-1. Protect `main`: require a pull request with an approving review, block direct and force pushes, and give the sync App no bypass. The App can write contents, so this rule is what limits it to opening PRs.
-2. Install a GitHub App on this repository with contents, pull requests and issues write access, and store it as the repository secrets `MODEL_CATALOG_APP_ID` and `MODEL_CATALOG_APP_PRIVATE_KEY`. Its token, unlike `GITHUB_TOKEN`, lets the sync PR trigger CI.
+1. Protect `main`: require a pull request with an approving review, block direct and force pushes, and allow no bypass. The sync job's `GITHUB_TOKEN` can write contents, so this rule is what limits it to opening PRs.
+2. Under Settings → Actions → General → Workflow permissions, turn on **Allow GitHub Actions to create and approve pull requests**, so the sync job can open its PR. No workflow here approves PRs. Pushes and PRs made with `GITHUB_TOKEN` start no other workflows, so the sync job dispatches `ci` on its branch itself.
 
 ## Commands
 
