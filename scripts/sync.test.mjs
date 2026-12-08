@@ -46,3 +46,9 @@ test("a model keeps its published id when a route with another spelling is dropp
   const added = keepPublishedIds([both("mistralai/mistral-medium-3-5")], [gatewayOnly("mistralai/mistral-medium-3.5")]);
   assert.deepEqual(added.map((m) => [m.id, m.route_ids.openrouter]), [["mistralai/mistral-medium-3.5", "mistralai/mistral-medium-3-5"]]);
 });
+
+test("a similar spelling with no shared route is a different model", () => {
+  const openrouterOnly = (id) => ({ id, kind: "llm", vendor: "example", route_ids: { openrouter: id, vercel: null } });
+  const models = keepPublishedIds([openrouterOnly("example/chat-11")], [openrouterOnly("example/chat-1.1")]);
+  assert.deepEqual(models.map((m) => m.id), ["example/chat-11"]);
+});

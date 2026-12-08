@@ -215,19 +215,17 @@ function addVercel(models, vercel, kind) {
 
 // A model keeps the id it was published under when a route is added or
 // dropped and the other route spells it differently (mistral-medium-3-5 on
-// OpenRouter, mistral-medium-3.5 on the Gateway). Route ids keep each
-// route's own spelling.
+// OpenRouter, mistral-medium-3.5 on the Gateway). Only a native route id that
+// survives proves it's the same model; route ids keep each route's spelling.
 export function keepPublishedIds(models, previous) {
   const ids = new Set(models.map((m) => m.id));
   const before = new Set(previous.map((m) => m.id));
-  const published = new Map();
-  for (const p of previous) {
-    published.set(`${p.kind} ${slugKey(p.id)}`, p.id);
-    if (p.route_ids.vercel) published.set(`${p.kind} vercel ${p.route_ids.vercel}`, p.id);
-  }
+  const routes = ["openrouter", "vercel"];
+  const key = (m, route) => m.route_ids[route] && `${m.kind} ${route} ${m.route_ids[route]}`;
+  const published = new Map(previous.flatMap((p) => routes.filter((r) => key(p, r)).map((r) => [key(p, r), p.id])));
   for (const m of models) {
     if (before.has(m.id)) continue;
-    const id = published.get(`${m.kind} ${slugKey(m.id)}`) ?? published.get(`${m.kind} vercel ${m.route_ids.vercel}`);
+    const id = routes.map((r) => published.get(key(m, r))).find(Boolean);
     if (!id || ids.has(id)) continue;
     ids.delete(m.id);
     ids.add(id);
