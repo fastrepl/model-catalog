@@ -7,6 +7,7 @@ import addFormats from "ajv-formats";
 import { buildManifest } from "./build.mjs";
 
 export const MAX_BYTES = 1024 * 1024;
+const PUBLISHED_URL = "https://fastrepl.github.io/model-catalog/v1/manifest.json";
 const ROUTE_ONLY_KEYS = new Set(["vercel"]);
 
 export function checkRules(manifest) {
@@ -61,20 +62,32 @@ export function checkRules(manifest) {
       fail(`model ${m.id}: listed for char without an OpenRouter ZDR route`);
     }
     if (m.kind === "llm" && m.listed.anarlog && m.route_ids.anarlog) {
-      const target = m.route_ids.openrouter ? m : models.get(m.resolves?.global);
-      const resolved = target?.route_ids.openrouter ? target : models.get(target?.resolves?.global);
-      if (!(target?.zdr.openrouter || resolved?.zdr.openrouter)) {
-        fail(`model ${m.id}: hosted Anarlog model without an OpenRouter ZDR route`);
+      const served = (target) => target?.route_ids.openrouter && target.zdr.openrouter;
+      const regions = [m.route_ids.openrouter ? m : models.get(m.resolves?.global)];
+      for (const [region, id] of Object.entries(m.resolves ?? {})) {
+        if (region !== "global" && id) regions.push(models.get(id));
+      }
+      for (const target of regions) {
+        const resolved = target?.route_ids.openrouter ? target : models.get(target?.resolves?.global);
+        if (!(served(target) || served(resolved))) {
+          fail(`model ${m.id}: hosted Anarlog model without an OpenRouter ZDR route${target && target !== m ? ` (resolves to ${target.id})` : ""}`);
+        }
       }
     }
   }
 
-  const resolves = (provider, model) =>
-    manifest.models.some((m) => !m.retired && m.route_ids[provider] === model);
+  // A default must be a served model of the slot's kind, offered in the slot's mode.
+  const offers = (m, provider, model, kind, mode) =>
+    m.kind === kind && m.route_ids[provider] === model && (!mode || m.stt?.mode_ids?.[provider]?.[mode] !== null);
+  const resolves = (provider, model, kind, mode) =>
+    manifest.models.some((m) => !m.retired && offers(m, provider, model, kind, mode));
+  const retiredOnly = (provider, model, kind) =>
+    !resolves(provider, model, kind) && manifest.models.some((m) => m.retired && offers(m, provider, model, kind));
+  const slots = { llm: ["llm"], stt_live: ["stt", "live"], stt_recorded: ["stt", "recorded"], stt_fallback: ["stt"] };
   for (const [app, d] of Object.entries(manifest.defaults)) {
-    for (const key of ["llm", "stt_live", "stt_recorded", "stt_fallback"]) {
+    for (const [key, [kind, mode]] of Object.entries(slots)) {
       const ref = d[key];
-      if (ref && !resolves(ref.provider, ref.model)) fail(`defaults.${app}.${key}: ${ref.provider} serves no model ${ref.model}`);
+      if (ref && !resolves(ref.provider, ref.model, kind, mode)) fail(`defaults.${app}.${key}: ${ref.provider} serves no model ${ref.model}`);
     }
     for (const [pid, byKind] of Object.entries(d.providers ?? {})) {
       const p = providers.get(pid);
@@ -85,8 +98,10 @@ export function checkRules(manifest) {
       for (const [kind, model] of Object.entries(byKind)) {
         if (!model) continue;
         if (!p[kind]) fail(`defaults.${app}.providers.${pid}: provider has no ${kind}`);
-        else if (p[kind].model_source === "catalog" && !resolves(pid, model)) {
+        else if (p[kind].model_source === "catalog" && !resolves(pid, model, kind)) {
           fail(`defaults.${app}.providers.${pid}.${kind}: ${model} is not served in the catalog`);
+        } else if (retiredOnly(pid, model, kind)) {
+          fail(`defaults.${app}.providers.${pid}.${kind}: ${model} is retired`);
         }
       }
     }
@@ -120,9 +135,24 @@ async function liveIds() {
   return { openrouter: new Set([...or, ...orStt]), vercel: new Set(vercel) };
 }
 
+// Ids are never deleted: every id already published must still be in the manifest.
+export function checkPublished(manifest, published) {
+  const ids = new Set(manifest.models.map((m) => m.id));
+  return published.models
+    .filter((m) => !ids.has(m.id))
+    .map((m) => `model ${m.id}: published, so it can't be deleted; mark it retired instead`);
+}
+
+async function published() {
+  const res = await fetch(`${PUBLISHED_URL}?at=${Date.now()}`, { signal: AbortSignal.timeout(60_000) });
+  if (res.status === 404) return { models: [] };
+  if (!res.ok) throw new Error(`${PUBLISHED_URL}: HTTP ${res.status}`);
+  return res.json();
+}
+
 export async function checkOnline(manifest) {
   const live = await liveIds();
-  const errors = [];
+  const errors = checkPublished(manifest, await published());
   for (const m of manifest.models) {
     if (!Object.values(m.listed).some(Boolean)) continue;
     for (const route of ["openrouter", "vercel"]) {
