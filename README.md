@@ -49,7 +49,12 @@ Both apps read one manifest and keep a bundled copy for offline use. Schema majo
 
 A change to any app's defaults only comes from a hand-edited `catalog/apps.json`, so it never arrives through the sync.
 
-One-time setup: a GitHub App installed on this repository with contents, pull requests and issues write access, stored as the repository secrets `MODEL_CATALOG_APP_ID` and `MODEL_CATALOG_APP_PRIVATE_KEY`. Its token, unlike `GITHUB_TOKEN`, lets the sync PR trigger CI.
+Each run rebuilds the PR from `main`. It leaves an open sync PR alone once a maintainer has pushed to it, and closes it when upstream matches `main` again. It runs only from `main`, including manual dispatch.
+
+One-time setup, in this order:
+
+1. Protect `main`: require a pull request with an approving review, block direct and force pushes, and give the sync App no bypass. The App can write contents, so this rule is what limits it to opening PRs.
+2. Install a GitHub App on this repository with contents, pull requests and issues write access, and store it as the repository secrets `MODEL_CATALOG_APP_ID` and `MODEL_CATALOG_APP_PRIVATE_KEY`. Its token, unlike `GITHUB_TOKEN`, lets the sync PR trigger CI.
 
 ## Commands
 
