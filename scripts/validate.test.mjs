@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { checkRules } from "./validate.mjs";
+import { checkPublished, checkRules } from "./validate.mjs";
 
 const provider = (id, kinds) => ({
   id,
@@ -122,4 +122,11 @@ test("a provider default can't name a retired model, even where the provider lis
   const m = manifest([model({ retired: { since: "2026-12-01" } })], defaults);
   m.providers[0].llm.model_source = "live";
   assert.deepEqual(checkRules(m), ["defaults.anarlog.providers.openrouter.llm: anthropic/claude-x is retired"]);
+});
+
+test("an id that was published can't be deleted", () => {
+  const published = { models: [{ id: "anthropic/claude-x" }, { id: "anthropic/claude-old" }] };
+  assert.deepEqual(checkPublished(manifest([model()]), published), [
+    "model anthropic/claude-old: published, so it can't be deleted; mark it retired instead",
+  ]);
 });

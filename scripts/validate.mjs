@@ -7,6 +7,7 @@ import addFormats from "ajv-formats";
 import { buildManifest } from "./build.mjs";
 
 export const MAX_BYTES = 1024 * 1024;
+const PUBLISHED_URL = "https://fastrepl.github.io/model-catalog/v1/manifest.json";
 const ROUTE_ONLY_KEYS = new Set(["vercel"]);
 
 export function checkRules(manifest) {
@@ -134,9 +135,24 @@ async function liveIds() {
   return { openrouter: new Set([...or, ...orStt]), vercel: new Set(vercel) };
 }
 
+// Ids are never deleted: every id already published must still be in the manifest.
+export function checkPublished(manifest, published) {
+  const ids = new Set(manifest.models.map((m) => m.id));
+  return published.models
+    .filter((m) => !ids.has(m.id))
+    .map((m) => `model ${m.id}: published, so it can't be deleted; mark it retired instead`);
+}
+
+async function published() {
+  const res = await fetch(`${PUBLISHED_URL}?at=${Date.now()}`, { signal: AbortSignal.timeout(60_000) });
+  if (res.status === 404) return { models: [] };
+  if (!res.ok) throw new Error(`${PUBLISHED_URL}: HTTP ${res.status}`);
+  return res.json();
+}
+
 export async function checkOnline(manifest) {
   const live = await liveIds();
-  const errors = [];
+  const errors = checkPublished(manifest, await published());
   for (const m of manifest.models) {
     if (!Object.values(m.listed).some(Boolean)) continue;
     for (const route of ["openrouter", "vercel"]) {
