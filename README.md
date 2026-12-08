@@ -38,6 +38,17 @@ Both apps read one manifest and keep a bundled copy for offline use. Schema majo
 - The sync owns the `openrouter` and `vercel` routes of synced models: an overlay can't bring back a route the sync dropped. A model keeps its published id when a route that spells it differently is added or dropped.
 - The manifest never decides where a key is sent: apps take base URLs and hosts for providers they already know from their own code.
 
+## Publishing
+
+Every merge to `main` runs `.github/workflows/publish.yaml`, which deploys GitHub Pages:
+
+- `v1/manifest.json`: the current manifest. Pages serves it with an ETag and `Access-Control-Allow-Origin: *`, and sets no cookies.
+- `v1/manifest-<generated_at>-<sha256 prefix>.json`: an immutable copy of each version, so a client can pin around a bad publish. `generated_at` is the merge commit's time; the hash keeps two versions built in the same second apart.
+- `v1/index.json`: every version with its SHA-256.
+- `schema/manifest.v1.schema.json`: the schema at its `$id`.
+
+The workflow copies earlier versions back from the live site before each deploy, checking each one's hash. It fails rather than drop a version when the live index is missing or older than the live manifest, and it refuses to publish an invalid manifest. A merge that doesn't change the manifest republishes the same version. One-time setup: in the repository's Pages settings, set the source to GitHub Actions.
+
 ## Commands
 
 ```sh
