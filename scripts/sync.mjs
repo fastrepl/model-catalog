@@ -136,7 +136,7 @@ function openrouterStt(m, zdr) {
   };
 }
 
-function vercelModel(v, kind) {
+export function vercelModel(v, kind) {
   const id = canonicalVercelId(v.id);
   const input = v.modalities?.input ?? [];
   const tags = v.tags ?? [];
@@ -167,7 +167,8 @@ function vercelModel(v, kind) {
     vendor: id.split("/")[0],
     label: v.name,
     route_ids: { openrouter: null, vercel: v.id },
-    zdr: { openrouter: false, vercel: v.zdr === "all" },
+    // "some" still has a ZDR route: the Gateway picks it when a request asks for zero data retention.
+    zdr: { openrouter: false, vercel: v.zdr === "all" || v.zdr === "some" },
     status: status(v.id, v.name),
     tier: null,
     capabilities,

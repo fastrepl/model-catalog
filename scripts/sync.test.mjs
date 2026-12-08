@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { carryForward } from "./sync.mjs";
+import { carryForward, vercelModel } from "./sync.mjs";
 
 test("models that leave every upstream source stay, marked retired", () => {
   const previous = [
@@ -21,4 +21,11 @@ test("models that leave every upstream source stay, marked retired", () => {
     { id: "a/new", retired: null },
     { id: "a/served", retired: null },
   ]);
+});
+
+const gateway = (overrides) => ({ id: "moonshotai/kimi-k3", name: "Kimi K3", type: "language", zdr: "none", ...overrides });
+
+test("a Gateway model with zero data retention on only some providers still has a ZDR route", () => {
+  assert.equal(vercelModel(gateway({ zdr: "some" }), "llm").zdr.vercel, true);
+  assert.equal(vercelModel(gateway({ zdr: "none" }), "llm").zdr.vercel, false);
 });

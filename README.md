@@ -23,6 +23,7 @@ Both apps read one manifest and keep a bundled copy for offline use. Schema majo
 - Consumers ignore unknown fields. A breaking change publishes a new major path, and v1 keeps being served.
 - Model ids are stable. A rename is a new id plus `deprecated.replaced_by` on the old one, so a saved choice always resolves.
 - Ids are never deleted. A model that leaves every upstream source stays, with `retired: { since }`; it is listed for no app and is no app's default. `deprecated` is different: the model is still served and has a replacement.
+- `zdr.<route>` is true when the route can serve the model with zero data retention. On the Vercel AI Gateway that includes `"some"`: a request that asks for zero data retention goes only to those providers.
 - New models arrive unlisted for every app. Listing and defaults are per app, in `catalog/apps.json`.
 - A PR that changes Char's listing or defaults asks a Char maintainer to review it.
 - `npm run validate` checks the schema and the rules it can't express: every model listed for Char, and every hosted Anarlog LLM, has an OpenRouter route with zero data retention; defaults name models the catalog still serves on that provider; retired models are listed for no app; the manifest stays under 1 MB. `--online` also checks that each listed model is still served on its OpenRouter and Vercel routes.
