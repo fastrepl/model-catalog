@@ -58,7 +58,8 @@ jobs:
         run: |
           # This repository's own open PR from the sync branch into main, never a fork's.
           open="$(gh pr list --head "$BRANCH" --base main --state open --json number,isCrossRepository -q 'map(select(.isCrossRepository | not)) | .[0].number // empty')"
-          head="$(gh api "repos/${GITHUB_REPOSITORY}/git/ref/heads/${BRANCH}" -q .object.sha 2>/dev/null || true)"
+          # Empty when the branch doesn't exist yet. matching-refs answers 200 either way, and any other failure stops the run.
+          head="$(gh api "repos/${GITHUB_REPOSITORY}/git/matching-refs/heads/${BRANCH}" -q ".[] | select(.ref == \"refs/heads/${BRANCH}\") | .object.sha")"
           if [ "$CHANGED" != true ]; then
             if [ -n "$open" ]; then
               gh pr close "$open" --comment "Upstream matches main again, so this sync is no longer needed. The branch is kept."
