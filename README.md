@@ -64,7 +64,7 @@ Each run rebuilds the PR from `main`. It leaves an open sync PR alone once a mai
 
 One-time setup, in this order:
 
-1. Create a GitHub App for the sync with Contents, Pull requests and Issues set to read and write, and install it only on this repository. Store its App ID as the `MODEL_CATALOG_APP_ID` secret and a private key as `MODEL_CATALOG_APP_PRIVATE_KEY`. The job mints a token from them after the sync has run, limited to this repository and those three permissions.
+1. Create a GitHub App for the sync with Contents, Pull requests and Issues set to read and write, and install it only on this repository. Store its Client ID as the `MODEL_CATALOG_APP_CLIENT_ID` secret and a private key as `MODEL_CATALOG_APP_PRIVATE_KEY`. The job mints a token from them after the sync has run, limited to this repository and those three permissions.
 2. Protect `main`: require a pull request with an approving review and the `validate` check, block direct and force pushes, and allow no bypass, including for the App. Its token can write contents, so this rule is what limits it to opening PRs.
 
 Because the App opens and updates the sync PR, its `ci` run starts on its own. No workflow here approves PRs, and the App can't approve its own.
