@@ -17,10 +17,6 @@ jobs:
     # A dispatch from another branch would propose that branch's commits as a sync.
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
-      pull-requests: write
-      issues: write
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -43,9 +39,19 @@ jobs:
           fi
           echo "changed=true" >> "$GITHUB_OUTPUT"
           node scripts/sync-report.mjs "$RUNNER_TEMP/synced.before.json" catalog/synced.json "$RUNNER_TEMP/body.md" >> "$GITHUB_OUTPUT"
+      # Minted after npm ci and the sync, so their code never sees it. Scoped to this repository.
+      - name: Mint the sync App's token
+        id: app-token
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          app-id: ${{ secrets.MODEL_CATALOG_APP_ID }}
+          private-key: ${{ secrets.MODEL_CATALOG_APP_PRIVATE_KEY }}
+          permission-contents: write
+          permission-pull-requests: write
+          permission-issues: write
       - name: Open, update or close the sync PR
         env:
-          GH_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
           CHANGED: ${{ steps.sync.outputs.changed }}
           NEEDS_HUMAN: ${{ steps.sync.outputs.needs_human }}
           BRANCH: chore/sync-upstream-catalog
