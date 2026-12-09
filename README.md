@@ -49,6 +49,26 @@ Every merge to `main` runs `.github/workflows/publish.yaml`, which deploys GitHu
 
 The workflow copies earlier versions back from the live site before each deploy, checking each one's hash. It fails rather than drop a version when the live index is missing or older than the live manifest, and it refuses to publish an invalid manifest. A merge that doesn't change the manifest republishes the same version. One-time setup: in the repository's Pages settings, set the source to GitHub Actions.
 
+## Daily sync
+
+`.github/workflows/sync.yaml` runs every day at 03:17 UTC. It refreshes `catalog/synced.json` and opens or updates one PR from `chore/sync-upstream-catalog`. It never merges. The PR is labeled `needs human merge`, with the reasons in its body, when:
+
+- a listed model is no longer served upstream (it is marked retired, and must be unlisted before the PR validates);
+- more than 10% of the served ids are retired;
+- any part of a listed model's price (input, output, audio input, cached input, or per hour) moves more than 25%, or goes from free to paid;
+- a listed model loses its OpenRouter zero-data-retention endpoint.
+
+A change to any app's defaults only comes from a hand-edited `catalog/apps.json`, so it never arrives through the sync.
+
+Each run rebuilds the PR from `main`. It leaves an open sync PR alone once a maintainer has pushed to it, and stops if it can't tell. When upstream matches `main` again, it closes the PR and keeps the branch. It runs only from `main`, including manual dispatch, and only touches this repository's own PR into `main`.
+
+One-time setup, in this order:
+
+1. Create a GitHub App for the sync with Contents and Pull requests set to read and write, and install it only on this repository. Store its Client ID as the `MODEL_CATALOG_APP_CLIENT_ID` secret and a private key as `MODEL_CATALOG_APP_PRIVATE_KEY`. Only the token step and the PR step get them, and the token is limited to this repository and those two permissions.
+2. Protect `main`: require a pull request with an approving review and the `validate` check, block direct and force pushes, and allow no bypass, including for the App. Its token can write contents, so this rule is what limits it to opening PRs.
+
+Because the App opens and updates the sync PR, its `ci` run starts on its own. No workflow here approves PRs, and the App can't approve its own.
+
 ## Commands
 
 ```sh
