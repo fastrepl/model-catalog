@@ -3,22 +3,22 @@
     {
       "id": "openrouter",
       "url": "https://openrouter.ai/api/v1/models",
-      "fetched_at": "2026-12-18T03:22:39Z"
+      "fetched_at": "2026-12-19T03:21:54Z"
     },
     {
       "id": "openrouter-transcription",
       "url": "https://openrouter.ai/api/v1/models?output_modalities=transcription",
-      "fetched_at": "2026-12-18T03:22:39Z"
+      "fetched_at": "2026-12-19T03:21:54Z"
     },
     {
       "id": "openrouter-zdr",
       "url": "https://openrouter.ai/api/v1/endpoints/zdr",
-      "fetched_at": "2026-12-18T03:22:39Z"
+      "fetched_at": "2026-12-19T03:21:54Z"
     },
     {
       "id": "vercel-ai-gateway",
       "url": "https://ai-gateway.vercel.sh/v1/models",
-      "fetched_at": "2026-12-18T03:22:39Z"
+      "fetched_at": "2026-12-19T03:21:54Z"
     }
   ],
   "models": [
@@ -293,10 +293,10 @@
       "price": {
         "unit": "usd_per_mtok",
         "route": "openrouter",
-        "input": 0.034,
-        "output": 0.46,
+        "input": 0.15,
+        "output": 0.6,
         "audio_input": null,
-        "cache_read": 0.009
+        "cache_read": 0.003
       },
       "source_url": "https://openrouter.ai/~deepseek/deepseek-flash-latest",
       "deprecated": null,
@@ -346,10 +346,10 @@
       "price": {
         "unit": "usd_per_mtok",
         "route": "openrouter",
-        "input": 1.32,
-        "output": 3.96,
+        "input": 0.66,
+        "output": 1.98,
         "audio_input": null,
-        "cache_read": 0.044
+        "cache_read": 0.022
       },
       "source_url": "https://openrouter.ai/~deepseek/deepseek-pro-latest",
       "deprecated": null,
@@ -476,6 +476,7 @@
       },
       "route_efforts": {
         "openrouter": [
+          "minimal",
           "low",
           "medium",
           "high",
@@ -495,12 +496,13 @@
         "xhigh",
         "high",
         "medium",
-        "low"
+        "low",
+        "minimal"
       ],
       "context_tokens": 1048576,
-      "max_output_tokens": 943718,
+      "max_output_tokens": 65536,
       "resolves": {
-        "global": "google/gemini-4-hydrogen",
+        "global": "google/gemini-helium",
         "eu": null
       },
       "stt": null,
@@ -513,6 +515,63 @@
         "cache_read": 0.075
       },
       "source_url": "https://openrouter.ai/~google/gemini-flash-latest",
+      "deprecated": null,
+      "retired": null
+    },
+    {
+      "id": "~google/gemini-helium-latest",
+      "kind": "llm",
+      "vendor": "google",
+      "label": "Gemini Helium Latest",
+      "route_ids": {
+        "openrouter": "~google/gemini-helium-latest",
+        "vercel": null
+      },
+      "zdr": {
+        "openrouter": true,
+        "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": [
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      },
+      "status": "ga",
+      "tier": null,
+      "capabilities": [
+        "chat",
+        "vision",
+        "audio",
+        "tools",
+        "json_schema"
+      ],
+      "efforts": [
+        "xhigh",
+        "high",
+        "medium",
+        "low",
+        "minimal"
+      ],
+      "context_tokens": 1048576,
+      "max_output_tokens": 65536,
+      "resolves": {
+        "global": "google/gemini-helium",
+        "eu": null
+      },
+      "stt": null,
+      "price": {
+        "unit": "usd_per_mtok",
+        "route": "openrouter",
+        "input": 1.5,
+        "output": 7.5,
+        "audio_input": 1.5,
+        "cache_read": 0.075
+      },
+      "source_url": "https://openrouter.ai/~google/gemini-helium-latest",
       "deprecated": null,
       "retired": null
     },
@@ -569,7 +628,9 @@
       },
       "source_url": "https://openrouter.ai/~google/gemini-hydrogen-latest",
       "deprecated": null,
-      "retired": null
+      "retired": {
+        "since": "2026-12-19"
+      }
     },
     {
       "id": "~google/gemini-neon-latest",
@@ -1195,7 +1256,7 @@
         "low"
       ],
       "context_tokens": 1048576,
-      "max_output_tokens": 131072,
+      "max_output_tokens": 943718,
       "resolves": {
         "global": "z-ai/glm-5.3-flash",
         "eu": null
@@ -1204,10 +1265,10 @@
       "price": {
         "unit": "usd_per_mtok",
         "route": "openrouter",
-        "input": 0.074,
-        "output": 0.24,
+        "input": 0.042,
+        "output": 0.184,
         "audio_input": null,
-        "cache_read": 0.02
+        "cache_read": 0.041
       },
       "source_url": "https://openrouter.ai/~z-ai/glm-flash-latest",
       "deprecated": null,
@@ -1552,10 +1613,10 @@
       "price": {
         "unit": "usd_per_mtok",
         "route": "openrouter",
-        "input": 1,
-        "output": 3,
+        "input": 0.78,
+        "output": 2.34,
         "audio_input": null,
-        "cache_read": 0.03
+        "cache_read": 0.02574
       },
       "source_url": "https://openrouter.ai/amazon/ergo-1.0",
       "deprecated": null,
@@ -5229,7 +5290,7 @@
       "price": {
         "unit": "usd_per_mtok",
         "route": "openrouter",
-        "input": 0.888188,
+        "input": 0.881228,
         "output": 1.5082,
         "audio_input": null,
         "cache_read": 0.2
@@ -5285,10 +5346,10 @@
       "price": {
         "unit": "usd_per_mtok",
         "route": "openrouter",
-        "input": 1.32,
-        "output": 3.96,
+        "input": 0.66,
+        "output": 1.98,
         "audio_input": null,
-        "cache_read": 0.044
+        "cache_read": 0.022
       },
       "source_url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
       "deprecated": null,
@@ -5548,12 +5609,58 @@
       "price": {
         "unit": "usd_per_mtok",
         "route": "openrouter",
-        "input": 0.034,
-        "output": 0.46,
+        "input": 0.15,
+        "output": 0.6,
         "audio_input": null,
-        "cache_read": 0.009
+        "cache_read": 0.003
       },
       "source_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "deprecated": null,
+      "retired": null
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214-fast",
+      "kind": "llm",
+      "vendor": "deepseek",
+      "label": "DeepSeek V4.1 Flash 1214 Fast",
+      "route_ids": {
+        "openrouter": null,
+        "vercel": "deepseek/deepseek-v4.1-flash-1214-fast"
+      },
+      "zdr": {
+        "openrouter": false,
+        "vercel": true
+      },
+      "route_efforts": {
+        "vercel": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "status": "ga",
+      "tier": null,
+      "capabilities": [
+        "chat",
+        "vision",
+        "tools",
+        "json_schema"
+      ],
+      "efforts": null,
+      "context_tokens": 1048576,
+      "max_output_tokens": 262144,
+      "resolves": null,
+      "stt": null,
+      "price": {
+        "unit": "usd_per_mtok",
+        "route": "vercel",
+        "input": 0.5,
+        "output": 2,
+        "audio_input": null,
+        "cache_read": 0.01
+      },
+      "source_url": "https://vercel.com/ai-gateway/models/deepseek-v4.1-flash-1214-fast",
       "deprecated": null,
       "retired": null
     },
@@ -7621,6 +7728,67 @@
       "retired": null
     },
     {
+      "id": "google/gemini-helium",
+      "kind": "llm",
+      "vendor": "google",
+      "label": "Gemini Helium",
+      "route_ids": {
+        "openrouter": "google/gemini-helium",
+        "vercel": "google/gemini-helium"
+      },
+      "zdr": {
+        "openrouter": true,
+        "vercel": true
+      },
+      "route_efforts": {
+        "openrouter": [
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ],
+        "vercel": [
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      },
+      "status": "ga",
+      "tier": null,
+      "capabilities": [
+        "chat",
+        "vision",
+        "audio",
+        "tools",
+        "json_schema"
+      ],
+      "efforts": [
+        "xhigh",
+        "high",
+        "medium",
+        "low",
+        "minimal"
+      ],
+      "context_tokens": 1048576,
+      "max_output_tokens": 65536,
+      "resolves": null,
+      "stt": null,
+      "price": {
+        "unit": "usd_per_mtok",
+        "route": "openrouter",
+        "input": 1.5,
+        "output": 7.5,
+        "audio_input": 1.5,
+        "cache_read": 0.075
+      },
+      "source_url": "https://openrouter.ai/google/gemini-helium",
+      "deprecated": null,
+      "retired": null
+    },
+    {
       "id": "google/gemini-nano-banana-2.1",
       "kind": "llm",
       "vendor": "google",
@@ -8023,16 +8191,16 @@
       ],
       "efforts": null,
       "context_tokens": 131072,
-      "max_output_tokens": 16384,
+      "max_output_tokens": 117964,
       "resolves": null,
       "stt": null,
       "price": {
         "unit": "usd_per_mtok",
         "route": "openrouter",
         "input": 0.08,
-        "output": 0.16,
+        "output": 0.45,
         "audio_input": null,
-        "cache_read": null
+        "cache_read": 0.04
       },
       "source_url": "https://openrouter.ai/google/gemma-3-27b-it",
       "deprecated": null,
@@ -8111,10 +8279,10 @@
       "price": {
         "unit": "usd_per_mtok",
         "route": "openrouter",
-        "input": 0.0765,
-        "output": 0.2295,
+        "input": 0.05625,
+        "output": 0.16875,
         "audio_input": null,
-        "cache_read": 0.03825
+        "cache_read": 0.028125
       },
       "source_url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
       "deprecated": null,
@@ -8147,16 +8315,16 @@
       ],
       "efforts": null,
       "context_tokens": 262144,
-      "max_output_tokens": 32768,
+      "max_output_tokens": 16384,
       "resolves": null,
       "stt": null,
       "price": {
         "unit": "usd_per_mtok",
         "route": "openrouter",
-        "input": 0.084,
-        "output": 0.252,
+        "input": 0.2,
+        "output": 0.4,
         "audio_input": null,
-        "cache_read": 0.07
+        "cache_read": null
       },
       "source_url": "https://openrouter.ai/google/gemma-4-31b-it",
       "deprecated": null,
@@ -10216,16 +10384,16 @@
         "low"
       ],
       "context_tokens": 131072,
-      "max_output_tokens": 117964,
+      "max_output_tokens": 16384,
       "resolves": null,
       "stt": null,
       "price": {
         "unit": "usd_per_mtok",
         "route": "openrouter",
-        "input": 0.13,
-        "output": 0.9,
+        "input": 0.3,
+        "output": 1.2,
         "audio_input": null,
-        "cache_read": 0.02
+        "cache_read": 0.04
       },
       "source_url": "https://openrouter.ai/meta/muse-glimmer-30b",
       "deprecated": null,
@@ -11074,7 +11242,7 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
       },
       "route_efforts": {
         "openrouter": [
@@ -12894,6 +13062,47 @@
       "retired": null
     },
     {
+      "id": "nex-agi/nex-ic",
+      "kind": "llm",
+      "vendor": "nex-agi",
+      "label": "Nex-IC",
+      "route_ids": {
+        "openrouter": "nex-agi/nex-ic",
+        "vercel": null
+      },
+      "zdr": {
+        "openrouter": false,
+        "vercel": false
+      },
+      "route_efforts": {
+        "openrouter": []
+      },
+      "status": "ga",
+      "tier": null,
+      "capabilities": [
+        "chat",
+        "vision",
+        "tools",
+        "json_schema"
+      ],
+      "efforts": null,
+      "context_tokens": 262144,
+      "max_output_tokens": 235929,
+      "resolves": null,
+      "stt": null,
+      "price": {
+        "unit": "usd_per_mtok",
+        "route": "openrouter",
+        "input": 0.6,
+        "output": 2.4,
+        "audio_input": null,
+        "cache_read": 0.012
+      },
+      "source_url": "https://openrouter.ai/nex-agi/nex-ic",
+      "deprecated": null,
+      "retired": null
+    },
+    {
       "id": "nousresearch/hermes-4-405b",
       "kind": "llm",
       "vendor": "nousresearch",
@@ -13137,17 +13346,17 @@
         "json_schema"
       ],
       "efforts": null,
-      "context_tokens": 1048576,
-      "max_output_tokens": 943718,
+      "context_tokens": 262144,
+      "max_output_tokens": 65536,
       "resolves": null,
       "stt": null,
       "price": {
         "unit": "usd_per_mtok",
         "route": "openrouter",
-        "input": 0.03,
-        "output": 0.15,
+        "input": 0.02,
+        "output": 0.096,
         "audio_input": null,
-        "cache_read": 0.006
+        "cache_read": 0.01
       },
       "source_url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning",
       "deprecated": null,
@@ -18624,10 +18833,10 @@
       "price": {
         "unit": "usd_per_mtok",
         "route": "openrouter",
-        "input": 0.09,
-        "output": 0.36,
+        "input": 0.037,
+        "output": 0.17,
         "audio_input": null,
-        "cache_read": null
+        "cache_read": 0.0185
       },
       "source_url": "https://openrouter.ai/openai/gpt-oss-120b",
       "deprecated": null,
@@ -19247,7 +19456,7 @@
       ],
       "efforts": null,
       "context_tokens": 2000000,
-      "max_output_tokens": 128000,
+      "max_output_tokens": 65536,
       "resolves": null,
       "stt": null,
       "price": null,
@@ -19282,7 +19491,7 @@
       ],
       "efforts": null,
       "context_tokens": 2000000,
-      "max_output_tokens": 128000,
+      "max_output_tokens": 65536,
       "resolves": null,
       "stt": null,
       "price": null,
@@ -19317,7 +19526,7 @@
       ],
       "efforts": null,
       "context_tokens": 2000000,
-      "max_output_tokens": 128000,
+      "max_output_tokens": 65536,
       "resolves": null,
       "stt": null,
       "price": null,
@@ -20082,10 +20291,10 @@
       "price": {
         "unit": "usd_per_mtok",
         "route": "vercel",
-        "input": 0,
-        "output": 0,
+        "input": 4,
+        "output": 20,
         "audio_input": null,
-        "cache_read": null
+        "cache_read": 0.4
       },
       "source_url": "https://vercel.com/ai-gateway/models/arrow-2.5",
       "deprecated": null,
@@ -20926,7 +21135,7 @@
       ],
       "efforts": null,
       "context_tokens": 262144,
-      "max_output_tokens": 32768,
+      "max_output_tokens": 235929,
       "resolves": null,
       "stt": null,
       "price": {
@@ -21259,10 +21468,10 @@
       "price": {
         "unit": "usd_per_mtok",
         "route": "openrouter",
-        "input": 0.076,
-        "output": 0.112,
+        "input": 0.085,
+        "output": 0.125,
         "audio_input": null,
-        "cache_read": 0.068
+        "cache_read": 0.0765
       },
       "source_url": "https://openrouter.ai/qwen/qwen3.5-9b",
       "deprecated": null,
@@ -21514,16 +21723,16 @@
       ],
       "efforts": null,
       "context_tokens": 262144,
-      "max_output_tokens": 81920,
+      "max_output_tokens": 32768,
       "resolves": null,
       "stt": null,
       "price": {
         "unit": "usd_per_mtok",
         "route": "openrouter",
-        "input": 0.32,
+        "input": 0.45,
         "output": 3.2,
         "audio_input": null,
-        "cache_read": null
+        "cache_read": 0.1
       },
       "source_url": "https://openrouter.ai/qwen/qwen3.6-27b",
       "deprecated": null,
@@ -21562,10 +21771,10 @@
       "price": {
         "unit": "usd_per_mtok",
         "route": "openrouter",
-        "input": 0.12,
-        "output": 0.9,
+        "input": 0.111,
+        "output": 0.835,
         "audio_input": null,
-        "cache_read": 0.108
+        "cache_read": 0.1
       },
       "source_url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b",
       "deprecated": null,
@@ -21905,16 +22114,16 @@
         "none"
       ],
       "context_tokens": 1024000,
-      "max_output_tokens": 900000,
+      "max_output_tokens": 235929,
       "resolves": null,
       "stt": null,
       "price": {
         "unit": "usd_per_mtok",
         "route": "openrouter",
-        "input": 0.45,
-        "output": 3,
+        "input": 0.06,
+        "output": 1.96,
         "audio_input": null,
-        "cache_read": 0.1
+        "cache_read": 0.059
       },
       "source_url": "https://openrouter.ai/qwen/qwen3.8-27b",
       "deprecated": null,
@@ -22186,7 +22395,7 @@
       },
       "zdr": {
         "openrouter": true,
-        "vercel": false
+        "vercel": true
       },
       "route_efforts": {
         "openrouter": [
@@ -24203,10 +24412,10 @@
       "price": {
         "unit": "usd_per_mtok",
         "route": "openrouter",
-        "input": 0.06,
-        "output": 0.24,
+        "input": 0.02475,
+        "output": 0.099,
         "audio_input": null,
-        "cache_read": 0.012
+        "cache_read": 0.01176
       },
       "source_url": "https://openrouter.ai/thinkingmachines/inkling-2-mini",
       "deprecated": null,
@@ -24407,7 +24616,7 @@
       ],
       "efforts": null,
       "context_tokens": 1000000,
-      "max_output_tokens": 128000,
+      "max_output_tokens": 65536,
       "resolves": null,
       "stt": null,
       "price": null,
@@ -25581,7 +25790,7 @@
       "vendor": "z-ai",
       "label": "GLM 4.5",
       "route_ids": {
-        "openrouter": "z-ai/glm-4.5",
+        "openrouter": null,
         "vercel": "zai/glm-4.5"
       },
       "zdr": {
@@ -25589,34 +25798,30 @@
         "vercel": false
       },
       "route_efforts": {
-        "openrouter": [],
         "vercel": []
       },
       "status": "ga",
       "tier": null,
       "capabilities": [
         "chat",
-        "tools"
+        "tools",
+        "json_schema"
       ],
       "efforts": null,
-      "context_tokens": 131072,
-      "max_output_tokens": 98304,
+      "context_tokens": 128000,
+      "max_output_tokens": 96000,
       "resolves": null,
       "stt": null,
       "price": {
         "unit": "usd_per_mtok",
-        "route": "openrouter",
+        "route": "vercel",
         "input": 0.6,
         "output": 2.2,
         "audio_input": null,
         "cache_read": 0.11
       },
-      "source_url": "https://openrouter.ai/z-ai/glm-4.5",
-      "deprecated": {
-        "replaced_by": null,
-        "since": null,
-        "removal_date": "2026-12-31"
-      },
+      "source_url": "https://vercel.com/ai-gateway/models/glm-4.5",
+      "deprecated": null,
       "retired": null
     },
     {
@@ -25665,7 +25870,7 @@
       "vendor": "z-ai",
       "label": "GLM 4.5V",
       "route_ids": {
-        "openrouter": "z-ai/glm-4.5v",
+        "openrouter": null,
         "vercel": "zai/glm-4.5v"
       },
       "zdr": {
@@ -25673,7 +25878,6 @@
         "vercel": false
       },
       "route_efforts": {
-        "openrouter": [],
         "vercel": []
       },
       "status": "ga",
@@ -25681,27 +25885,24 @@
       "capabilities": [
         "chat",
         "vision",
-        "tools"
+        "tools",
+        "json_schema"
       ],
       "efforts": null,
-      "context_tokens": 65536,
-      "max_output_tokens": 16384,
+      "context_tokens": 66000,
+      "max_output_tokens": 16000,
       "resolves": null,
       "stt": null,
       "price": {
         "unit": "usd_per_mtok",
-        "route": "openrouter",
+        "route": "vercel",
         "input": 0.6,
         "output": 1.8,
         "audio_input": null,
         "cache_read": 0.11
       },
-      "source_url": "https://openrouter.ai/z-ai/glm-4.5v",
-      "deprecated": {
-        "replaced_by": null,
-        "since": null,
-        "removal_date": "2026-12-31"
-      },
+      "source_url": "https://vercel.com/ai-gateway/models/glm-4.5v",
+      "deprecated": null,
       "retired": null
     },
     {
@@ -25822,17 +26023,13 @@
       "price": {
         "unit": "usd_per_mtok",
         "route": "openrouter",
-        "input": 0.6,
-        "output": 2.2,
+        "input": 0.4,
+        "output": 1.75,
         "audio_input": null,
-        "cache_read": 0.11
+        "cache_read": 0.08
       },
       "source_url": "https://openrouter.ai/z-ai/glm-4.7",
-      "deprecated": {
-        "replaced_by": null,
-        "since": null,
-        "removal_date": "2026-12-31"
-      },
+      "deprecated": null,
       "retired": null
     },
     {
@@ -25956,16 +26153,16 @@
       ],
       "efforts": null,
       "context_tokens": 204800,
-      "max_output_tokens": 131072,
+      "max_output_tokens": 128000,
       "resolves": null,
       "stt": null,
       "price": {
         "unit": "usd_per_mtok",
         "route": "openrouter",
-        "input": 1,
-        "output": 3.2,
+        "input": 0.6,
+        "output": 1.92,
         "audio_input": null,
-        "cache_read": 0.2
+        "cache_read": 0.12
       },
       "source_url": "https://openrouter.ai/z-ai/glm-5",
       "deprecated": null,
@@ -25977,7 +26174,7 @@
       "vendor": "z-ai",
       "label": "GLM 5 Turbo",
       "route_ids": {
-        "openrouter": "z-ai/glm-5-turbo",
+        "openrouter": null,
         "vercel": "zai/glm-5-turbo"
       },
       "zdr": {
@@ -25985,7 +26182,6 @@
         "vercel": false
       },
       "route_efforts": {
-        "openrouter": [],
         "vercel": [
           "none",
           "low",
@@ -26000,19 +26196,19 @@
         "tools"
       ],
       "efforts": null,
-      "context_tokens": 202752,
-      "max_output_tokens": 131072,
+      "context_tokens": 202800,
+      "max_output_tokens": 131100,
       "resolves": null,
       "stt": null,
       "price": {
         "unit": "usd_per_mtok",
-        "route": "openrouter",
+        "route": "vercel",
         "input": 1.2,
         "output": 4,
         "audio_input": null,
         "cache_read": 0.24
       },
-      "source_url": "https://openrouter.ai/z-ai/glm-5-turbo",
+      "source_url": "https://vercel.com/ai-gateway/models/glm-5-turbo",
       "deprecated": null,
       "retired": null
     },
@@ -26047,16 +26243,16 @@
       ],
       "efforts": null,
       "context_tokens": 204800,
-      "max_output_tokens": 131072,
+      "max_output_tokens": 65535,
       "resolves": null,
       "stt": null,
       "price": {
         "unit": "usd_per_mtok",
         "route": "openrouter",
-        "input": 1.4,
-        "output": 4.4,
+        "input": 0.94,
+        "output": 2.95,
         "audio_input": null,
-        "cache_read": 0.26
+        "cache_read": 0.17014
       },
       "source_url": "https://openrouter.ai/z-ai/glm-5.1",
       "deprecated": null,
@@ -26297,16 +26493,16 @@
         "low"
       ],
       "context_tokens": 1048576,
-      "max_output_tokens": 131072,
+      "max_output_tokens": 943718,
       "resolves": null,
       "stt": null,
       "price": {
         "unit": "usd_per_mtok",
         "route": "openrouter",
-        "input": 0.074,
-        "output": 0.24,
+        "input": 0.042,
+        "output": 0.184,
         "audio_input": null,
-        "cache_read": 0.02
+        "cache_read": 0.041
       },
       "source_url": "https://openrouter.ai/z-ai/glm-5.3-flash",
       "deprecated": null,
