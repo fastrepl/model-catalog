@@ -671,6 +671,48 @@
     }
   },
   {
+    "id": "google/gemini-transcribe-1",
+    "kind": "stt",
+    "vendor": "google",
+    "route_ids": {
+      "google_generative_ai": "gemini-transcribe-1"
+    },
+    "stt": {
+      "mode_ids": {
+        "google_generative_ai": {
+          "live": null,
+          "recorded": "gemini-transcribe-1"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "source_url": "https://aistudio.google.com/docs/models/gemini-transcribe-1",
+    "label": "Gemini Transcribe 1"
+  },
+  {
+    "id": "google/gemini-transcribe-live-1",
+    "kind": "stt",
+    "vendor": "google",
+    "route_ids": {
+      "google_generative_ai": "gemini-transcribe-live-1"
+    },
+    "stt": {
+      "mode_ids": {
+        "google_generative_ai": {
+          "live": "gemini-transcribe-live-1",
+          "recorded": "gemini-transcribe-1"
+        }
+      },
+      "languages": null,
+      "multilingual": null,
+      "diarization": null
+    },
+    "source_url": "https://aistudio.google.com/docs/models/gemini-transcribe-live-1",
+    "label": "Gemini Transcribe Live 1"
+  },
+  {
     "id": "google/latest_long",
     "kind": "stt",
     "route_ids": {

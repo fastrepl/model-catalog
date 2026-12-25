@@ -48,6 +48,8 @@
       "google/gemini-3.6-flash",
       "google/gemini-3.7-flash",
       "google/gemini-3.8-flash",
+      "google/gemini-transcribe-1",
+      "google/gemini-transcribe-live-1",
       "google/gemini-4-hydrogen",
       "google/gemini-4-neon",
       "google/gemma-4-26b-a4b-it",
