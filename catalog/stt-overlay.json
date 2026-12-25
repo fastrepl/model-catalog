@@ -688,7 +688,7 @@
       "multilingual": null,
       "diarization": null
     },
-    "source_url": "https://ai.google.dev/gemini-api/docs/models/gemini-transcribe-1",
+    "source_url": "https://aistudio.google.com/docs/models/gemini-transcribe-1",
     "label": "Gemini Transcribe 1"
   },
   {
@@ -709,7 +709,7 @@
       "multilingual": null,
       "diarization": null
     },
-    "source_url": "https://ai.google.dev/gemini-api/docs/models/gemini-transcribe-live-1",
+    "source_url": "https://aistudio.google.com/docs/models/gemini-transcribe-live-1",
     "label": "Gemini Transcribe Live 1"
   },
   {
